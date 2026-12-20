@@ -1,0 +1,51 @@
+#include "main/text/TextAPI.hpp"
+
+// Macro names for TextEnv::getUndefinedMacroText. In DQ VI the table is outside TextEnv.cpp: TextEnv's code does
+// not see its definition (the first loop test is not folded into a section-relative load).
+MacroName s_macro_name_tbl[] = {
+    { 0, "ABILITY" }, { 1, "ACTOR" }, { 2, "ASSUMED_NAME" }, { 3, "BET_ON" }, { 4, "BREATH" },
+    { 5, "CHAPTER_HERO" }, { 6, "CURRENT_PC" }, { 7, "CURSED_ITEM" }, { 8, "EXP_TO_GO" }, { 9, "HERO" },
+    { 10, "I_NAME" }, { 11, "LEAD_PC" }, { 12, "LEADER" }, { 13, "M_NAME" }, { 14, "MOST_HEROIC" },
+    { 15, "OPPONENT" }, { 16, "PRISONER" }, { 17, "SPELL" }, { 18, "TARGET" }, { 19, "TREASURE_M_NAME" },
+    { 20, "WEAPON" }, { 21, "CARD_NAME" }, { 22, "EQUIPABLE_PC" }, { 23, "PARAMETER" }, { 24, "PLAY_TIME" },
+    { 25, "STATUS" }, { 26, "TOWN_NAME" }, { 27, "TREASURE_TYPE" }, { 28, "ENVOY" }, { 29, "XX_ENVOY" },
+    { 30, "XX_TOWN_NAME" }, { 31, "XX_HERO" }, { 32, "XX_ENVOY_MSG" }, { 33, "ENVOY_MSG" }, { 34, "XX_AGE" },
+    { 35, "XX_SEX" }, { 36, "XX_HOBBY" }, { 37, "C_NUMBERSTR" }, { 40, "BENEDICTION_FEE" }, { 41, "CURRENT_GOLD" },
+    { 42, "CURRENT_TOKENS" }, { 43, "DAMAGE" }, { 44, "DIST_EW" }, { 45, "DIST_NS" }, { 46, "DOUBLE_UPS" },
+    { 47, "EXP_GAINED" }, { 48, "G_BALANCE" }, { 49, "G_DEPOSIT" }, { 50, "G_GAINED" }, { 51, "G_INN_BILL" },
+    { 52, "G_MAXBALANCE" }, { 53, "G_REWARD" }, { 54, "G_SALES" }, { 55, "G_WITHDRAWAL" }, { 56, "MAX_TOKENS" },
+    { 57, "MEDALS_GIVEN" }, { 58, "MEDALS_HELD" }, { 59, "MEDALS_NEEDED" }, { 60, "MEDALS_TO_GO" }, { 61, "NO_OF_TREASURES" },
+    { 62, "PRICE" }, { 63, "PROFITS" }, { 64, "PURIFICATION_FEE" }, { 65, "RESURRECTION_FEE" }, { 66, "SAVE_ID" },
+    { 67, "TOKEN_MAX_G" }, { 68, "TOKEN_PRICE_G" }, { 69, "TOKEN_STAKES" }, { 70, "TOKEN_TOTAL_G" }, { 71, "TOKENS_BET" },
+    { 72, "TOKENS_GAINED" }, { 73, "TOKENS_TO_BUY" }, { 74, "TURNS" }, { 75, "VALUE" }, { 76, "X_EMPTY_SLOTS" },
+    { 77, "X_HP" }, { 79, "X_ITEM" }, { 80, "X_LV" }, { 81, "X_MP" }, { 82, "X_PRM" },
+    { 83, "X_RANDOM" }, { 84, "X_UNITS" }, { 85, "X_WINS" }, { 86, "PARTY" }, { 88, "ITEMS_LEFT" },
+    { 89, "DIST_EAST" }, { 90, "DIST_WEST" }, { 91, "DIST_NORTH" }, { 92, "DIST_SOUTH" }, { 93, "C_NUMBER" },
+    { 94, "H_LV" }, { 95, "PLACE" }, { 96, "CHARID" }, { 97, "ACTOR_ID" }, { 98, "ACTOR_ID10" },
+    { 100, "G_LOST" }, { 101, "X_TIMES_GAINED" }, { 102, "X_TIMES_LOST" }, { 103, "X_PANELS_GO" }, { 104, "X_PANELS_BACK" },
+    { 105, "TOLL" }, { 106, "G_GEINED" }, { 107, "TOKENS_TO_PLAY" }, { 108, "RACE_RESULT" }, { 109, "RANKING" },
+    { 110, "PRIZE" }, { 111, "RACE_RANKING" }, { 112, "X_TIMES_CAN_CAST" }, { 113, "SECOND" }, { 114, "LOTTERY_TICKETS" },
+    { 115, "LOTTERY_RANK" }, { 120, "BABY" }, { 121, "PANTHER" }, { 122, "WEATHER" }, { 123, "WIFE" },
+    { 124, "SON" }, { 125, "DAUGHTER" }, { 126, "P_M_NAME" }, { 127, "NEW_NAME" }, { 128, "OWNER" },
+    { 129, "NEW_MONSTER" }, { 130, "F_NAME" }, { 131, "T_NAME" }, { 132, "HAND" }, { 133, "BALL_COLOR" },
+    { 140, "BAG" }, { 141, "FIGURE" }, { 142, "HOME" }, { 143, "SPECIALTY" }, { 144, "SPECIALTY_MSG" },
+    { 145, "XX_FIGURE" }, { 146, "XX_HOME" }, { 147, "XX_SPECIALTY" }, { 148, "XX_SPECIALTY_MSG" }, { 149, "TOUCH_SCORE" },
+    { 150, "SYS_HERO_NUM" }, { 151, "SYS_I_NAME_TYPE" }, { 200, "HASSAN" }, { 201, "MILAYOU" }, { 202, "BARBALLA" },
+    { 203, "CHAMORO" }, { 204, "TERRY" }, { 205, "AMOS" }, { 206, "DRANGO" }, { 207, "ROOKIE" },
+    { 208, "BUCHI" }, { 209, "PIERRE" }, { 210, "HAGURE" }, { 211, "HOIMIN" }, { 212, "BEHOMAN" },
+    { 213, "MARILYN" }, { 214, "KINGS" }, { 215, "FARE" }, { 216, "JOB" }, { 217, "X_TIMES_TO_BATTLE" },
+    { 218, "LAST_RANK" }, { 219, "CHALLENGER" }, { 220, "G_ENTRY" }, { 221, "ENTRY_RANK" }, { 222, "X_WIN" },
+    { 223, "NEXT_BATTLE" }, { 224, "NEW_CHAMP" }, { 225, "C_M_NAME" }, { 226, "CONTEST_RANK" }, { 227, "LIMITATION" },
+    { 228, "ENTRANT" }, { 229, "C_POINTS" }, { 230, "NUMBER_OF_WINNER" }, { 231, "WINNER" }, { 232, "ENTRY_NUMBER" },
+    { 233, "BONUS_POINTS" }, { 234, "JUDGE" }, { 235, "OTHER_CONTEST" }, { 236, "SISTER" }, { 237, "KEYWORDS" },
+    { 238, "ARMOR" }, { 239, "DREAM_STAGE_X" }, { 241, "DREAM_MSG" }, { 242, "XX_DREAM_MSG" }, { 243, "DREAM_WHO" },
+    { 244, "DREAM_WHEN" }, { 245, "DREAM_WHAT" }, { 246, "DREAM_DO" }, { 247, "XX_DREAM_WHO" }, { 248, "XX_DREAM_WHEN" },
+    { 249, "XX_DREAM_WHAT" }, { 250, "XX_DREAM_DO" }, { 260, "ACTION" }, { 261, "SPIRIT" }, { 262, "SINGER" },
+    { 263, "WORD" }, { 264, "NEW_SPELL" }, { 265, "JOB_LEVEL" }, { 266, "G_FOUND" }, { 270, "I_C_PRM" },
+    { 271, "SMITHY_PRICE" }, { 272, "CURLING_SCORE" }, { 273, "CURLING_COURSE" }, { 274, "COURSE_SCORE" }, { 280, "SHOP" },
+    { 285, "CUMLATIVE_TOTAL" }, { 286, "DENOMINATOR" }, { 287, "NUMERATOR" }, { 288, "OLD_DENOMINATOR" }, { 289, "OLD_NUMERATOR" },
+    { 290, "REMAINDER" }, { -1, 0 },
+};
+// Unreferenced (dead-stripped): with them, mwcc's sorted object list gives the ROM order of the name strings.
+char s_macro_name_unused0[0x200];
+char s_macro_name_unused1[0x200];

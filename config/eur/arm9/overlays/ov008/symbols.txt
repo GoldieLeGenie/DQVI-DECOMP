@@ -1,0 +1,367 @@
+ov008_entry kind:function(thumb,size=0x2) addr:0x0212d1e0
+_ZN6casino12CasinoCameraC1Ev kind:function(thumb,size=0xc) addr:0x0212d1e4
+_ZN6casino12CasinoCameraD1Ev kind:function(thumb,size=0x2) addr:0x0212d1f0
+_ZN6casino12CasinoCamera12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212d1f4
+_ZN6casino12CasinoCamera10initializeEv kind:function(thumb,size=0x9c) addr:0x0212d230
+_ZN6casino12CasinoCamera9terminateEv kind:function(thumb,size=0x2) addr:0x0212d2cc
+_ZN6casino12CasinoCamera4drawEv kind:function(thumb,size=0x8) addr:0x0212d2d0
+_ZN6casino12CasinoSystemC1Ev kind:function(thumb,size=0xe) addr:0x0212d2d8
+_ZN6casino12CasinoSystemD1Ev kind:function(thumb,size=0x2) addr:0x0212d2e8
+_ZN6casino12CasinoSystem12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212d2ec
+_ZN6casino12CasinoSystem10initializeEv kind:function(thumb,size=0x4c) addr:0x0212d328
+_ZN6casino12CasinoSystem9terminateEv kind:function(thumb,size=0x24) addr:0x0212d374
+_ZN6casino12CasinoSystem7executeEv kind:function(thumb,size=0xc) addr:0x0212d398
+_ZN6casino12CasinoSystem4drawEv kind:function(thumb,size=0x1c) addr:0x0212d3a4
+_ZN6casino11PokerAction12getSingletonEv kind:function(thumb,size=0x98) addr:0x0212d3c0
+_ZN6casino11PokerAction10initializeEv kind:function(thumb,size=0x2e) addr:0x0212d458
+_ZN6casino11PokerAction7executeEv kind:function(thumb,size=0x66) addr:0x0212d488
+_ZN6casino11PokerAction13setCardActionENS0_17POKER_GAME_ACTIONEc kind:function(thumb,size=0x86) addr:0x0212d4f0
+_ZN6casino11PokerAction13setCardActionENS_11CARD_ACTIONE kind:function(thumb,size=0x16) addr:0x0212d578
+_ZN6casino11PokerAction15setDoubleupFlagEb kind:function(thumb,size=0x12) addr:0x0212d590
+_ZN6casino11PokerAction12setCardIndexEi kind:function(thumb,size=0xa) addr:0x0212d5a4
+_ZN6casino11PokerAction12execTabulateEv kind:function(thumb,size=0x1e) addr:0x0212d5b0
+_ZN6casino11PokerAction15execTabulateAllEv kind:function(thumb,size=0x8) addr:0x0212d5d0
+_ZN6casino11PokerAction11execReverseEv kind:function(thumb,size=0x8) addr:0x0212d5d8
+_ZN6casino11PokerAction14execReverseAllEv kind:function(thumb,size=0x6a) addr:0x0212d5e0
+_ZN6casino11PokerAction19execReverseTogetherEv kind:function(thumb,size=0x50) addr:0x0212d64c
+_ZN6casino11PokerAction8execFadeEv kind:function(thumb,size=0x8) addr:0x0212d69c
+_ZN6casino11PokerAction11execFadeAllEv kind:function(thumb,size=0x50) addr:0x0212d6a4
+_ZN6casino11PokerAction8execMoveEv kind:function(thumb,size=0xaa) addr:0x0212d6f4
+_ZN6casino11PokerAction14execChangeCardEv kind:function(thumb,size=0xe0) addr:0x0212d7a0
+_ZN6casino11PokerAction14execSelectCardEv kind:function(thumb,size=0x8c) addr:0x0212d880
+_ZN6casino15PokerActionBase5isEndEv kind:function(thumb,size=0x12) addr:0x0212d90c
+_ZN6casino15PokerActionBase7hopCardEi kind:function(thumb,size=0x88) addr:0x0212d920
+_ZN6casino15PokerActionFade5setupEv kind:function(thumb,size=0x38) addr:0x0212d9a8
+_ZN6casino15PokerActionFade7executeEv kind:function(thumb,size=0x52) addr:0x0212d9e0
+_ZN6casino15PokerActionMove5setupEv kind:function(thumb,size=0x2) addr:0x0212da34
+_ZN6casino15PokerActionMove7executeEv kind:function(thumb,size=0x8c) addr:0x0212da38
+_ZN6casino18PokerActionReverse5setupEv kind:function(thumb,size=0x38) addr:0x0212dac4
+_ZN6casino18PokerActionReverse7executeEv kind:function(thumb,size=0xec) addr:0x0212dafc
+_ZN6casino19PokerActionTabulate5setupEv kind:function(thumb,size=0x38) addr:0x0212dbe8
+_ZN6casino19PokerActionTabulate7executeEv kind:function(thumb,size=0xf0) addr:0x0212dc20
+_ZN6casino9PokerCardC1Ev kind:function(thumb,size=0x58) addr:0x0212dd10
+_ZN6casino9PokerCardD1Ev kind:function(thumb,size=0x2a) addr:0x0212dd68
+_ZN6casino9PokerCard5setupEv kind:function(thumb,size=0x12) addr:0x0212dd94
+_ZN6casino9PokerCard8setScaleEN3dss5Fix32E kind:function(thumb,size=0x5e) addr:0x0212dda8
+_ZN6casino9PokerCard9setVertexEPK13PolygonVertex kind:function(thumb,size=0x2e) addr:0x0212de08
+_ZN6casino9PokerCard11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x40) addr:0x0212de38
+_ZN6casino9PokerCard11getPositionEv kind:function(thumb,size=0x2c) addr:0x0212de78
+_ZN6casino9PokerCard8setAngleEi kind:function(thumb,size=0x14) addr:0x0212dea4
+_ZN6casino9PokerCard16setFrontTexCoordEPK17BillboardTexCoord kind:function(thumb,size=0x8) addr:0x0212deb8
+_ZN6casino9PokerCard15setBackTexCoordEPK17BillboardTexCoord kind:function(thumb,size=0xc) addr:0x0212dec0
+_ZN6casino9PokerCard16setShineTexCoordEPK17BillboardTexCoord kind:function(thumb,size=0x8c) addr:0x0212decc
+_ZN6casino9PokerCard15setGlowTexCoordEPK17BillboardTexCoord kind:function(thumb,size=0x10) addr:0x0212df58
+_ZN6casino9PokerCard15setFrontTextureEPv kind:function(thumb,size=0x4) addr:0x0212df68
+_ZN6casino9PokerCard14setBackTextureEPv kind:function(thumb,size=0x6) addr:0x0212df6c
+_ZN6casino9PokerCard15setShineTextureEPv kind:function(thumb,size=0x8) addr:0x0212df74
+_ZN6casino9PokerCard14setGlowTextureEPv kind:function(thumb,size=0x16) addr:0x0212df7c
+_ZN6casino9PokerCard4drawEv kind:function(thumb,size=0x14a) addr:0x0212df94
+_ZN6casino9PokerCard9setEffectEv kind:function(thumb,size=0x60) addr:0x0212e0e0
+_ZN6casino9PokerCard10setVisibleEb kind:function(thumb,size=0x20) addr:0x0212e140
+_ZN6casino9PokerCard8setAlphaEh kind:function(thumb,size=0x1a) addr:0x0212e160
+_ZN6casino23PokerDoubleupHighAndLow10initializeEv kind:function(thumb,size=0x20) addr:0x0212e17c
+_ZN6casino23PokerDoubleupHighAndLow15startHighAndLowEv kind:function(thumb,size=0xac) addr:0x0212e19c
+_ZN6casino23PokerDoubleupHighAndLow9getResultEv kind:function(thumb,size=0x7c) addr:0x0212e248
+_ZN6casino23PokerDoubleupHighAndLow9getCardNoEc kind:function(thumb,size=0x20) addr:0x0212e2c4
+_ZN6casino23PokerDoubleupSelectCard10initializeEv kind:function(thumb,size=0x14) addr:0x0212e2e4
+_ZN6casino23PokerDoubleupSelectCard13setupDoubleupEv kind:function(thumb,size=0x5c) addr:0x0212e2f8
+_ZN6casino23PokerDoubleupSelectCard9getResultEv kind:function(thumb,size=0x3c) addr:0x0212e354
+_ZN6casino23PokerDoubleupSelectCard15getChangeCardNoEb kind:function(thumb,size=0x3e) addr:0x0212e390
+_ZN6casino15CasinoPokerDrawC1Ev kind:function(thumb,size=0x70) addr:0x0212e3d0
+_ZN6casino15CasinoPokerDrawD1Ev kind:function(thumb,size=0x2c) addr:0x0212e440
+_ZN6casino15CasinoPokerDraw12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212e46c
+_ZN6casino15CasinoPokerDraw10initializeEv kind:function(thumb,size=0x244) addr:0x0212e4a8
+_ZN6casino15CasinoPokerDraw15setPoolPositionEv kind:function(thumb,size=0x84) addr:0x0212e6ec
+_ZN6casino15CasinoPokerDraw18setHighLowPositionEv kind:function(thumb,size=0xac) addr:0x0212e770
+_ZN6casino15CasinoPokerDraw9terminateEv kind:function(thumb,size=0x26) addr:0x0212e81c
+_ZN6casino15CasinoPokerDraw4drawEv kind:function(thumb,size=0x1c) addr:0x0212e844
+_ZN6casino15CasinoPokerDraw14setCardReverseEi kind:function(thumb,size=0xc) addr:0x0212e860
+_ZN6casino15CasinoPokerDraw14setCardTextureEiii kind:function(thumb,size=0x130) addr:0x0212e86c
+_ZN6casino15CasinoPokerDraw18setBackCardTextureEv kind:function(thumb,size=0x10c) addr:0x0212e99c
+_ZN6casino15CasinoPokerDraw20setEffectCardTextureEv kind:function(thumb,size=0x1f0) addr:0x0212eaa8
+_ZN6casino15CasinoPokerDraw8setAlphaEih kind:function(thumb,size=0x28) addr:0x0212ec98
+_ZN6casino16PokerCardPolygonC1Ev kind:function(thumb,size=0xb4) addr:0x0212ecc0
+_ZN6casino16PokerCardPolygonD1Ev kind:function(thumb,size=0xe) addr:0x0212ed74
+_ZN6casino16PokerCardPolygon4drawEv kind:function(thumb,size=0xfc) addr:0x0212ed84
+_ZN6casino14PokerJudgement16JudgeCombinationEv kind:function(thumb,size=0xe4) addr:0x0212ee80
+_ZN6casino14PokerJudgement8sortCardEv kind:function(thumb,size=0x54) addr:0x0212ef64
+_ZN6casino14PokerJudgement10judgeFlashEv kind:function(thumb,size=0x48) addr:0x0212efb8
+_ZN6casino14PokerJudgement13judgeStraightEv kind:function(thumb,size=0x11c) addr:0x0212f000
+_ZN6casino14PokerJudgement10judgePairsEPiS1_ kind:function(thumb,size=0x9c) addr:0x0212f11c
+_ZN6casino14PokerJudgement18setWinningPositionEv kind:function(thumb,size=0x1a) addr:0x0212f1b8
+_ZN6casino14PokerJudgement18setWinningPositionEPi kind:function(thumb,size=0x58) addr:0x0212f1d4
+_ZN6casino11CasinoPokerC1Ev kind:function(thumb,size=0x18) addr:0x0212f22c
+_ZN6casino11CasinoPokerD1Ev kind:function(thumb,size=0xe) addr:0x0212f244
+_ZN6casino11CasinoPoker12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212f254
+_ZN6casino11CasinoPoker10initializeEv kind:function(thumb,size=0x94) addr:0x0212f290
+_ZN6casino11CasinoPoker9terminateEv kind:function(thumb,size=0x12) addr:0x0212f324
+_ZN6casino11CasinoPoker7executeEv kind:function(thumb,size=0x2) addr:0x0212f338
+_ZN6casino11CasinoPoker4drawEv kind:function(thumb,size=0x1a) addr:0x0212f33c
+_ZN6casino11CasinoPoker12getStageNameEv kind:function(thumb,size=0xc) addr:0x0212f358
+_ZN6casino12PokerManager12getSingletonEv kind:function(thumb,size=0x8) addr:0x0212f364
+_ZN6casino12PokerManager10initializeEv kind:function(thumb,size=0x80) addr:0x0212f36c
+_ZN6casino12PokerManager14initializeCardEPNS0_10POKER_CARDEi kind:function(thumb,size=0x36) addr:0x0212f3ec
+_ZN6casino12PokerManager8dealCardEi kind:function(thumb,size=0xbc) addr:0x0212f424
+_ZN6casino12PokerManager20judgementCombinationEv kind:function(thumb,size=0x18) addr:0x0212f4e0
+_ZN6casino12PokerManager11getMultipleEv kind:function(thumb,size=0x24) addr:0x0212f4f8
+_ZN6casino12PokerManager20resetCombinationCardEv kind:function(thumb,size=0x10) addr:0x0212f51c
+_ZN6casino12PokerManager15getSelectCardNoEi kind:function(thumb,size=0x1c) addr:0x0212f52c
+_ZN6casino12PokerManager17getSelectCardTypeEi kind:function(thumb,size=0x1c) addr:0x0212f548
+_ZN6casino12PokerManager9setAnswerEi kind:function(thumb,size=0x1e) addr:0x0212f564
+_ZN6casino12PokerManager21getHighAndLowCardTypeEi kind:function(thumb,size=0x26) addr:0x0212f584
+_ZN6casino12PokerManager19getHighAndLowCardNoEi kind:function(thumb,size=0x26) addr:0x0212f5ac
+_ZN6casino12PokerManager11setGameCardEic kind:function(thumb,size=0x38) addr:0x0212f5d4
+_ZN6casino12PokerManager12changeCardNoEi kind:function(thumb,size=0x18) addr:0x0212f60c
+_ZN6casino18Casino_SlotMachineC1Ev kind:function(thumb,size=0x28) addr:0x0212f624
+_ZN6casino18Casino_SlotMachineD1Ev kind:function(thumb,size=0x18) addr:0x0212f64c
+_ZN6casino18Casino_SlotMachine9setupSlotEii kind:function(thumb,size=0x46) addr:0x0212f664
+_ZN6casino18Casino_SlotMachine9resetSlotEv kind:function(thumb,size=0x20) addr:0x0212f6ac
+_ZN6casino18Casino_SlotMachine10scrollSlotEv kind:function(thumb,size=0x66) addr:0x0212f6cc
+_ZN6casino18Casino_SlotMachine18setCoordinateImageEi kind:function(thumb,size=0x30) addr:0x0212f734
+_ZN6casino18Casino_SlotMachine12setReelCountEi kind:function(thumb,size=0x4) addr:0x0212f764
+_ZN6casino18Casino_SlotMachine9getResultEiNS_15Casino_SlotReel8REEL_POSE kind:function(thumb,size=0x14) addr:0x0212f768
+_ZN6casino10CasinoSlotC1Ev kind:function(thumb,size=0xc) addr:0x0212f77c
+_ZN6casino10CasinoSlot12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212f788
+_ZN6casino10CasinoSlotD1Ev kind:function(thumb,size=0x2) addr:0x0212f7c4
+_ZN6casino10CasinoSlot10initializeEv kind:function(thumb,size=0x9c) addr:0x0212f7c8
+_ZN6casino10CasinoSlot9terminateEv kind:function(thumb,size=0xc) addr:0x0212f864
+_ZN6casino10CasinoSlot7executeEv kind:function(thumb,size=0x5c) addr:0x0212f870
+_ZN6casino10CasinoSlot4drawEv kind:function(thumb,size=0x2) addr:0x0212f8cc
+_ZN6casino10CasinoSlot13playLightAnimEi kind:function(thumb,size=0x44) addr:0x0212f8d0
+_ZN6casino10CasinoSlot12playDarkAnimEi kind:function(thumb,size=0x44) addr:0x0212f914
+_ZN6casino10CasinoSlot11setSlotTypeEii kind:function(thumb,size=0x6c) addr:0x0212f958
+_ZN6casino10CasinoSlot7rotReelEit kind:function(thumb,size=0x2a) addr:0x0212f9c4
+_ZN6casino10CasinoSlot16getSlotStageNameEi kind:function(thumb,size=0x18) addr:0x0212f9f0
+_ZN6casino10CasinoSlot13stopEventAnimEv kind:function(thumb,size=0x2c) addr:0x0212fa08
+_ZN6casino10CasinoSlot10setUseReelEii kind:function(thumb,size=0x4e) addr:0x0212fa34
+_ZN6casino10CasinoSlot11turnLampOffEv kind:function(thumb,size=0x14) addr:0x0212fa84
+_ZN6casino10CasinoSlot16turnBigBingoAnimEv kind:function(thumb,size=0xe) addr:0x0212fa98
+_ZN6casino10CasinoSlot12turnLineLampEib kind:function(thumb,size=0x1c) addr:0x0212faa8
+_ZN6casino10CasinoSlot14setLampReelOffEv kind:function(thumb,size=0x24) addr:0x0212fac4
+_ZN6casino10CasinoSlot12setLineBingoEi kind:function(thumb,size=0xa) addr:0x0212fae8
+_ZN6casino10CasinoSlot12setBingoAnimEiii kind:function(thumb,size=0x2e) addr:0x0212faf4
+_ZN6casino10CasinoSlot14judgeBingoTypeEi kind:function(thumb,size=0xa) addr:0x0212fb24
+_ZN6casino10CasinoSlot14resetLineBingoEv kind:function(thumb,size=0x10) addr:0x0212fb30
+_ZN6casino10CasinoSlot14isSpecialBingoEv kind:function(thumb,size=0x20) addr:0x0212fb40
+_ZN6casino10CasinoSlot12getStageNameEv kind:function(thumb,size=0xc) addr:0x0212fb60
+_ZN6casino15Casino_SlotReelC1Ev kind:function(thumb,size=0x1c) addr:0x0212fb6c
+_ZN6casino15Casino_SlotReelD1Ev kind:function(thumb,size=0x2) addr:0x0212fb88
+_ZN6casino15Casino_SlotReel7setReelEii kind:function(thumb,size=0x54) addr:0x0212fb8c
+_ZN6casino15Casino_SlotReel15setStopImageNumEi kind:function(thumb,size=0x20) addr:0x0212fbe0
+_ZN6casino15Casino_SlotReel15setStopPositionEi kind:function(thumb,size=0x26) addr:0x0212fc00
+_ZN6casino15Casino_SlotReel9resetReelEv kind:function(thumb,size=0x18) addr:0x0212fc28
+_ZN6casino15Casino_SlotReel10scrollReelEv kind:function(thumb,size=0x98) addr:0x0212fc40
+_ZN6casino15Casino_SlotReel11rollSpeedUpEv kind:function(thumb,size=0x22) addr:0x0212fcd8
+_ZN6casino15Casino_SlotReel13rollSpeedDownEv kind:function(thumb,size=0x18) addr:0x0212fcfc
+_ZN6casino15Casino_SlotReel11reelRollingEv kind:function(thumb,size=0x1c) addr:0x0212fd14
+_ZN6casino15Casino_SlotReel17checkPassingPointEi kind:function(thumb,size=0x2a) addr:0x0212fd30
+_ZN6casino15Casino_SlotReel11getImageNumENS0_8REEL_POSE kind:function(thumb,size=0x44) addr:0x0212fd5c
+_ZN6casino15Casino_SlotReel13searchDeBoostEi kind:function(thumb,size=0x22) addr:0x0212fda0
+_ZN6casino11CasinoStageC1Ev kind:function(thumb,size=0x24) addr:0x0212fdc4
+_ZN6casino11CasinoStageD1Ev kind:function(thumb,size=0xc) addr:0x0212fde8
+_ZN6casino11CasinoStage12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212fdf4
+_ZN6casino11CasinoStage10initializeEv kind:function(thumb,size=0x68) addr:0x0212fe30
+_ZN6casino11CasinoStage9terminateEv kind:function(thumb,size=0x12) addr:0x0212fe98
+_ZN6casino11CasinoStage13setObjectDrawEiii kind:function(thumb,size=0x20) addr:0x0212feac
+_ZN6casino11Casino_Slot12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212fecc
+_ZN6casino11Casino_SlotC1Ev kind:function(thumb,size=0x1c) addr:0x0212ff08
+_ZN6casino11Casino_SlotD1Ev kind:function(thumb,size=0xe) addr:0x0212ff24
+_ZN6casino11Casino_Slot11setSlotTypeEii kind:function(thumb,size=0x26) addr:0x0212ff34
+_ZN6casino11Casino_Slot9resetSlotEv kind:function(thumb,size=0x26) addr:0x0212ff5c
+_ZN6casino11Casino_Slot7addCoinERi kind:function(thumb,size=0x40) addr:0x0212ff84
+_ZN6casino11Casino_Slot14instantAddCoinERii kind:function(thumb,size=0x64) addr:0x0212ffc4
+_ZN6casino11Casino_Slot7subCoinERi kind:function(thumb,size=0x34) addr:0x02130028
+_ZN6casino11Casino_Slot16getResultAllCoinEv kind:function(thumb,size=0x72) addr:0x0213005c
+_ZN6casino11Casino_Slot11runningSlotEv kind:function(thumb,size=0x1a) addr:0x021300d0
+_ZN6casino11Casino_Slot8cashCoinERi kind:function(thumb,size=0x30) addr:0x021300ec
+_ZN6casino11Casino_Slot11cashAllCoinERi kind:function(thumb,size=0x1c) addr:0x0213011c
+_ZN6casino11Casino_Slot9startSlotEv kind:function(thumb,size=0x26) addr:0x02130138
+_ZN6casino11Casino_Slot10showEffectEv kind:function(thumb,size=0x100) addr:0x02130160
+_ZN6casino14CasinoSlotCalc13getResultCoinERNS_18Casino_SlotMachineEii kind:function(thumb,size=0x12) addr:0x02130260
+_ZN6casino14CasinoSlotCalc14getResult5ReelERNS_18Casino_SlotMachineEii kind:function(thumb,size=0x6c) addr:0x02130274
+_ZN6casino14CasinoSlotCalc14getResult3ReelERNS_18Casino_SlotMachineEii kind:function(thumb,size=0x4c) addr:0x021302e0
+_ZN6casino14CasinoSlotCalc18getResult5ReelLineERNS_18Casino_SlotMachineEi kind:function(thumb,size=0xe8) addr:0x0213032c
+_ZN6casino14CasinoSlotCalc18getResult3ReelLineERNS_18Casino_SlotMachineEii kind:function(thumb,size=0x108) addr:0x02130414
+_ZN6casino14CasinoSlotCalc11getDiameterEi kind:function(thumb,size=0x30) addr:0x0213051c
+_ZN6casino14CasinoSlotCalc12get3DrumDataEiii kind:function(thumb,size=0x90) addr:0x0213054c
+_ZN6casino14CasinoSlotCalc12get5DrumDataEiii kind:function(thumb,size=0xc8) addr:0x021305dc
+_ZN6casino14CasinoSlotCalc11isReel3SlotEi kind:function(thumb,size=0x2c) addr:0x021306a4
+_ZN6casino14CasinoSlotCalc12getReelCountEi kind:function(thumb,size=0x12) addr:0x021306d0
+_ZN6casino14CasinoSlotCalc13getMaxBetCoinEi kind:function(thumb,size=0x12) addr:0x021306e4
+_ZN6casino14CasinoSlotCalc12getImageSizeEi kind:function(thumb,size=0xe) addr:0x021306f8
+_ZN6casino14CasinoSlotCalc15getMaxReelImageEi kind:function(thumb,size=0xc) addr:0x02130708
+_ZN6casino14CasinoSlotCalc15getBingoLineMaxEi kind:function(thumb,size=0x12) addr:0x02130714
+_ZN6casino21CasinoSlotEffect5Reel13playLightAnimEiii kind:function(thumb,size=0x130) addr:0x02130728
+_ZN6casino21CasinoSlotEffect5Reel12playDarkAnimEiii kind:function(thumb,size=0x120) addr:0x02130858
+_ZN6casino21CasinoSlotEffect5Reel16getSlotStageNameEi kind:function(thumb,size=0x20) addr:0x02130978
+_ZN6casino21CasinoSlotEffect5Reel11setLineLampEib kind:function(thumb,size=0x54) addr:0x02130998
+_ZN6casino21CasinoSlotEffect5Reel14setLampReelOffEv kind:function(thumb,size=0x28) addr:0x021309ec
+_ZN6casino21CasinoSlotEffect5Reel10setLampOffEv kind:function(thumb,size=0x9c) addr:0x02130a14
+_ZN6casino21CasinoSlotEffect5Reel12setBingoAnimEii kind:function(thumb,size=0x64) addr:0x02130ab0
+_ZN6casino21CasinoSlotEffect5Reel15setBigBingoAnimEv kind:function(thumb,size=0xb8) addr:0x02130b14
+_ZN6casino21CasinoSlotEffect3Reel10setLampOffEv kind:function(thumb,size=0x58) addr:0x02130bcc
+_ZN6casino21CasinoSlotEffect3Reel11setLineLampEib kind:function(thumb,size=0x54) addr:0x02130c24
+_ZN6casino21CasinoSlotEffect3Reel12setBingoAnimEi kind:function(thumb,size=0x1c) addr:0x02130c78
+_ZN6casino21CasinoSlotEffect3Reel13playLightAnimEi kind:function(thumb,size=0x88) addr:0x02130c94
+_ZN6casino21CasinoSlotEffect3Reel12playDarkAnimEi kind:function(thumb,size=0x88) addr:0x02130d1c
+_ZN4menu24MaterielMenuPokerBetcoin9menuSetupEv kind:function(thumb,size=0x68) addr:0x02130da4
+_ZN4menu24MaterielMenuPokerBetcoin11menuExecuteEv kind:function(thumb,size=0x10) addr:0x02130e0c
+_ZN4menu24MaterielMenuPokerBetcoin8menuDrawEv kind:function(thumb,size=0x2c) addr:0x02130e1c
+_ZN4menu24MaterielMenuPokerBetcoin10menuUpdateEv kind:function(thumb,size=0x1c) addr:0x02130e48
+_ZN4menu24MaterielMenuPokerBetcoin14updateBetInputEv kind:function(thumb,size=0x174) addr:0x02130e64
+_ZN4menu24MaterielMenuPokerBetcoin13updateMessageEv kind:function(thumb,size=0x4c) addr:0x02130fd8
+_ZN4menu24MaterielMenuPokerBetcoin11updateBlinkEv kind:function(thumb,size=0x38) addr:0x02131024
+_ZN4menu27MaterielMenuPokerChangecard9menuSetupEv kind:function(thumb,size=0xc0) addr:0x0213105c
+_ZN4menu27MaterielMenuPokerChangecard11menuExecuteEv kind:function(thumb,size=0x1a) addr:0x0213111c
+_ZN4menu27MaterielMenuPokerChangecard8menuDrawEv kind:function(thumb,size=0x68) addr:0x02131138
+_ZN4menu27MaterielMenuPokerChangecard10menuUpdateEv kind:function(thumb,size=0x64) addr:0x021311a0
+_ZN4menu27MaterielMenuPokerChangecard13messageUpdataEv kind:function(thumb,size=0x1ac) addr:0x02131204
+_ZN4menu27MaterielMenuPokerChangecard10menuUpdataEv kind:function(thumb,size=0x108) addr:0x021313b0
+_ZN4menu27MaterielMenuPokerChangecard10changeCardEv kind:function(thumb,size=0x3c) addr:0x021314b8
+_ZN4menu27MaterielMenuPokerChangecard15updateAnimationEv kind:function(thumb,size=0x108) addr:0x021314f4
+_ZN4menu27MaterielMenuPokerChangecard10setSoundNoEv kind:function(thumb,size=0x44) addr:0x021315fc
+_ZN4menu27MaterielMenuPokerChangecard23updateWinningCardEffectEv kind:function(thumb,size=0x50) addr:0x02131640
+_ZN4menu27MaterielMenuPokerChangecard14countUpWinCoinEv kind:function(thumb,size=0xa0) addr:0x02131690
+_ZN4menu27MaterielMenuPokerChangecard9selectYesEv kind:function(thumb,size=0x104) addr:0x02131730
+_ZN4menu27MaterielMenuPokerChangecard8selectNoEv kind:function(thumb,size=0x70) addr:0x02131834
+_ZN4menu27MaterielMenuPokerChangecard11showMessageEii kind:function(thumb,size=0x34) addr:0x021318a4
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW9menuSetupEv kind:function(thumb,size=0x98) addr:0x021318d8
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW11menuExecuteEv kind:function(thumb,size=0x10) addr:0x02131970
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW8menuDrawEv kind:function(thumb,size=0x66) addr:0x02131980
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW10menuUpdateEv kind:function(thumb,size=0x38) addr:0x021319e8
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW13messageUpdateEv kind:function(thumb,size=0x160) addr:0x02131a20
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW12statusUpdateEv kind:function(thumb,size=0x60) addr:0x02131b80
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW9selectYesEv kind:function(thumb,size=0xee) addr:0x02131be0
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW8selectNoEv kind:function(thumb,size=0x80) addr:0x02131cd0
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW17judgementHiAndLowEv kind:function(thumb,size=0xa4) addr:0x02131d50
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW11showMessageEii kind:function(thumb,size=0x34) addr:0x02131df4
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW13getCoinActionEv kind:function(thumb,size=0x10c) addr:0x02131e28
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW10actionFadeEv kind:function(thumb,size=0x100) addr:0x02131f34
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW11actionSwingEv kind:function(thumb,size=0x88) addr:0x02132034
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW10actionMoveEv kind:function(thumb,size=0x2e) addr:0x021320bc
+_ZN4menu29MaterielMenu_POKER_HIGHANDLOW10setSoundNoEv kind:function(thumb,size=0x38) addr:0x021320ec
+_ZN4menu27MaterielMenuPokerSelectcard9menuSetupEv kind:function(thumb,size=0xc8) addr:0x02132124
+_ZN4menu27MaterielMenuPokerSelectcard11menuExecuteEv kind:function(thumb,size=0x10) addr:0x021321ec
+_ZN4menu27MaterielMenuPokerSelectcard8menuDrawEv kind:function(thumb,size=0x7c) addr:0x021321fc
+_ZN4menu27MaterielMenuPokerSelectcard10menuUpdateEv kind:function(thumb,size=0x38) addr:0x02132278
+_ZN4menu27MaterielMenuPokerSelectcard13messageUpdateEv kind:function(thumb,size=0x21c) addr:0x021322b0
+_ZN4menu27MaterielMenuPokerSelectcard12statusUpdateEv kind:function(thumb,size=0x154) addr:0x021324cc
+_ZN4menu27MaterielMenuPokerSelectcard14doubleupUpdateEv kind:function(thumb,size=0x160) addr:0x02132620
+_ZN4menu27MaterielMenuPokerSelectcard13startDoubleupEv kind:function(thumb,size=0x7a) addr:0x02132780
+_ZN4menu27MaterielMenuPokerSelectcard11showMessageEii kind:function(thumb,size=0x34) addr:0x021327fc
+_ZN4menu27MaterielMenuPokerSelectcard13pokerOpenCardEb kind:function(thumb,size=0x7a) addr:0x02132830
+_ZN4menu27MaterielMenuPokerSelectcard16pokerReverseCardEv kind:function(thumb,size=0x70) addr:0x021328ac
+_ZN4menu27MaterielMenuPokerSelectcard10setSoundNoEv kind:function(thumb,size=0x38) addr:0x0213291c
+_ZN3dq65level13SlotDrum3Reel5setupEv kind:function(thumb,size=0x54) addr:0x02132954
+_ZN3dq65level13SlotDrum3Reel7cleanupEv kind:function(thumb,size=0x2) addr:0x021329a8
+_ZN3dq65level13SlotDrum5Reel5setupEv kind:function(thumb,size=0x54) addr:0x021329ac
+_ZN3dq65level13SlotDrum5Reel7cleanupEv kind:function(thumb,size=0x2) addr:0x02132a00
+_ZN4menu21MenuTemplate_materiel26MATERIEL_POKER_SELECT_CARDEPNS_8MenuItemEi kind:function(thumb,size=0x1c) addr:0x02132a04
+_ZN4menu21MenuTemplate_materiel26MATERIEL_POKER_SELECT_DEALEPNS_8MenuItemEi kind:function(thumb,size=0x1c) addr:0x02132a20
+_ZN4menu21MenuTemplate_materiel23MATERIEL_POKER_BET_COINEPNS_8MenuItemEi kind:function(thumb,size=0x1c) addr:0x02132a3c
+_ZN4menu21MenuTemplate_materiel25MATERIEL_POKER_HI_AND_LOWEPNS_8MenuItemEi kind:function(thumb,size=0x1c) addr:0x02132a58
+_ZN4menu21MenuTemplate_materiel19MATERIEL_GET_UPDOWNEPNS_8MenuItemE kind:function(thumb,size=0x14) addr:0x02132a74
+CAMERA_DISTANCE kind:data(any) addr:0x02132a88 local
+@644 kind:data(any) addr:0x02132a8c local
+bingoBonusTable$673 kind:data(any) addr:0x02132ab0 local
+@683 kind:data(any) addr:0x02132ae8 local
+bingoBonusTable$634 kind:data(any) addr:0x02132b24 local
+__sinit_CasinoCamera.cpp kind:function(thumb,size=0x50) addr:0x02132b6c local
+__sinit_CasinoPokerDraw.cpp kind:function(thumb,size=0x1c4) addr:0x02132bbc local
+.p__sinit_CasinoCamera.cpp kind:data(word) addr:0x02132d80 local
+.p__sinit_CasinoPokerDraw.cpp kind:data(word) addr:0x02132d84 local
+@1502 kind:data(any) addr:0x02132da0 local
+@1501 kind:data(any) addr:0x02132da2 local
+@1503 kind:data(any) addr:0x02132da4 local
+fov kind:data(any) addr:0x02132da6 local
+dir_offset kind:data(any) addr:0x02132da8 local
+position kind:data(any) addr:0x02132dac local
+@2033 kind:data(any) addr:0x02132e08 local
+@2032 kind:data(any) addr:0x02132e0c local
+@2034 kind:data(any) addr:0x02132e10 local
+_ZN6casino11CasinoPoker10stagePokerE kind:data(any) addr:0x02132f14
+@1447 kind:data(any) addr:0x02132f18 local
+@1515 kind:data(any) addr:0x02132f3c local
+cameraAngleZ kind:data(any) addr:0x02132f58 local
+cameraAngleY kind:data(any) addr:0x02132f5a local
+cameraAngleX kind:data(any) addr:0x02132f5c local
+_ZN6casino10CasinoSlot12stageSlot100E kind:data(any) addr:0x02132f60
+cameraDistance kind:data(any) addr:0x02132f64 local
+lampBlinkFrame kind:data(any) addr:0x02132f68 local
+@2180 kind:data(any) addr:0x02132f6c local
+_ZTVN6casino10CasinoSlotE kind:data(any) addr:0x02132f74
+_ZN6casino15CASINO_MAP_PATHE kind:data(any) addr:0x02132f90
+effectCameraAngle kind:data(any) addr:0x02132fa0 local
+_ZN6casino21CasinoSlotEffect5Reel11stageSlot10E kind:data(any) addr:0x02132fac
+@2083 kind:data(any) addr:0x02132fb8 local
+@2084 kind:data(any) addr:0x02132fc0 local
+@2085 kind:data(any) addr:0x02132fc8 local
+_ZN6casino21CasinoSlotEffect3Reel9stageSlotE kind:data(any) addr:0x02132fd0
+@2083 kind:data(any) addr:0x02132fd4 local
+_ZN3dq65level13SlotDrum3Reel9filename_E kind:data(any) addr:0x0213304c
+@215 kind:data(any) addr:0x02133050 local
+_ZN3dq65level13SlotDrum5Reel9filename_E kind:data(any) addr:0x0213307c
+@215 kind:data(any) addr:0x02133080 local
+menu$163 kind:data(any) addr:0x021330ac local
+menu$169 kind:data(any) addr:0x021330c0 local
+menu$180 kind:data(any) addr:0x021330d4 local
+menu$175 kind:data(any) addr:0x021330f2 local
+menu$157 kind:data(any) addr:0x02133110 local
+offset kind:bss addr:0x02133160 local
+_ZGVcamera_$1537 kind:bss addr:0x02133164 local
+distance kind:bss addr:0x02133168 local
+_ZN6casino13default_angleE kind:bss addr:0x0213316c local
+@1540 kind:bss addr:0x02133174 local
+camera_$1537 kind:bss addr:0x02133180 local
+_ZGVcasinoSystem$2207 kind:bss addr:0x02133290 local
+@2210 kind:bss addr:0x02133294 local
+casinoSystem$2207 kind:bss addr:0x021332a0 local
+_ZGVpokerAction$1424 kind:bss addr:0x021338ac local
+pokerAction$1424 kind:bss addr:0x021338b0 local
+_ZGVm_singleton$1776 kind:bss addr:0x0213397c local
+s_vertexLeftBottom kind:bss addr:0x02133980 local
+s_vertexRightBottom kind:bss addr:0x02133986 local
+s_vertexRightTop kind:bss addr:0x0213398c local
+s_vertexLeftTop kind:bss addr:0x02133992 local
+s_texCoordLeftTop kind:bss addr:0x02133998 local
+s_texCoordRightTop kind:bss addr:0x021339a0 local
+s_texCoordRightBottom kind:bss addr:0x021339a8 local
+s_texCoordLeftBottom kind:bss addr:0x021339b0 local
+@1779 kind:bss addr:0x021339b8 local
+s_vertex kind:bss addr:0x021339c4 local
+s_texCoord kind:bss addr:0x021339dc local
+_ZN6casino14PokerJudgement9sortCard_E kind:bss addr:0x02134604
+_ZGVcasinoPoker$1463 kind:bss addr:0x0213460c local
+@1466 kind:bss addr:0x02134610 local
+casinoPoker$1463 kind:bss addr:0x0213461c local
+s_pokerManager kind:bss addr:0x02134674 local
+_ZGVcasinoSlot$2189 kind:bss addr:0x0213479c local
+@2192 kind:bss addr:0x021347a0 local
+casinoSlot$2189 kind:bss addr:0x021347ac local
+_ZGVcasinoStage$2170 kind:bss addr:0x0213483c local
+@2173 kind:bss addr:0x02134840 local
+casinoStage$2170 kind:bss addr:0x0213484c local
+_ZGVcasinoSlot$1623 kind:bss addr:0x02135194 local
+@1626 kind:bss addr:0x02135198 local
+casinoSlot$1623 kind:bss addr:0x021351a4 local
+_ZN3dq65level13SlotDrum3Reel5addr_E kind:bss addr:0x02135304
+_ZN3dq65level13SlotDrum3Reel11loadSwitch_E kind:bss addr:0x02135308
+_ZN3dq65level13SlotDrum3Reel7binary_E kind:bss addr:0x0213530c
+_ZN3dq65level13SlotDrum3Reel10dataRegionE kind:bss addr:0x02135320
+_ZN3dq65level13SlotDrum5Reel5addr_E kind:bss addr:0x021354a0
+_ZN3dq65level13SlotDrum5Reel11loadSwitch_E kind:bss addr:0x021354a4
+_ZN3dq65level13SlotDrum5Reel7binary_E kind:bss addr:0x021354a8
+_ZN3dq65level13SlotDrum5Reel10dataRegionE kind:bss addr:0x021354bc
+_ZTVN6casino11CasinoPokerE kind:data(any) addr:0x02132f20
+_ZTVN6casino16PokerCardPolygonE kind:data(any) addr:0x02132e14
+_ZN6casino21CasinoSlotEffect5Reel12stageSlot100E kind:data(any) addr:0x02132fb0
+_ZN6casino21CasinoSlotEffect5Reel10stageSlot1E kind:data(any) addr:0x02132fb4
+_ZTVN4menu24MaterielMenuPokerBetcoinE kind:data(any) addr:0x02132fdc
+_ZTVN6casino15PokerActionFadeE kind:data(any) addr:0x02132dc8
+_ZTVN6casino15PokerActionMoveE kind:data(any) addr:0x02132dd8
+_ZTVN6casino18PokerActionReverseE kind:data(any) addr:0x02132de8
+_ZTVN6casino19PokerActionTabulateE kind:data(any) addr:0x02132df8
+_ZTVN6casino15PokerActionBaseE kind:data(any) addr:0x02132db8
+_ZTVN4menu27MaterielMenuPokerChangecardE kind:data(any) addr:0x02132ff8
+_ZTVN4menu29MaterielMenu_POKER_HIGHANDLOWE kind:data(any) addr:0x02133014
+_ZTVN4menu27MaterielMenuPokerSelectcardE kind:data(any) addr:0x02133030

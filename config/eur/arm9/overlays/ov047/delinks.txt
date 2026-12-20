@@ -1,0 +1,100 @@
+    .text       start:0x0218c9c0 end:0x0218e5d0 kind:code align:32
+    .rodata     start:0x0218e5d0 end:0x0218e5f0 kind:rodata align:4
+    .ctor       start:0x0218e5f0 end:0x0218e604 kind:rodata align:4
+    .bss        start:0x0218e620 end:0x0218e640 kind:bss align:32
+
+src/ov047/dsprot/dsprot_check.c:
+    complete
+    .text start:0x0218c9c0 end:0x0218cd60
+
+src/ov047/dsprot/dsprot_stubcheck.c:
+    complete
+    .text start:0x0218cf10 end:0x0218d380
+
+src/ov047/dsprot/dsprot_branch.c:
+    complete
+    .text start:0x0218d4a4 end:0x0218d4e0
+
+src/ov047/dsprot/dsprot_codecrypt_6d0.c:
+    complete
+    .text start:0x0218d6d0 end:0x0218d7a8
+
+src/ov047/dsprot/dsprot_owner.c:
+    complete
+    .text start:0x0218d824 end:0x0218d9b4
+    .rodata start:0x0218e5e8 end:0x0218e5f0
+
+src/ov047/dsprot/dsprot_crc.c:
+    complete
+    .text start:0x0218da2c end:0x0218dac0
+
+src/ov047/dsprot/dsprot_rom.c:
+    complete
+    .text start:0x0218dafc end:0x0218dfc4
+
+src/ov047/dsprot/dsprot_const.c:
+    complete
+    .text start:0x0218e03c end:0x0218e054
+
+src/ov047/dsprot/dsprot_rc4init.c:
+    complete
+    .text start:0x0218e118 end:0x0218e1a4
+
+src/ov047/dsprot/dsprot_rc4.c:
+    complete
+    .text start:0x0218e1a4 end:0x0218e234
+
+src/ov047/dsprot/dsprot_rc4decrypt.c:
+    complete
+    .text start:0x0218e234 end:0x0218e34c
+
+src/ov047/dsprot/dsprot_rc4encrypt.c:
+    complete
+    .text start:0x0218e34c end:0x0218e4d4
+
+src/ov047/dsprot/dsprot_rc4code.c:
+    complete
+    .text start:0x0218e4d4 end:0x0218e584
+
+src/ov047/dsprot/dsprot_codecrypt.c:
+    complete
+    .text start:0x0218d4e0 end:0x0218d6d0
+    .bss start:0x0218e620 end:0x0218e640
+
+src/ov047/dsprot/dsprot_dispatch.c:
+    complete
+    .text start:0x0218d7a8 end:0x0218d824
+    .ctor start:0x0218e5f8 end:0x0218e5fc
+
+src/ov047/dsprot/dsprot_tramp_checks.c:
+    complete
+    .text start:0x0218cd60 end:0x0218cf10
+    .rodata start:0x0218e5d0 end:0x0218e5e8
+    .ctor start:0x0218e5f0 end:0x0218e5f4
+
+src/ov047/dsprot/dsprot_tramp_stubs.c:
+    complete
+    .text start:0x0218d380 end:0x0218d4a4
+    .ctor start:0x0218e5f4 end:0x0218e5f8
+
+src/ov047/dsprot/dsprot_tramp_owner.c:
+    complete
+    .text start:0x0218d9b4 end:0x0218da2c
+
+src/ov047/dsprot/dsprot_tramp_crc.c:
+    complete
+    .text start:0x0218dac0 end:0x0218dafc
+
+src/ov047/dsprot/dsprot_tramp_rom.c:
+    complete
+    .text start:0x0218dfc4 end:0x0218e03c
+
+src/ov047/dsprot/dsprot_tramp_const.c:
+    complete
+    .text start:0x0218e054 end:0x0218e118
+    .ctor start:0x0218e5fc end:0x0218e600
+
+src/ov047/dsprot/dsprot_init_rc4.c:
+    complete
+    .text start:0x0218e584 end:0x0218e5d0
+    .ctor start:0x0218e600 end:0x0218e604

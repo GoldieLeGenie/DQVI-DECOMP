@@ -1,0 +1,256 @@
+#pragma ipa file
+#include "main/cmn/CommonCalculate.hpp"
+#include "main/dss/Matrix43.hpp"
+#include <nitro/fx/fx_atan.h>
+#include "main/script/ScriptSleepOffset.hpp"   // its 6 objects are this unit's .data (built by its static initializer)
+
+// constants of functions the linker drops (unkfunc_unused_*); they are laid out in the
+// order those functions use them, not in the order they are defined
+static const short s_unusedCalcShortA = 0x1000;
+static const short s_unusedCalcShortB = 0x2000;
+static const int s_unusedCalcIntA = 0xd;
+static const int s_unusedCalcIntB = 0x18;
+
+THUMB void cmn::CommonCalculate::getDirByIdx(short dir, dss::Fix32Vector3& vec)
+{
+    vec.set(0, 0, 0x1000);
+    dss::Matrix43 mtx;
+    mtx.setRotY(dir);
+    vec = mtx * vec;
+}
+
+THUMB bool cmn::CommonCalculate::simpleAreaInCheck(dss::Fix32Vector3& min, dss::Fix32Vector3& max, dss::Fix32Vector3 pos)
+{
+    if (min.vx <= pos.vx && max.vx >= pos.vx && min.vy <= pos.vy && max.vy >= pos.vy && min.vz <= pos.vz && max.vz >= pos.vz) {
+        return true;
+    }
+    return false;
+}
+
+THUMB bool cmn::CommonCalculate::areaCheck(dss::Fix32Vector3& pos, short dir, dss::Fix32Vector3& min, dss::Fix32Vector3& max, int check, int type)
+{
+    if (min.vx < pos.vx && max.vx > pos.vx && min.vy < pos.vy && max.vy > pos.vy && min.vz < pos.vz && max.vz > pos.vz) {
+        if (type == 7) {
+            return false;
+        }
+        if (check == 0) {
+            return true;
+        }
+    } else {
+        if (type == 6) {
+            return false;
+        }
+        if (check == 0) {
+            return true;
+        }
+    }
+    dss::Fix32Vector3 diff = (min + max) / 2 - pos;
+    dss::Fix32Vector3 dirVec;
+    switch (check) {
+        case 1:
+            getDirByIdx(dir, dirVec);
+            break;
+        case 2:
+            dirVec.set(0, 0, 0x1000);
+            break;
+        case 3:
+            dirVec.set(0x1000, 0, 0);
+            break;
+        case 4:
+            dirVec.set(0, 0, -0x1000);
+            break;
+        case 5:
+            dirVec.set(-0x1000, 0, 0);
+            break;
+    }
+    dss::Fix32 dot = dirVec * diff;
+    if (check == 1) {
+        if ((dot > dss::Fix32(0L) && type == 6) || (dot < dss::Fix32(0L) && type == 7)) {
+            return true;
+        }
+    } else if (dot > dss::Fix32(0L)) {
+        return true;
+    }
+    return false;
+}
+
+// is dir within 1/16 turn of the param's direction (8 directions); param 2 is the back, around 0x8000
+THUMB bool cmn::CommonCalculate::isDirScriptParam8(int param, short dir)
+{
+    short checkDir[8] = {0x0000, -0x4000, (short)0x8000, 0x4000, -0x2000, -0x6000, 0x6000, 0x2000};
+    if (param != 2) {
+        int ret = 0;
+        short check = checkDir[param];
+        if (check - 0x1000 <= dir && dir < check + 0x1000) {
+            ret = 1;
+        }
+        if (ret) {
+            return true;
+        }
+        return false;
+    }
+    if (dir >= 0x7000 || dir < -0x7000) {
+        return true;
+    }
+    return false;
+}
+
+// is dir within 1/8 turn of the param's direction (4 directions); param 2 is the back, around 0x8000
+THUMB bool cmn::CommonCalculate::isDirScriptParam4(int param, short dir)
+{
+    short checkDir[4] = {0x0000, -0x4000, (short)0x8000, 0x4000};
+    if (param != 2) {
+        int ret = 0;
+        short check = checkDir[param];
+        if (check - 0x2000 <= dir && dir < check + 0x2000) {
+            ret = 1;
+        }
+        if (ret) {
+            return true;
+        }
+        return false;
+    }
+    if (dir >= 0x6000 || dir < -0x6000) {
+        return true;
+    }
+    return false;
+}
+
+THUMB int cmn::CommonCalculate::getFrameByVector(dss::Fix32Vector3& start, dss::Fix32Vector3& target, dss::Fix32 speed)
+{
+    if (speed == dss::Fix32(0L)) {
+        return 0;
+    }
+    return dss::max<int>(((target - start) / speed).length().value / 0x1000, 1);
+}
+
+THUMB dss::Fix32Vector3 cmn::CommonCalculate::setVecByParam(int x, int y, int z)
+{
+    dss::Fix32Vector3 vec;
+    vec.vx.value = x;
+    vec.vy.value = y;
+    vec.vz.value = z;
+    return vec;
+}
+
+THUMB short cmn::CommonCalculate::getIdxByParam(unsigned char param)
+{
+    switch (param) {
+        case 0:
+            return 0;
+        case 1:
+            return 0x4000;
+        case 2:
+            return (short)0x8000;
+        case 3:
+            return (short)0xc000;
+    }
+    return 0;
+}
+
+THUMB dss::Fix32Vector3 cmn::CommonCalculate::getAxisMoveTargetByParam(unsigned int axis, unsigned int type, int value, dss::Fix32Vector3& base)
+{
+    dss::Fix32Vector3 target(base);
+    dss::Fix32 add;
+    add.value = value;
+    if (type == 1) {
+        switch (axis) {
+            case 0:
+                target.vx += add;
+                break;
+            case 1:
+                target.vy += add;
+                break;
+            case 2:
+                target.vz += add;
+                break;
+        }
+    } else if (type == 0) {
+        switch (axis) {
+            case 0:
+                target.vx = add;
+                break;
+            case 1:
+                target.vy = add;
+                break;
+            case 2:
+                target.vz = add;
+                break;
+        }
+    }
+    return target;
+}
+
+THUMB void cmn::CommonCalculate::getIdxByVec(short& idx, dss::Fix32Vector3& vec)
+{
+    bool zero = false;
+    if (vec.vx == dss::Fix32(0L)) {
+        if (vec.vz == dss::Fix32(0L)) {
+            zero = true;
+        }
+    }
+    if (!zero) {
+        idx = FX_Atan2Idx(vec.vx.value, vec.vz.value);
+    }
+}
+
+THUMB dss::Fix32 cmn::CommonCalculate::getCosValueBy15(int angle, int max)
+{
+    if (angle >= max) {
+        angle %= max;
+    }
+    int table[13];
+    table[0] = 0x1000;
+    table[1] = 0xf74;
+    table[2] = 0xddb;
+    table[3] = 0xb50;
+    table[4] = 0x800;
+    table[5] = 0x424;
+    table[6] = 0;
+    table[7] = -0x424;
+    table[8] = -0x800;
+    table[9] = -0xb50;
+    table[10] = -0xddb;
+    table[11] = -0xf74;
+    table[12] = -0x1000;
+    int step = max / 24;
+    int index = angle * 24 / max;
+    int rest = angle % step;
+    dss::Fix32 cos2;
+    dss::Fix32 cos1;
+    dss::Fix32 value;
+    if (index < 12) {
+        cos1.value = table[index];
+        cos2.value = table[index + 1];
+    } else {
+        cos1.value = table[24 - index];
+        cos2.value = table[24 - (index + 1)];
+    }
+    value = (cos2 * rest + cos1 * (step - rest)) / step;
+    return value;
+}
+
+// unreferenced (dead-stripped): only places the ScriptSleepOffset.hpp objects in the ROM .data order
+char unusedCommonCalculate[16];
+
+THUMB const short* getUnusedCalcShortA()
+{
+    return &s_unusedCalcShortA;
+}
+
+THUMB const short* getUnusedCalcShortB()
+{
+    return &s_unusedCalcShortB;
+}
+
+THUMB const int* getUnusedCalcIntA()
+{
+    return &s_unusedCalcIntA;
+}
+
+THUMB const int* getUnusedCalcIntB()
+{
+    return &s_unusedCalcIntB;
+}
+
+#pragma thumb on

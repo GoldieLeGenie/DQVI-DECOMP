@@ -1,0 +1,157 @@
+    .text       start:0x02177420 end:0x02183a28 kind:code align:32
+    .rodata     start:0x02183a28 end:0x02183f94 kind:rodata align:4
+    .init       start:0x02183f94 end:0x0218473c kind:code align:4
+    .ctor       start:0x0218473c end:0x02184740 kind:rodata align:4
+    .data       start:0x02184760 end:0x02187340 kind:data align:32
+    .bss        start:0x02187340 end:0x02189fc0 kind:bss align:32
+
+src/ov013/ov013_entry.cpp:
+    complete
+    .text start:0x02177420 end:0x02177424
+
+src/ov013/materielmenu/shop/MaterielMenu_SHOP_MANAGER.cpp:
+    complete
+    .text start:0x0217b7e4 end:0x0217bb90
+    .bss start:0x02187990 end:0x021879d0
+
+src/ov013/materielmenu/MaterielMenuPlayerControl.cpp:
+    complete
+    .text start:0x0217fd84 end:0x0217fdf0
+    .bss start:0x02189e84 end:0x02189eb0
+
+src/ov013/materielmenu/MaterielMenu_SAVE.cpp:
+    complete
+    .text start:0x02179d1c end:0x0217abcc
+    .data start:0x021847f4 end:0x02184810
+
+src/ov013/materielmenu/MaterielMenu_SAVE_map.cpp:
+    complete
+    .data start:0x02184810 end:0x0218481c
+
+src/ov013/materielmenu/NameKeyboard.cpp:
+    complete
+    .text start:0x0217abcc end:0x0217b7e4
+
+src/ov013/profile/ProfileData.cpp:
+    complete
+    .text start:0x021827dc end:0x02183600
+    .data start:0x021872e4 end:0x02187304
+
+src/ov013/profile/Profile.cpp:
+    complete
+    .text start:0x02180b08 end:0x02180d24
+    .data start:0x02187220 end:0x02187230
+
+src/ov013/profile/ProfileCollect.cpp:
+    complete
+    .text start:0x02180d24 end:0x02180f50
+    .data start:0x02187230 end:0x02187268
+
+src/ov013/profile/ProfileDeliver.cpp:
+    complete
+    .text start:0x02180f50 end:0x02181150
+
+src/ov013/materielmenu/MaterielMenu_SlotEnter.cpp:
+    complete
+    .text start:0x02177a4c end:0x02177b70
+    .data start:0x0218477c end:0x02184798
+    .bss start:0x02187340 end:0x02187344
+
+src/ov013/materielmenu/MaterielMenu_LoadName.cpp:
+    complete
+    .text start:0x02177b70 end:0x02177d04
+    .data start:0x02184798 end:0x021847b4
+
+src/ov013/materielmenu/MaterielMenu_LOAD.cpp:
+    complete
+    .text start:0x02177d04 end:0x02178b70
+    .rodata start:0x02183a28 end:0x02183a58
+    .data start:0x021847b4 end:0x021847d4
+
+src/ov013/materielmenu/MaterielMenu_PokerEnter.cpp:
+    complete
+    .text start:0x02183600 end:0x021836c4
+    .data start:0x02187304 end:0x02187320
+
+src/ov013/materielmenu/MaterielMenu_RUIDA.cpp:
+    complete
+    .text start:0x021836c4 end:0x02183a28
+    .rodata start:0x02183f84 end:0x02183f94
+    .data start:0x02187320 end:0x02187340
+
+src/ov013/materielmenu/MaterielMenu_SUSPEND.cpp:
+    complete
+    .text start:0x02180a64 end:0x02180b08
+    .data start:0x02187204 end:0x02187220
+
+src/ov013/materielmenu/MaterielMenu_TALK.cpp:
+    complete
+    .text start:0x02181934 end:0x02181b14
+    .data start:0x02187274 end:0x02187290
+
+src/ov013/materielmenu/MaterielMenu_CHOICE.cpp:
+    complete
+    .text start:0x02181b14 end:0x02181d08
+    .data start:0x02187290 end:0x021872ac
+
+src/ov013/materielmenu/MaterielMenu_ARENA_ENTRY.cpp:
+    complete
+    .text start:0x02181d08 end:0x021820b4
+    .data start:0x021872ac end:0x021872c8
+
+src/ov013/materielmenu/MaterielMenu_ARENA.cpp:
+    complete
+    .text start:0x021820b4 end:0x021827dc
+    .data start:0x021872c8 end:0x021872e4
+
+src/ov013/materielmenu/MaterielMenu_SLOT.cpp:
+    complete
+    .text start:0x02177424 end:0x02177a4c
+    .data start:0x02184760 end:0x0218477c
+
+src/ov013/materielmenu/MaterielMenuMessage.cpp:
+    complete
+    .text start:0x0217fdf0 end:0x021802e4
+
+src/ov013/materielmenu/MenuTemplate_materiel_ov013.cpp:
+    complete
+    .text start:0x021802e4 end:0x02180a64
+    .data start:0x021868c4 end:0x02187204
+    .bss start:0x02189eb0 end:0x02189eb8
+
+
+src/ov013/materielmenu/MaterielMenu_NameEdit.cpp:
+    complete
+    .text start:0x02178b70 end:0x02179d1c
+    .data start:0x021847d4 end:0x021847f4
+    .bss start:0x02187344 end:0x02187990
+
+src/ov013/materielmenu/MaterielMenuInstances.cpp:
+    complete
+    .init start:0x02183f94 end:0x0218473c
+    .ctor start:0x0218473c end:0x02184740
+    .data start:0x02184b98 end:0x02184bb0
+    .bss start:0x021879d0 end:0x02189e84
+
+src/ov013/materielmenu/MenuJournalDraw.cpp:
+    complete
+    .text start:0x0217bb90 end:0x0217c0ac
+    .rodata start:0x02183a58 end:0x02183abc
+    .data start:0x0218481c end:0x02184b98
+
+src/ov013/materielmenu/MaterielMenuWindowDraw.cpp:
+    complete
+    .text start:0x0217f724 end:0x0217fd84
+    .rodata start:0x02183f68 end:0x02183f84
+    .data start:0x021867e4 end:0x021868c4
+
+src/ov013/materielmenu/MaterielMenuDrawParts.cpp:
+    complete
+    .text start:0x0217c0ac end:0x0217f724
+    .rodata start:0x02183abc end:0x02183f68
+    .data start:0x02184bb0 end:0x021867e4
+src/ov013/profile/SaveLoad.cpp:
+    complete
+    .text start:0x02181150 end:0x02181934
+    .data start:0x02187268 end:0x02187274
+    .bss start:0x02189eb8 end:0x02189fc0

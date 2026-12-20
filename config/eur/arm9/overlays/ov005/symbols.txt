@@ -1,0 +1,194 @@
+ov005_entry kind:function(thumb,size=0x2) addr:0x0212d1e0
+_Z12printWhDebugPKcz kind:function(thumb,size=0x6) addr:0x0212d1e4
+_Z16changeWhSysStatei kind:function(thumb,size=0xc) addr:0x0212d1ec
+_Z10setWhErrori kind:function(thumb,size=0x14) addr:0x0212d1f8
+_Z16setWhParentParamv kind:function(thumb,size=0x30) addr:0x0212d20c
+_Z24onSetParentParamCallbackPv kind:function(thumb,size=0x40) addr:0x0212d23c
+_Z17setWhParentWepKeyv kind:function(thumb,size=0x44) addr:0x0212d27c
+_Z25onSetParentWepKeyCallbackPv kind:function(thumb,size=0x24) addr:0x0212d2c0
+_Z13startWhParentv kind:function(thumb,size=0x38) addr:0x0212d2e4
+_Z21onStartParentCallbackPv kind:function(thumb,size=0xa0) addr:0x0212d31c
+_Z15startWhParentMPv kind:function(thumb,size=0x64) addr:0x0212d3bc
+_Z23onStartParentMPCallbackPv kind:function(thumb,size=0x94) addr:0x0212d420
+_Z23startWhParentKeySharingv kind:function(thumb,size=0x24) addr:0x0212d4b4
+_Z21endWhParentKeySharingv kind:function(thumb,size=0x2c) addr:0x0212d4d8
+_Z13endWhParentMPv kind:function(thumb,size=0x24) addr:0x0212d504
+_Z21onEndParentMPCallbackPv kind:function(thumb,size=0x20) addr:0x0212d528
+_Z11endWhParentv kind:function(thumb,size=0x1c) addr:0x0212d548
+_Z19onEndParentCallbackPv kind:function(thumb,size=0x16) addr:0x0212d564
+_Z11startWhScanPFvP9WMBssDescEPKht kind:function(thumb,size=0x48) addr:0x0212d57c
+_Z17scanWhNextChannelv kind:function(thumb,size=0x90) addr:0x0212d5c4
+_Z19onStartScanCallbackPv kind:function(thumb,size=0xd4) addr:0x0212d654
+_Z9endWhScanv kind:function(thumb,size=0x20) addr:0x0212d728
+_Z10stopWhScanv kind:function(thumb,size=0x1c) addr:0x0212d748
+_Z17onEndScanCallbackPv kind:function(thumb,size=0x48) addr:0x0212d764
+_Z16setWhChildWepKeyv kind:function(thumb,size=0x44) addr:0x0212d7ac
+_Z24onSetChildWepKeyCallbackPv kind:function(thumb,size=0x24) addr:0x0212d7f0
+_Z19startWhChildConnectv kind:function(thumb,size=0x5c) addr:0x0212d814
+_Z22onStartConnectCallbackPv kind:function(thumb,size=0x8c) addr:0x0212d870
+_Z14startWhChildMPv kind:function(thumb,size=0x48) addr:0x0212d8fc
+_Z22onStartChildMPCallbackPv kind:function(thumb,size=0x98) addr:0x0212d944
+_Z22startWhChildKeySharingv kind:function(thumb,size=0x3c) addr:0x0212d9dc
+_Z20endWhChildKeySharingv kind:function(thumb,size=0x40) addr:0x0212da18
+_Z12endWhChildMPv kind:function(thumb,size=0x24) addr:0x0212da58
+_Z20onEndChildMPCallbackPv kind:function(thumb,size=0x22) addr:0x0212da7c
+_Z17disconnectWhChildv kind:function(thumb,size=0x28) addr:0x0212daa0
+_Z18onEndChildCallbackPv kind:function(thumb,size=0x16) addr:0x0212dac8
+_Z14requestWhResetv kind:function(thumb,size=0x24) addr:0x0212dae0
+_Z15onResetCallbackPv kind:function(thumb,size=0x20) addr:0x0212db04
+_Z15onWhEndCallbackPv kind:function(thumb,size=0x18) addr:0x0212db24
+_Z9setWhGgidj kind:function(thumb,size=0xc) addr:0x0212db3c
+_Z20setWhJudgeAcceptFuncPFiPvE kind:function(thumb,size=0x18) addr:0x0212db48
+_Z18getWhConnectBitmapv kind:function(thumb,size=0xc) addr:0x0212db60
+_Z13getWhSysStatev kind:function(thumb,size=0xc) addr:0x0212db6c
+_Z17getWhSysStateNamev kind:function(thumb,size=0x8c) addr:0x0212db78
+_Z14printWhBssDescP9WMBssDesc kind:function(thumb,size=0x160) addr:0x0212dc04
+_Z21startWhMeasureChannelv kind:function(thumb,size=0x80) addr:0x0212dd64
+_Z20measureWhNextChannelt kind:function(thumb,size=0x70) addr:0x0212dde4
+_Z24onMeasureChannelCallbackPv kind:function(thumb,size=0x68) addr:0x0212de54
+_Z16measureWhChannelPFvPvEt kind:function(thumb,size=0x12) addr:0x0212debc
+_Z16getWhBestChannelv kind:function(thumb,size=0x1c) addr:0x0212ded0
+_Z21selectWhRandomChannelt kind:function(thumb,size=0x8c) addr:0x0212deec
+_Z6initWhv kind:function(thumb,size=0x64) addr:0x0212df78
+_Z20onWhIndicateCallbackPv kind:function(thumb,size=0x10) addr:0x0212dfdc
+_Z8initWhWMv kind:function(thumb,size=0x30) addr:0x0212dfec
+_Z22onWhInitializeCallbackPv kind:function(thumb,size=0x44) addr:0x0212e01c
+_Z15connectWhParentittt kind:function(thumb,size=0x78) addr:0x0212e060
+_Z14connectWhChildiP9WMBssDesc kind:function(thumb,size=0x60) addr:0x0212e0d8
+_Z15getWhSharedDatat kind:function(thumb,size=0x18) addr:0x0212e138
+_Z17stepWhDataSharingPKv kind:function(thumb,size=0x38) addr:0x0212e150
+_Z7resetWhv kind:function(thumb,size=0x30) addr:0x0212e188
+_Z10finalizeWhv kind:function(thumb,size=0xc0) addr:0x0212e1b8
+_Z5endWhv kind:function(thumb,size=0x30) addr:0x0212e278
+_Z21setWhIndicateCallbackPFvPvE kind:function(thumb,size=0xc) addr:0x0212e2a8
+_Z16getWhBeaconCountv kind:function(thumb,size=0xc) addr:0x0212e2b4
+_Z15setWhForceErrori kind:function(thumb,size=0xc) addr:0x0212e2c0
+_ZN10MPExchange17updateFinishReadyEv kind:function(thumb,size=0x1a) addr:0x0212e2cc
+_ZN10MPExchange16updateSelectRoleEv kind:function(thumb,size=0x50) addr:0x0212e2e8
+_ZN10MPExchange17updateParentLobbyEv kind:function(thumb,size=0xcc) addr:0x0212e338
+_ZN10MPExchange16updateChildReadyEv kind:function(thumb,size=0x50) addr:0x0212e404
+_ZN10MPExchange15updateChildScanEv kind:function(thumb,size=0xa8) addr:0x0212e454
+_ZN10MPExchange16updateSelectScanEv kind:function(thumb,size=0x70) addr:0x0212e4fc
+_ZN10MPExchange18updateChildConnectEv kind:function(thumb,size=0x24) addr:0x0212e56c
+_ZN10MPExchange16updateParentExecEv kind:function(thumb,size=0x98) addr:0x0212e590
+_ZN10MPExchange15updateChildExecEv kind:function(thumb,size=0x64) addr:0x0212e628
+_ZN10MPExchange16updateSelectNextEv kind:function(thumb,size=0x1c) addr:0x0212e68c
+_ZN10MPExchange14receivePacketsEv kind:function(thumb,size=0x124) addr:0x0212e6a8
+_ZN10MPExchange10sendPacketEv kind:function(thumb,size=0x68) addr:0x0212e7cc
+_ZN10MPExchange13printChildrenEv kind:function(thumb,size=0x9c) addr:0x0212e834
+_ZN10MPExchange11setSendDataEPN6status10DREAM_DATAE kind:function(thumb,size=0x36) addr:0x0212e8d0
+_ZN10MPExchange15getReceivedDataEv kind:function(thumb,size=0x16) addr:0x0212e908
+_ZN10MPExchange5startEv kind:function(thumb,size=0xa8) addr:0x0212e920
+_ZN10MPExchange18startRoleSelectionEv kind:function(thumb,size=0x14) addr:0x0212e9c8
+_ZN10MPExchange6updateEv kind:function(thumb,size=0x164) addr:0x0212e9dc
+_ZN10MPExchange17updateDataSharingEv kind:function(thumb,size=0x68) addr:0x0212eb40
+_ZN10MPExchange7setModeEi kind:function(thumb,size=0xe) addr:0x0212eba8
+_ZN10MPExchange11getModeNameEi kind:function(thumb,size=0x11c) addr:0x0212ebb8
+_ZN10MPExchange12updateCommonEv kind:function(thumb,size=0x2) addr:0x0212ecd4
+_ZN10MPExchange14updateGameInfoEi kind:function(thumb,size=0x48) addr:0x0212ecd8
+_ZN10MPExchange21onSetGameInfoCallbackEPv kind:function(thumb,size=0x2) addr:0x0212ed20
+_ZN10MPExchange20onIndicationCallbackEPv kind:function(thumb,size=0x14) addr:0x0212ed24
+_ZN10MPExchange14onScanCallbackEP9WMBssDesc kind:function(thumb,size=0x14c) addr:0x0212ed38
+_ZN10MPExchange11startParentEti kind:function(thumb,size=0x40) addr:0x0212ee84
+_ZN10MPExchange9startScanEi kind:function(thumb,size=0x24) addr:0x0212eec4
+_ZN10MPExchange6finishEv kind:function(thumb,size=0x12) addr:0x0212eee8
+_ZN10MPExchange5abortEv kind:function(thumb,size=0x12) addr:0x0212eefc
+_ZN10MPExchange18updateStopToReady0Ev kind:function(thumb,size=0x38) addr:0x0212ef10
+_ZN10MPExchange18updateStopToReady1Ev kind:function(thumb,size=0x16) addr:0x0212ef48
+_ZN10MPExchange20updateLightErrorInitEv kind:function(thumb,size=0x12) addr:0x0212ef60
+_ZN10MPExchange20updateLightErrorWaitEv kind:function(thumb,size=0x1a) addr:0x0212ef74
+_ZN10MPExchange16updateFatalErrorEv kind:function(thumb,size=0x50) addr:0x0212ef90
+_ZN14MPExchangeRole11getNextRoleEv kind:function(thumb,size=0x1e) addr:0x0212efe0
+_ZN14MPExchangeRole10buildTableEv kind:function(thumb,size=0x78) addr:0x0212f000
+_ZN14MPExchangeRole7advanceEv kind:function(thumb,size=0x94) addr:0x0212f078
+_ZN14MPExchangeRole10printTableEv kind:function(thumb,size=0x98) addr:0x0212f10c
+_ZN14MPExchangeRole12restartTimerEv kind:function(thumb,size=0x14) addr:0x0212f1a4
+_ZN14MPExchangeRole10isTimedOutEv kind:function(thumb,size=0x70) addr:0x0212f1b8
+s_anyBssid kind:data(any) addr:0x0212f228 local
+@1949 kind:data(any) addr:0x0212f240 local
+@1950 kind:data(any) addr:0x0212f244 local
+@1951 kind:data(any) addr:0x0212f258 local
+@1952 kind:data(any) addr:0x0212f26c local
+@1953 kind:data(any) addr:0x0212f284 local
+@1954 kind:data(any) addr:0x0212f298 local
+@1955 kind:data(any) addr:0x0212f2b0 local
+@1956 kind:data(any) addr:0x0212f2c8 local
+@1957 kind:data(any) addr:0x0212f2e0 local
+@1958 kind:data(any) addr:0x0212f2fc local
+@1959 kind:data(any) addr:0x0212f318 local
+@1960 kind:data(any) addr:0x0212f32c local
+@1966 kind:data(any) addr:0x0212f340 local
+@1967 kind:data(any) addr:0x0212f354 local
+@1968 kind:data(any) addr:0x0212f368 local
+@1969 kind:data(any) addr:0x0212f38c local
+@1970 kind:data(any) addr:0x0212f3a4 local
+@1971 kind:data(any) addr:0x0212f3ac local
+@1972 kind:data(any) addr:0x0212f3b4 local
+@1973 kind:data(any) addr:0x0212f3b8 local
+@1974 kind:data(any) addr:0x0212f3d4 local
+@1975 kind:data(any) addr:0x0212f3f0 local
+@1976 kind:data(any) addr:0x0212f40c local
+@1977 kind:data(any) addr:0x0212f428 local
+@1978 kind:data(any) addr:0x0212f444 local
+@1979 kind:data(any) addr:0x0212f460 local
+@1980 kind:data(any) addr:0x0212f47c local
+@1981 kind:data(any) addr:0x0212f498 local
+@1982 kind:data(any) addr:0x0212f4b4 local
+@1983 kind:data(any) addr:0x0212f4d4 local
+@1984 kind:data(any) addr:0x0212f4f0 local
+@1985 kind:data(any) addr:0x0212f50c local
+@1986 kind:data(any) addr:0x0212f528 local
+@1987 kind:data(any) addr:0x0212f550 local
+@1988 kind:data(any) addr:0x0212f57c local
+@1989 kind:data(any) addr:0x0212f5a0 local
+_ZTV10MPExchange kind:data(any) addr:0x0212f5c4
+@1643 kind:data(any) addr:0x0212f5fc local
+@1663 kind:data(any) addr:0x0212f60c local
+@1664 kind:data(any) addr:0x0212f618 local
+@1937 kind:data(any) addr:0x0212f624 local
+@1938 kind:data(any) addr:0x0212f638 local
+@1939 kind:data(any) addr:0x0212f654 local
+@1986 kind:data(any) addr:0x0212f664 local
+@2013 kind:data(any) addr:0x0212f674 local
+@2014 kind:data(any) addr:0x0212f684 local
+@2015 kind:data(any) addr:0x0212f69c local
+@2016 kind:data(any) addr:0x0212f6b4 local
+@2017 kind:data(any) addr:0x0212f6c4 local
+@2018 kind:data(any) addr:0x0212f6d8 local
+@2019 kind:data(any) addr:0x0212f6ec local
+@2020 kind:data(any) addr:0x0212f700 local
+@2021 kind:data(any) addr:0x0212f718 local
+@2022 kind:data(any) addr:0x0212f72c local
+@2023 kind:data(any) addr:0x0212f740 local
+@2024 kind:data(any) addr:0x0212f758 local
+@2025 kind:data(any) addr:0x0212f76c local
+@2026 kind:data(any) addr:0x0212f780 local
+@2027 kind:data(any) addr:0x0212f798 local
+@2028 kind:data(any) addr:0x0212f7ac local
+@2029 kind:data(any) addr:0x0212f7c4 local
+@2030 kind:data(any) addr:0x0212f7dc local
+@2031 kind:data(any) addr:0x0212f7f0 local
+@2032 kind:data(any) addr:0x0212f804 local
+@2077 kind:data(any) addr:0x0212f814 local
+@2078 kind:data(any) addr:0x0212f81c local
+@2181 kind:data(any) addr:0x0212f834 local
+s_myAid kind:bss addr:0x0212f840 local
+s_wepKey kind:bss addr:0x0212f8a0
+s_scanParam kind:bss addr:0x0212f8c0
+s_ssid kind:bss addr:0x0212f8e0
+s_parentParamBuf kind:bss addr:0x0212f900 local
+s_scanBufBuf kind:bss addr:0x0212f940 local
+s_dsSetBuf kind:bss addr:0x0212fa00 local
+s_sendBuf kind:bss addr:0x0212fc00 local
+s_recvBuf kind:bss addr:0x0212fe00 local
+s_dsInfoBuf kind:bss addr:0x02130240 local
+s_keySetBufBuf kind:bss addr:0x02130a60 local
+s_wmBuf kind:bss addr:0x02131280 local
+_ZN10MPExchange16debugFrameCount_E kind:bss addr:0x02132180
+_ZN10MPExchange18indicationCounter_E kind:bss addr:0x02132184
+_ZN10MPExchange12parentCount_E kind:bss addr:0x02132188
+_ZN10MPExchange9scanning_E kind:bss addr:0x0213218c
+_ZN10MPExchange10connected_E kind:bss addr:0x02132190
+_ZN10MPExchange11sendBuffer_E kind:bss addr:0x021321e0
+_ZN10MPExchange11recvBuffer_E kind:bss addr:0x021323c0
+_ZN10MPExchange8bssDesc_E kind:bss addr:0x021325a0

@@ -1,0 +1,86 @@
+ov006_entry kind:function(thumb,size=0x2) addr:0x0212d1e0
+_ZN4book10BookCameraC1Ev kind:function(thumb,size=0xc) addr:0x0212d1e4
+_ZN4book10BookCameraD1Ev kind:function(thumb,size=0x2) addr:0x0212d1f0
+_ZN4book10BookCamera12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212d1f4
+_ZN4book10BookCamera10initializeEv kind:function(thumb,size=0x90) addr:0x0212d230
+_ZN4book10BookCamera9terminateEv kind:function(thumb,size=0x2) addr:0x0212d2c0
+_ZN4book10BookCamera4drawEv kind:function(thumb,size=0x8) addr:0x0212d2c4
+_ZN4book15BookEffectGroupC1Ev kind:function(thumb,size=0x2e) addr:0x0212d2cc
+_ZN4book15BookEffectGroupD1Ev kind:function(thumb,size=0x16) addr:0x0212d2fc
+_ZN4book15BookEffectGroup4drawEv kind:function(thumb,size=0x3a) addr:0x0212d314
+_ZN4book15BookEffectGroup5startEv kind:function(thumb,size=0x34) addr:0x0212d350
+_ZN4book15BookEffectGroup9addEffectEPN3cmn16CommonEffectDataEi kind:function(thumb,size=0x4c) addr:0x0212d384
+_ZN4book15BookEffectGroup7cleanupEi kind:function(thumb,size=0x30) addr:0x0212d3d0
+_ZN4book15BookEffectGroup8setScaleEN3dss5Fix32E kind:function(thumb,size=0x4a) addr:0x0212d400
+_ZN4book15BookEffectGroup14setDisplayTypeEii kind:function(thumb,size=0x68) addr:0x0212d44c
+_ZN4book15BookEffectGroup11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x2a) addr:0x0212d4b4
+_ZN4book15BookEffectGroup8isEnableEv kind:function(thumb,size=0x12) addr:0x0212d4e0
+_ZN4book15BookEffectGroup5isEndEv kind:function(thumb,size=0x4a) addr:0x0212d4f4
+_ZN4book15BookMonsterDrawC1Ev kind:function(thumb,size=0x50) addr:0x0212d540
+_ZN4book15BookMonsterDrawD1Ev kind:function(thumb,size=0x34) addr:0x0212d590
+_ZN4book15BookMonsterDraw12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212d5c4
+_ZN4book15BookMonsterDraw10initializeEv kind:function(thumb,size=0xc) addr:0x0212d600
+_ZN4book15BookMonsterDraw9terminateEv kind:function(thumb,size=0x30) addr:0x0212d60c
+_ZN4book15BookMonsterDraw5setupEi kind:function(thumb,size=0x18c) addr:0x0212d63c
+_ZN4book9setCameraEPN3dss6CameraE kind:function(arm,size=0x10) addr:0x0212d7c8 local
+_ZN4book15BookMonsterDraw7cleanupEv kind:function(thumb,size=0x58) addr:0x0212d7d8
+_ZN4book15BookMonsterDraw7executeEv kind:function(thumb,size=0x7c) addr:0x0212d830
+_ZN4book15BookMonsterDraw4drawEv kind:function(thumb,size=0x54) addr:0x0212d8ac
+_ZN4book15BookMonsterDraw14startAnimationEi kind:function(thumb,size=0xb8) addr:0x0212d900
+_ZN4book15BookMonsterDraw10isActivateEv kind:function(thumb,size=0x28) addr:0x0212d9b8
+_ZN4book15BookMonsterDraw14setPaletteAnimEi kind:function(thumb,size=0x2) addr:0x0212d9e0
+_ZN4book15BookMonsterDraw11setupEffectEi kind:function(thumb,size=0x2a4) addr:0x0212d9e4
+_ZN4book15BookMonsterDraw13cleanupEffectEv kind:function(thumb,size=0x50) addr:0x0212dc88
+_ZN4book15BookMonsterDraw19getMonsterAnimIndexEttt kind:function(thumb,size=0xcc) addr:0x0212dcd8
+_ZN4book10BookSystemC1Ev kind:function(thumb,size=0x18) addr:0x0212dda4
+_ZN4book10BookSystemD1Ev kind:function(thumb,size=0x14) addr:0x0212ddbc
+_ZN4book10BookSystem12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212ddd0
+_ZN4book10BookSystem10initializeEv kind:function(thumb,size=0xf0) addr:0x0212de0c
+_ZN4book10BookSystem9terminateEv kind:function(thumb,size=0x54) addr:0x0212defc
+_ZN4book10BookSystem7executeEv kind:function(thumb,size=0x58) addr:0x0212df50
+_ZN4book10BookSystem4drawEv kind:function(thumb,size=0x44) addr:0x0212dfa8
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL9menuSetupEv kind:function(thumb,size=0x6c) addr:0x0212dfec
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL11menuExecuteEv kind:function(thumb,size=0x8) addr:0x0212e058
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL8menuDrawEv kind:function(thumb,size=0x1c) addr:0x0212e060
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL10menuUpdateEv kind:function(thumb,size=0xc8) addr:0x0212e07c
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL9checkPageEb kind:function(thumb,size=0x7c) addr:0x0212e144
+_ZN31MaterielMenu_PICTUREBOOK_DETAIL11setMenuItemEv kind:function(thumb,size=0x20) addr:0x0212e1c0
+_ZN29MaterielMenu_PICTUREBOOK_ROOT9menuSetupEv kind:function(thumb,size=0xf8) addr:0x0212e1e0
+_ZN29MaterielMenu_PICTUREBOOK_ROOT11menuExecuteEv kind:function(thumb,size=0x8) addr:0x0212e2d8
+_ZN29MaterielMenu_PICTUREBOOK_ROOT8menuDrawEv kind:function(thumb,size=0x1e) addr:0x0212e2e0
+_ZN29MaterielMenu_PICTUREBOOK_ROOT10menuUpdateEv kind:function(thumb,size=0xfc) addr:0x0212e300
+_ZN29MaterielMenu_PICTUREBOOK_ROOT10changePageEbi kind:function(thumb,size=0x98) addr:0x0212e3fc
+_ZN29MaterielMenu_PICTUREBOOK_ROOT9checkPageEv kind:function(thumb,size=0x2c) addr:0x0212e494
+_ZN29MaterielMenu_PICTUREBOOK_ROOT11setMenuItemEv kind:function(thumb,size=0x30) addr:0x0212e4c0
+_ZN23MaterielMenu_DREAM_ROOT9menuSetupEv kind:function(thumb,size=0x2a) addr:0x0212e4f0
+_ZN23MaterielMenu_DREAM_ROOT11menuExecuteEv kind:function(thumb,size=0x8) addr:0x0212e51c
+_ZN23MaterielMenu_DREAM_ROOT8menuDrawEv kind:function(thumb,size=0x30) addr:0x0212e524
+_ZN23MaterielMenu_DREAM_ROOT10menuUpdateEv kind:function(thumb,size=0x1a0) addr:0x0212e554
+_ZN23MaterielMenu_DREAM_ROOT11setMenuItemEv kind:function(thumb,size=0x18) addr:0x0212e6f4
+_ZN23MaterielMenu_DREAM_LIST9menuSetupEv kind:function(thumb,size=0x54) addr:0x0212e70c
+_ZN23MaterielMenu_DREAM_LIST11menuExecuteEv kind:function(thumb,size=0x8) addr:0x0212e760
+_ZN23MaterielMenu_DREAM_LIST8menuDrawEv kind:function(thumb,size=0x48) addr:0x0212e768
+_ZN23MaterielMenu_DREAM_LIST10menuUpdateEv kind:function(thumb,size=0x110) addr:0x0212e7b0
+_ZN23MaterielMenu_DREAM_LIST11setMenuItemEv kind:function(thumb,size=0x24) addr:0x0212e8c0
+__sinit_BookCamera.cpp kind:function(thumb,size=0x14) addr:0x0212e8e4 local
+.p__sinit_BookCamera.cpp kind:data(word) addr:0x0212e8f8 local
+@2863 kind:data(any) addr:0x0212e900 local
+@2118 kind:data(any) addr:0x0212e91c local
+@2119 kind:data(any) addr:0x0212e938 local
+s_menu kind:data(any) addr:0x0212e954 local
+_ZTV31MaterielMenu_PICTUREBOOK_DETAIL kind:data(any) addr:0x0212e968
+_ZTV29MaterielMenu_PICTUREBOOK_ROOT kind:data(any) addr:0x0212e984
+s_menu$2947 kind:data(any) addr:0x0212e9a0 local
+_ZTV23MaterielMenu_DREAM_ROOT kind:data(any) addr:0x0212ea4c
+s_menu$2771 kind:data(any) addr:0x0212ea68 local
+_ZTV23MaterielMenu_DREAM_LIST kind:data(any) addr:0x0212ea90
+s_menu$2767 kind:data(any) addr:0x0212eaac local
+s_distance kind:bss addr:0x0212eb40 local
+@1525 kind:bss addr:0x0212eb48 local
+m_singleton$1522 kind:bss addr:0x0212eb54 local
+_ZGVbookSystem$2330 kind:bss addr:0x0212ebc4 local
+@2333 kind:bss addr:0x0212ebc8 local
+bookSystem$2330 kind:bss addr:0x0212ebd4 local
+_ZGVbookSystem$2044 kind:bss addr:0x02130944 local
+@2047 kind:bss addr:0x02130948 local
+bookSystem$2044 kind:bss addr:0x02130954 local

@@ -1,0 +1,53 @@
+    .text       start:0x02189fe0 end:0x0218c1c0 kind:code align:32
+    .ctor       start:0x0218c1c0 end:0x0218c1c0 kind:rodata align:4
+    .data       start:0x0218c1e0 end:0x0218c300 kind:data align:32
+    .bss        start:0x0218c300 end:0x0218c300 kind:bss align:32
+
+src/ov016/materielmenu/shop/MaterielMenuShopMessage.cpp:
+    complete
+    .text start:0x02189fe0 end:0x0218a29c
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_ROOT.cpp:
+    complete
+    .text start:0x0218a29c end:0x0218a568
+    .data start:0x0218c1e0 end:0x0218c1fc
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_WHOSE.cpp:
+    complete
+    .text start:0x0218a568 end:0x0218ab74
+    .data start:0x0218c1fc end:0x0218c218
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_EQUIPCHECK.cpp:
+    complete
+    .text start:0x0218ab74 end:0x0218b14c
+    .data start:0x0218c218 end:0x0218c234
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_BUYMENU.cpp:
+    complete
+    .text start:0x0218b14c end:0x0218b450
+    .data start:0x0218c234 end:0x0218c250
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_WHO_SELL.cpp:
+    complete
+    .text start:0x0218b450 end:0x0218b66c
+    .data start:0x0218c250 end:0x0218c26c
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_SELLITEM.cpp:
+    complete
+    .text start:0x0218bbc0 end:0x0218bd88
+    .data start:0x0218c288 end:0x0218c2a4
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_SELLQUANTITY.cpp:
+    complete
+    .text start:0x0218bd88 end:0x0218bfdc
+    .data start:0x0218c2a4 end:0x0218c2d4
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_SELLSACK.cpp:
+    complete
+    .text start:0x0218bfdc end:0x0218c1c0
+    .data start:0x0218c2d4 end:0x0218c2f0
+
+src/ov016/materielmenu/shop/MaterielMenu_SHOP_VALUE.cpp:
+    complete
+    .text start:0x0218b66c end:0x0218bbc0
+    .data start:0x0218c26c end:0x0218c288

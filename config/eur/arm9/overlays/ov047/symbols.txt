@@ -1,0 +1,69 @@
+DSProt_RunChecks0 kind:function(arm,size=0xa0,dsprot=(0x8c,0x17a82)) addr:0x0218c9c0
+DSProt_RunChecks1 kind:function(arm,size=0xa0,dsprot=(0x8c,0x17b42)) addr:0x0218ca60
+DSProt_RunChecks2 kind:function(arm,size=0xa0,dsprot=(0x8c,0x17c02)) addr:0x0218cb00
+DSProt_RunChecks3 kind:function(arm,size=0xa0,dsprot=(0x8c,0x17cc2)) addr:0x0218cba0
+DSProt_RunChecks4 kind:function(arm,size=0x90,dsprot=(0x80,0x17d82)) addr:0x0218cc40
+DSProt_RunChecks5 kind:function(arm,size=0x90,dsprot=(0x80,0x17e22)) addr:0x0218ccd0
+func_ov047_0218cd60 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218cd60
+func_ov047_0218cd9c kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218cd9c
+func_ov047_0218cdd8 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218cdd8
+func_ov047_0218ce14 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218ce14
+func_ov047_0218ce50 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218ce50
+func_ov047_0218ce8c kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218ce8c
+__sinit_ov047_0218cec8 kind:function(arm,size=0x48) addr:0x0218cec8
+DSProt_CheckStub0 kind:function(arm,size=0x11c,dsprot=(0x110,0x180ac)) addr:0x0218cf10
+DSProt_CheckStub1 kind:function(arm,size=0x11c,dsprot=(0x110,0x181dc)) addr:0x0218d02c
+DSProt_CheckStub2 kind:function(arm,size=0x11c,dsprot=(0x110,0x1830c)) addr:0x0218d148
+DSProt_CheckStub3 kind:function(arm,size=0x11c,dsprot=(0x110,0x1843c)) addr:0x0218d264
+func_ov047_0218d380 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d380
+func_ov047_0218d3bc kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d3bc
+func_ov047_0218d3f8 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d3f8
+func_ov047_0218d434 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d434
+__sinit_ov047_0218d470 kind:function(arm,size=0x34) addr:0x0218d470
+DSProt_GetBranchType kind:function(arm,size=0x3c) addr:0x0218d4a4
+func_ov047_0218d4e0 kind:function(arm,size=0x130) addr:0x0218d4e0
+func_ov047_0218d610 kind:function(arm,size=0xc0,dsprot=0xbc) addr:0x0218d610
+func_ov047_0218d6d0 kind:function(arm,size=0xd8,dsprot=0xd0) addr:0x0218d6d0
+func_ov047_0218d7a8 kind:function(arm,size=0x50,dsprot=0x50) addr:0x0218d7a8
+__sinit_ov047_0218d7f8 kind:function(arm,size=0x2c) addr:0x0218d7f8
+DSProt_CheckEmulator0 kind:function(arm,size=0xb0,dsprot=(0xac,0x7d65)) addr:0x0218d824
+DSProt_GetMacAddress0 kind:function(arm,size=0xc) addr:0x0218d8d4 local
+DSProt_GetOwnerInfo0 kind:function(arm,size=0xc) addr:0x0218d8e0 local
+DSProt_CheckEmulator1 kind:function(arm,size=0xb0,dsprot=(0xac,0x7e45)) addr:0x0218d8ec
+DSProt_GetMacAddress1 kind:function(arm,size=0xc) addr:0x0218d99c local
+DSProt_GetOwnerInfo1 kind:function(arm,size=0xc) addr:0x0218d9a8 local
+func_ov047_0218d9b4 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d9b4
+func_ov047_0218d9f0 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218d9f0
+DSProt_Crc32 kind:function(arm,size=0x94,dsprot=(0x90,0x8025)) addr:0x0218da2c
+func_ov047_0218dac0 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218dac0
+DSProt_CheckRomCrc0 kind:function(arm,size=0x240,dsprot=(0x23c,0x8145)) addr:0x0218dafc
+DSProt_LockRom0 kind:function(arm,size=0xc) addr:0x0218dd3c local
+DSProt_ReadRom0 kind:function(arm,size=0xc) addr:0x0218dd48 local
+DSProt_UnlockRom0 kind:function(arm,size=0xc) addr:0x0218dd54 local
+DSProt_CheckRomCrc1 kind:function(arm,size=0x240,dsprot=(0x23c,0x83e5)) addr:0x0218dd60
+DSProt_LockRom1 kind:function(arm,size=0xc) addr:0x0218dfa0 local
+DSProt_ReadRom1 kind:function(arm,size=0xc) addr:0x0218dfac local
+DSProt_UnlockRom1 kind:function(arm,size=0xc) addr:0x0218dfb8 local
+func_ov047_0218dfc4 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218dfc4
+func_ov047_0218e000 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218e000
+DSProt_Magic0 kind:function(arm,size=0xc,dsprot=(0x8,0x8785)) addr:0x0218e03c
+DSProt_Magic1 kind:function(arm,size=0xc,dsprot=(0x8,0x8795)) addr:0x0218e048
+func_ov047_0218e054 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218e054
+func_ov047_0218e090 kind:function(arm,size=0x3c,dsprot=0x24) addr:0x0218e090
+__sinit_ov047_0218e0cc kind:function(arm,size=0x4c) addr:0x0218e0cc
+DSProt_Rc4Init kind:function(arm,size=0x8c,dsprot=0x84) addr:0x0218e118
+DSProt_Rc4NextByte kind:function(arm,size=0x58,dsprot=0x58) addr:0x0218e1a4
+DSProt_MakeInverseTable kind:function(arm,size=0x38,dsprot=0x30) addr:0x0218e1fc
+DSProt_Rc4DecryptCode kind:function(arm,size=0x118,dsprot=0x118) addr:0x0218e234
+DSProt_Rc4EncryptCode kind:function(arm,size=0x188,dsprot=0x184) addr:0x0218e34c
+DSProt_DecryptCode kind:function(arm,size=0x58,dsprot=0x58) addr:0x0218e4d4
+DSProt_EncryptCode kind:function(arm,size=0x58,dsprot=0x58) addr:0x0218e52c
+__sinit_ov047_0218e584 kind:function(arm,size=0x4c) addr:0x0218e584
+data_ov047_0218e5d0 kind:data(any) addr:0x0218e5d0
+DSProt_EmulatorMacAddress kind:data(any) addr:0x0218e5e8
+DSProt_Ctor_0218cec8 kind:data(word) addr:0x0218e5f0
+DSProt_Ctor_0218d470 kind:data(word) addr:0x0218e5f4
+DSProt_Ctor_0218d7f8 kind:data(word) addr:0x0218e5f8
+DSProt_Ctor_0218e0cc kind:data(word) addr:0x0218e5fc
+DSProt_Ctor_0218e584 kind:data(word) addr:0x0218e600
+DSProt_BSS kind:bss addr:0x0218e620

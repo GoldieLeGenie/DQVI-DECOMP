@@ -1,0 +1,549 @@
+    .text       start:0x0212d1e0 end:0x0213d72c kind:code align:32
+    .rodata     start:0x0213d72c end:0x0213d858 kind:rodata align:4
+    .init       start:0x0213d858 end:0x0213ddf8 kind:code align:4
+    .ctor       start:0x0213ddf8 end:0x0213de30 kind:rodata align:4
+    .data       start:0x0213de40 end:0x0213ee60 kind:data align:32
+    .bss        start:0x0213ee60 end:0x02177420 kind:bss align:32
+
+src/ov004/fld/effect/FieldEffectStorage.cpp:
+    complete
+    .text start:0x02137cf4 end:0x02137d88
+
+src/ov004/fld/FieldStage.cpp:
+    complete
+    .text start:0x02135a54 end:0x02135f24
+    .bss start:0x02166bd4 end:0x02173e00
+
+src/ov004/fld/FieldSymbolManager.cpp:
+    complete
+    .text start:0x02135f24 end:0x021362f8
+    .bss start:0x02173e00 end:0x021742a0
+
+src/ov004/fld/FieldAnaObject.cpp:
+    complete
+    .text start:0x021362f8 end:0x021367e0
+    .init start:0x0213d8c8 end:0x0213d8dc
+    .ctor start:0x0213de00 end:0x0213de04
+    .data start:0x0213e458 end:0x0213e48c
+    .bss start:0x021742a0 end:0x021742a4
+
+src/ov004/fld/stage/CWorldMap.cpp:
+    complete
+    .text start:0x021367e0 end:0x02136944
+
+src/ov004/fld/stage/CWorldSymbol.cpp:
+    complete
+    .text start:0x02136944 end:0x02136984
+
+src/ov004/fld/stage/FieldSymbolAnimation.cpp:
+    complete
+    .text start:0x02133c6c end:0x02133d1c
+
+src/ov004/fld/stage/FieldData.cpp:
+    complete
+    .text start:0x02133d1c end:0x02135a54
+    .rodata start:0x0213d73c end:0x0213d78c
+    .data start:0x0213e334 end:0x0213e458
+    .bss start:0x02140ef4 end:0x02166bd4
+
+src/ov004/fld/FieldImageMap.cpp:
+    complete
+    .text start:0x02136984 end:0x02136e24
+    .data start:0x0213e48c end:0x0213e584
+
+src/ov004/fld/FieldLargeMap.cpp:
+    complete
+    .text start:0x02136e24 end:0x021372a0
+    .data start:0x0213e584 end:0x0213e624
+
+src/ov004/fld/FieldRegionMap.cpp:
+    complete
+    .text start:0x021372a0 end:0x02137748
+    .data start:0x0213e624 end:0x0213e664
+
+src/ov004/fld/FieldSmallMap.cpp:
+    complete
+    .text start:0x02137748 end:0x02137904
+    .data start:0x0213e664 end:0x0213e6a4
+
+src/ov004/fld/FieldWindowSystem.cpp:
+    complete
+    .text start:0x02137904 end:0x0213796c
+    .bss start:0x021742a4 end:0x021742ac
+
+src/ov004/fld/effect/FieldEffectBase.cpp:
+    complete
+    .text start:0x0213796c end:0x021379bc
+    .data start:0x0213e6a4 end:0x0213e6cc
+
+src/ov004/fld/effect/FieldEffectManager.cpp:
+    complete
+    .text start:0x021379bc end:0x02137c24
+    .bss start:0x021742ac end:0x02175a3c
+
+src/ov004/fld/effect/FieldEffectSprite.cpp:
+    complete
+    .text start:0x02137c24 end:0x02137cf4
+    .data start:0x0213e6cc end:0x0213e6f4
+
+src/ov004/fld/command/FieldCommandMessage.cpp:
+    complete
+    .text start:0x0212d358 end:0x0212d394
+    .data start:0x0213dea4 end:0x0213deb8
+
+src/ov004/fld/command/FieldCommandEncount.cpp:
+    complete
+    .text start:0x0212d1e0 end:0x0212d26c
+    .data start:0x0213de40 end:0x0213de54
+
+src/ov004/fld/command/FieldCommandScreenEffect.cpp:
+    complete
+    .text start:0x0212d26c end:0x0212d2a8
+    .data start:0x0213de54 end:0x0213de68
+
+src/ov004/fld/command/FieldCommandEvent.cpp:
+    complete
+    .text start:0x0212d2a8 end:0x0212d2c8
+    .data start:0x0213de68 end:0x0213de7c
+
+src/ov004/fld/command/FieldCommandMaterielMenu.cpp:
+    complete
+    .text start:0x0212d2c8 end:0x0212d2f8
+    .data start:0x0213de7c end:0x0213de90
+
+src/ov004/fld/command/FieldCommandMenu.cpp:
+    complete
+    .text start:0x0212d2f8 end:0x0212d358
+    .data start:0x0213de90 end:0x0213dea4
+
+
+src/ov004/fld/FieldLargeMapPatch.cpp:
+    complete
+    .text start:0x0213c930 end:0x0213c9ec
+    .data start:0x0213eb3c end:0x0213eb54
+
+src/ov004/cmn/CommandObjectField.cpp:
+    complete
+    .text start:0x0213aa1c end:0x0213aff8
+
+src/ov004/fld/command/FieldCommandNormal.cpp:
+    complete
+    .text start:0x0212d394 end:0x0212d3bc
+    .data start:0x0213deb8 end:0x0213decc
+
+src/ov004/fld/command/FieldCommandPartChange.cpp:
+    complete
+    .text start:0x0212d3bc end:0x0212d3d4
+    .data start:0x0213decc end:0x0213dee0
+
+src/ov004/fld/command/FieldCommandPartyTalk.cpp:
+    complete
+    .text start:0x0212d3d4 end:0x0212d420
+    .data start:0x0213dee0 end:0x0213def4
+
+src/ov004/fld/command/FieldCommandButtonSearch.cpp:
+    complete
+    .text start:0x0212d468 end:0x0212d4dc
+    .data start:0x0213df08 end:0x0213df1c
+
+src/ov004/fld/command/FieldCommandMenuSearch.cpp:
+    complete
+    .text start:0x0212d4dc end:0x0212d5bc
+    .data start:0x0213df1c end:0x0213df30
+
+src/ov004/fld/command/FieldCommandWalkCount.cpp:
+    complete
+    .text start:0x0212d5bc end:0x0212d6e4
+    .data start:0x0213df30 end:0x0213df44
+
+src/ov004/fld/command/FieldCommandAreaMap.cpp:
+    complete
+    .text start:0x0212d6e4 end:0x0212d7b0
+    .data start:0x0213df44 end:0x0213df58
+
+src/ov004/fld/command/FieldCommandPlayer.cpp:
+    complete
+    .text start:0x0212d420 end:0x0212d468
+    .data start:0x0213def4 end:0x0213df08
+
+src/ov004/fld/command/FieldCommandVehicle.cpp:
+    complete
+    .text start:0x0212d7b0 end:0x0212d97c
+    .data start:0x0213df58 end:0x0213df6c
+
+src/ov004/fld/system/FieldSystemStage.cpp:
+    complete
+    .text start:0x0212d97c end:0x0212da9c
+    .data start:0x0213df6c end:0x0213df84
+
+src/ov004/fld/system/FieldSystemScreenEffect.cpp:
+    complete
+    .text start:0x0212da9c end:0x0212db30
+    .data start:0x0213df84 end:0x0213df9c
+
+src/ov004/fld/system/FieldSystemMenu.cpp:
+    complete
+    .text start:0x0212db30 end:0x0212db7c
+    .data start:0x0213df9c end:0x0213dfb4
+
+src/ov004/fld/system/FieldSystemMessage.cpp:
+    complete
+    .text start:0x0212db7c end:0x0212db98
+    .data start:0x0213dfb4 end:0x0213dfcc
+
+src/ov004/fld/system/FieldSystemPlayer.cpp:
+    complete
+    .text start:0x0212db98 end:0x0212dc04
+    .data start:0x0213dfcc end:0x0213dfe4
+
+src/ov004/fld/system/FieldSystemEncount.cpp:
+    complete
+    .text start:0x0212dc04 end:0x0212ddf4
+    .data start:0x0213dfe4 end:0x0213dffc
+
+src/ov004/fld/system/FieldSystemScript.cpp:
+    complete
+    .text start:0x0212ddf4 end:0x0212ded4
+    .data start:0x0213dffc end:0x0213e034
+
+src/ov004/fld/system/FieldSystemCommand.cpp:
+    complete
+    .text start:0x0212ded4 end:0x0212e2d8
+    .data start:0x0213e034 end:0x0213e04c
+
+src/ov004/fld/system/FieldSystemWorldMap.cpp:
+    complete
+    .text start:0x0212e2d8 end:0x0212e370
+    .data start:0x0213e04c end:0x0213e064
+
+src/ov004/fld/system/FieldSystemVehicle.cpp:
+    complete
+    .text start:0x0212e370 end:0x0212e398
+    .data start:0x0213e064 end:0x0213e07c
+
+src/ov004/fld/system/FieldSystemCharacter.cpp:
+    complete
+    .text start:0x0212e398 end:0x0212e3d4
+    .data start:0x0213e07c end:0x0213e094
+
+src/ov004/fld/system/FieldSystemEffect.cpp:
+    complete
+    .text start:0x0212e3d4 end:0x0212e424
+    .data start:0x0213e094 end:0x0213e0ac
+
+src/ov004/fld/FieldSystem.cpp:
+    complete
+    .text start:0x0212e424 end:0x0212e9e0
+    .bss start:0x0213ee60 end:0x0213ff44
+
+src/ov004/fld/FieldCharacterBase.cpp:
+    complete
+    .text start:0x0212e9e0 end:0x0212ebd8
+    .data start:0x0213e0ac end:0x0213e0ec
+
+src/ov004/fld/FieldCharacterDraw.cpp:
+    complete
+    .text start:0x0212ebd8 end:0x0212ee44
+    .data start:0x0213e0ec end:0x0213e140
+
+src/ov004/fld/FieldCharacterManager.cpp:
+    complete
+    .text start:0x0212ee44 end:0x0212f0d8
+    .bss start:0x0213ff44 end:0x021404dc
+
+src/ov004/fld/action/FieldActionBase.cpp:
+    complete
+    .text start:0x0212f0d8 end:0x0212f5b0
+    .init start:0x0213d858 end:0x0213d87c
+    .ctor start:0x0213ddf8 end:0x0213ddfc
+    .bss start:0x021404dc end:0x02140500
+
+src/ov004/fld/action/FieldAction.cpp:
+    complete
+    .text start:0x0212f5b0 end:0x0213050c
+    .init start:0x0213d87c end:0x0213d8c8
+    .ctor start:0x0213ddfc end:0x0213de00
+    .data start:0x0213e140 end:0x0213e1b4
+    .bss start:0x02140500 end:0x02140504
+
+src/ov004/fld/action/FieldActionCarpet.cpp:
+    complete
+    .text start:0x0213050c end:0x02130944
+    .data start:0x0213e1b4 end:0x0213e1cc
+
+src/ov004/fld/player/FieldParty.cpp:
+    complete
+    .text start:0x02130de0 end:0x02131708
+    .data start:0x0213e234 end:0x0213e27c
+    .bss start:0x02140508 end:0x0214050c
+
+src/ov004/fld/player/FieldPlayer.cpp:
+    complete
+    .text start:0x02132744 end:0x02132b44
+    .data start:0x0213e290 end:0x0213e2a0
+
+src/ov004/fld/player/FieldPlayerManager.cpp:
+    complete
+    .text start:0x02132cb8 end:0x02133c6c
+    .rodata start:0x0213d72c end:0x0213d730
+    .data start:0x0213e2c4 end:0x0213e334
+    .bss start:0x02140550 end:0x02140ef0
+
+src/ov004/fld/action/FieldActionGoToDown.cpp:
+    complete
+    .text start:0x0213bdb4 end:0x0213bed4
+    .data start:0x0213eab0 end:0x0213eac8
+
+src/ov004/fld/action/FieldActionGoToSea.cpp:
+    complete
+    .text start:0x0213bed4 end:0x0213c03c
+    .data start:0x0213eac8 end:0x0213eae0
+
+src/ov004/fld/player/FieldPlayerActionCheck.cpp:
+    complete
+    .text start:0x0213ba98 end:0x0213bdb4
+    .bss start:0x02176a8c end:0x02176a90
+
+src/ov004/fld/command/FieldCommandEffectPegasus.cpp:
+    complete
+    .text start:0x0213ba88 end:0x0213ba98
+    .data start:0x0213ea9c end:0x0213eab0
+
+src/ov004/fld/action/FieldActionBed.cpp:
+    complete
+    .text start:0x0213b64c end:0x0213ba88
+    .data start:0x0213ea84 end:0x0213ea9c
+
+src/ov004/fld/CollMapChangeInfo.cpp:
+    complete
+    .text start:0x0213c03c end:0x0213c124
+
+src/ov004/fld/FieldCollMap.cpp:
+    complete
+    .text start:0x02138b6c end:0x02138c8c
+    .data start:0x0213e754 end:0x0213e78c
+
+src/ov004/leveldata/EncountTileBottomSea.cpp:
+    complete
+    .text start:0x0213ca6c end:0x0213cab0
+    .rodata start:0x0213d828 end:0x0213d830
+    .init start:0x0213dae4 end:0x0213db04
+    .ctor start:0x0213de0c end:0x0213de10
+    .data start:0x0213eb54 end:0x0213eb88
+    .bss start:0x02176a90 end:0x02176bb0
+
+src/ov004/leveldata/EncountTileDown.cpp:
+    complete
+    .text start:0x0213cab0 end:0x0213caf4
+    .rodata start:0x0213d830 end:0x0213d838
+    .init start:0x0213db04 end:0x0213db24
+    .ctor start:0x0213de10 end:0x0213de14
+    .data start:0x0213eb88 end:0x0213ebb8
+    .bss start:0x02176bb0 end:0x02176cd0
+
+src/ov004/leveldata/EncountTileDownSea.cpp:
+    complete
+    .text start:0x0213caf4 end:0x0213cb38
+    .rodata start:0x0213d838 end:0x0213d840
+    .init start:0x0213db24 end:0x0213db44
+    .ctor start:0x0213de14 end:0x0213de18
+    .data start:0x0213ebb8 end:0x0213ebec
+    .bss start:0x02176cd0 end:0x02176df0
+
+src/ov004/leveldata/EncountTileMiddle1.cpp:
+    complete
+    .text start:0x0213cb38 end:0x0213cb7c
+    .rodata start:0x0213d840 end:0x0213d848
+    .init start:0x0213db44 end:0x0213db64
+    .ctor start:0x0213de18 end:0x0213de1c
+    .data start:0x0213ebec end:0x0213ec20
+    .bss start:0x02176df0 end:0x02176ea0
+
+src/ov004/leveldata/EncountTileUp.cpp:
+    complete
+    .text start:0x0213cb7c end:0x0213cbc0
+    .rodata start:0x0213d848 end:0x0213d850
+    .init start:0x0213db64 end:0x0213db84
+    .ctor start:0x0213de1c end:0x0213de20
+    .data start:0x0213ec20 end:0x0213ec50
+    .bss start:0x02176ea0 end:0x02176fc0
+
+src/ov004/leveldata/EncountTileUpSea.cpp:
+    complete
+    .text start:0x0213cbc0 end:0x0213cc04
+    .rodata start:0x0213d850 end:0x0213d858
+    .init start:0x0213db84 end:0x0213dba4
+    .ctor start:0x0213de20 end:0x0213de24
+    .data start:0x0213ec50 end:0x0213ec80
+    .bss start:0x02176fc0 end:0x021770e0
+
+src/ov004/leveldata/FieldSymbolExist.cpp:
+    complete
+    .text start:0x0213cc04 end:0x0213cc5c
+    .data start:0x0213ec80 end:0x0213ecb0
+    .bss start:0x021770e0 end:0x021771b0
+
+src/ov004/leveldata/FieldAnaData.cpp:
+    complete
+    .text start:0x0213cc5c end:0x0213ccbc
+    .data start:0x0213ecb0 end:0x0213ecdc
+    .bss start:0x021771b0 end:0x021771cc
+
+src/ov004/leveldata/LargeMapPatch.cpp:
+    complete
+    .text start:0x0213ccbc end:0x0213cd14
+    .data start:0x0213ecdc end:0x0213ed08
+    .bss start:0x021771cc end:0x02177288
+
+src/ov004/leveldata/LevelDataField.cpp:
+    complete
+    .text start:0x0213c9ec end:0x0213ca6c
+
+src/ov004/fld/command/FieldCommandTravelDoor.cpp:
+    complete
+    .text start:0x0213aff8 end:0x0213b0b0
+    .data start:0x0213e9e8 end:0x0213e9fc
+
+src/ov004/fld/command/FieldCommandBookingTownMenu.cpp:
+    complete
+    .text start:0x02139e08 end:0x02139e40
+    .data start:0x0213e8f8 end:0x0213e90c
+
+src/ov004/fld/command/FieldCommandBookingMaterielMenu.cpp:
+    complete
+    .text start:0x02139e40 end:0x0213a0b0
+    .data start:0x0213e90c end:0x0213e920
+
+src/ov004/fld/system/FieldSystemShopDraw.cpp:
+    complete
+    .text start:0x0213b624 end:0x0213b64c
+    .data start:0x0213ea6c end:0x0213ea84
+
+src/ov004/fld/carrier/SpriteShipCharacter.cpp:
+    complete
+    .text start:0x0213b454 end:0x0213b624
+    .data start:0x0213ea34 end:0x0213ea6c
+
+src/ov004/fld/FieldVehicleManager.cpp:
+    complete
+    .text start:0x021392a4 end:0x0213953c
+    .bss start:0x02175cc0 end:0x02176a8c
+
+src/ov004/fld/carrier/FieldVehicleBase.cpp:
+    complete
+    .text start:0x02139af8 end:0x02139b60
+    .data start:0x0213e844 end:0x0213e880
+
+src/ov004/fld/carrier/FieldVehicleCarpet.cpp:
+    complete
+    .text start:0x02139b60 end:0x02139cdc
+    .data start:0x0213e880 end:0x0213e8bc
+
+src/ov004/fld/carrier/FieldVehicleIsland.cpp:
+    complete
+    .text start:0x02139cdc end:0x02139e08
+    .data start:0x0213e8bc end:0x0213e8f8
+
+src/ov004/fld/carrier/FieldVehicleBubble.cpp:
+    complete
+    .text start:0x0213a674 end:0x0213a824
+    .data start:0x0213e970 end:0x0213e9ac
+
+src/ov004/fld/carrier/FieldVehicleBed.cpp:
+    complete
+    .text start:0x0213a824 end:0x0213aa1c
+    .data start:0x0213e9ac end:0x0213e9e8
+
+src/ov004/fld/carrier/FieldVehicleLiner.cpp:
+    complete
+    .text start:0x0213c778 end:0x0213c930
+    .rodata start:0x0213d804 end:0x0213d828
+    .data start:0x0213eb00 end:0x0213eb3c
+
+src/ov004/fld/carrier/FieldVehicleShip.cpp:
+    complete
+    .text start:0x0213953c end:0x02139af8
+    .rodata start:0x0213d7e0 end:0x0213d804
+    .data start:0x0213e7d8 end:0x0213e844
+
+src/ov004/fld/carrier/FieldVehiclePegasus.cpp:
+    complete
+    .text start:0x0213a0b0 end:0x0213a674
+    .data start:0x0213e920 end:0x0213e970
+
+src/ov004/fld/player/FieldPlayerUtility.cpp:
+    complete
+    .text start:0x02138c8c end:0x02139124
+    .bss start:0x02175c50 end:0x02175c54
+
+src/ov004/fld/action/FieldActionPegasus.cpp:
+    complete
+    .text start:0x0213c124 end:0x0213c778
+    .init start:0x0213dac0 end:0x0213dae4
+    .ctor start:0x0213de08 end:0x0213de0c
+    .data start:0x0213eae0 end:0x0213eb00
+
+src/ov004/fld/carrier/SpriteVehicleCharacter.cpp:
+    complete
+    .text start:0x0213b0b0 end:0x0213b454
+    .data start:0x0213e9fc end:0x0213ea34
+
+src/ov004/script/ScriptCommandField.cpp:
+    complete
+    .text start:0x0213cdcc end:0x0213d36c
+    .init start:0x0213dbec end:0x0213dd04
+    .ctor start:0x0213de28 end:0x0213de2c
+    .data start:0x0213ed38 end:0x0213edd4
+    .bss start:0x021772b0 end:0x021773b8
+
+src/ov004/script/ScriptCharacterCommandField.cpp:
+    complete
+    .text start:0x0213d36c end:0x0213d72c
+    .init start:0x0213dd04 end:0x0213ddf8
+    .ctor start:0x0213de2c end:0x0213de30
+    .data start:0x0213edd4 end:0x0213ee4c
+    .bss start:0x021773b8 end:0x02177418
+
+src/ov004/fld/FieldCollMapUtility.cpp:
+    complete
+    .text start:0x02137d88 end:0x02137e0c
+    .rodata start:0x0213d78c end:0x0213d7d0
+    .data start:0x0213e6f4 end:0x0213e754
+
+src/ov004/fld/FieldCollMapManager.cpp:
+    complete
+    .text start:0x02137e0c end:0x02138b6c
+    .bss start:0x02175a3c end:0x02175c50
+
+src/ov004/fld/action/FieldActionCalculate.cpp:
+    complete
+    .text start:0x02130944 end:0x02130de0
+    .data start:0x0213e1cc end:0x0213e234
+    .bss start:0x02140504 end:0x02140508
+
+src/ov004/fld/player/FieldPlayerDoku.cpp:
+    complete
+    .text start:0x02132b44 end:0x02132cb8
+    .data start:0x0213e2a0 end:0x0213e2c4
+    .bss start:0x0214050c end:0x02140550
+
+src/ov004/fld/player/FieldPlayerInfo.cpp:
+    complete
+    .text start:0x02139124 end:0x021392a4
+    .init start:0x0213d8dc end:0x0213dac0
+    .ctor start:0x0213de04 end:0x0213de08
+    .data start:0x0213e78c end:0x0213e7d8
+    .bss start:0x02175c54 end:0x02175cc0
+
+src/ov004/script/CmdFieldEffect.cpp:
+    complete
+    .text start:0x0213cd14 end:0x0213cdcc
+    .init start:0x0213dba4 end:0x0213dbec
+    .ctor start:0x0213de24 end:0x0213de28
+    .data start:0x0213ed08 end:0x0213ed38
+    .bss start:0x02177288 end:0x021772b0
+
+src/ov004/fld/player/FieldPartyDraw.cpp:
+    complete
+    .text start:0x02131708 end:0x02132744
+    .data start:0x0213e27c end:0x0213e290

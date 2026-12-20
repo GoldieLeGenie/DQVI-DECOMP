@@ -1,0 +1,3644 @@
+    .text       start:0x02000000 end:0x02092b48 kind:code align:32
+    .exceptix   start:0x02092b48 end:0x02092b48 kind:rodata align:4
+    .init       start:0x02092b48 end:0x02095344 kind:code align:4
+    .rodata     start:0x02095344 end:0x0209abc0 kind:rodata align:4
+    .ctor       start:0x0209abc0 end:0x0209adb4 kind:rodata align:4
+    .data       start:0x0209adc0 end:0x020a2b20 kind:data align:32
+    .bss        start:0x020a2b20 end:0x0212d1e0 kind:bss align:32
+
+libs/NitroSDK/src/init/secure_area.s:
+    complete
+    .text       start:0x02000000 end:0x02000800
+
+libs/NitroSDK/src/init/crt0.c:
+    complete
+    .text       start:0x02000800 end:0x02000bd8
+
+libs/MSL/src/ctype.c:
+    complete
+    .rodata     start:0x02095344 end:0x02095444
+
+libs/MSL/src/abort_exit_arm_eabi.c:
+    complete
+    .text       start:0x02000c14 end:0x02000dac
+    .bss        start:0x020a2b20 end:0x020a2c30
+
+libs/MSL/src/critical_regions.c:
+    complete
+    .bss        start:0x020a2c30 end:0x020a2d50
+
+libs/MSL/src/ansi_files.c:
+    complete
+    .text       start:0x02000dac end:0x02000e14
+    .data       start:0x0209adc0 end:0x0209aea4
+    .bss        start:0x020a2d50 end:0x020a3050
+
+libs/MSL/src/locale.c:
+    complete
+    .data       start:0x0209aea4 end:0x0209b0c0
+
+libs/MSL/src/arith.c:
+    complete
+    .text       start:0x02000e14 end:0x02000e20
+
+libs/MSL/src/buffer_io.c:
+    complete
+    .text       start:0x02000e20 end:0x02000edc
+
+libs/MSL/src/file_io.c:
+    complete
+    .text       start:0x02000edc end:0x02000fc4
+
+libs/MSL/src/mbstring.c:
+    complete
+    .text       start:0x02000fc4 end:0x020010a4
+
+libs/MSL/src/mem.c:
+    complete
+    .text       start:0x020010a4 end:0x02001104
+
+libs/MSL/src/mem_funcs.c:
+    complete
+    .text       start:0x02001104 end:0x020011b4
+
+libs/MSL/src/printf.c:
+    complete
+    .text       start:0x020011b4 end:0x02003304
+    .data       start:0x0209b0c0 end:0x0209b100
+
+libs/MSL/src/signal.c:
+    complete
+    .text       start:0x02003304 end:0x02003434
+    .bss        start:0x020a3050 end:0x020a306c
+
+libs/MSL/src/string.c:
+    complete
+    .text       start:0x02003434 end:0x02003510
+
+libs/MSL/src/math/s_copysign.c:
+    complete
+    .text       start:0x02003510 end:0x02003538
+
+libs/MSL/src/math/s_fabs.c:
+    complete
+    .text       start:0x02003538 end:0x02003558
+
+libs/MSL/src/math/s_frexp.c:
+    complete
+    .text       start:0x02003558 end:0x02003614
+
+libs/MSL/src/math/s_ldexp.c:
+    complete
+    .text       start:0x02003614 end:0x02003860
+
+libs/MSL/src/ansi_fp.c:
+    complete
+    .text       start:0x02003860 end:0x02004288
+    .data       start:0x0209b100 end:0x0209b1d4
+
+libs/MSL/src/math_api.c:
+    complete
+    .text       start:0x02004288 end:0x0200430c
+
+libs/Runtime/src/fp_emu.s:
+    complete
+    .text       start:0x0200430c end:0x02005b4c
+
+libs/Runtime/src/ll_div.s:
+    complete
+    .text       start:0x02005b4c end:0x02006164
+
+libs/Runtime/src/console_io.c:
+    complete
+    .text       start:0x02006168 end:0x0200622c
+
+libs/Runtime/src/CompressedNumbers.cpp:
+    complete
+    .text       start:0x0200622c end:0x02006344
+
+libs/Runtime/src/ExceptionHandler.cpp:
+    complete
+    .text       start:0x02006344 end:0x02007688
+
+libs/Runtime/src/cxxabi_alloc.cpp:
+    complete
+    .text       start:0x020076f8 end:0x02007860
+
+libs/Runtime/src/MWException.cpp:
+    complete
+    .text       start:0x02007860 end:0x02007890
+    .data       start:0x0209b1d4 end:0x0209b1dc
+
+libs/Runtime/src/__register_global_object.c:
+    complete
+    .text       start:0x02007890 end:0x020078b0
+
+libs/Runtime/src/__arm_eabi_init.c:
+    complete
+    .text       start:0x02007c28 end:0x02007c58
+
+libs/NitroSDK/src/card/card_common.c:
+    complete
+    .text       start:0x02007c58 end:0x02007e38
+    .bss        start:0x020a3080 end:0x020a3720
+
+libs/NitroSDK/src/card/card_lock.c:
+    complete
+    .text       start:0x02007e38 end:0x02007eec
+
+libs/NitroSDK/src/card/card_rom.c:
+    complete
+    .text       start:0x020084d4 end:0x020089fc
+    .data       start:0x0209b1dc end:0x0209b1e0
+    .bss        start:0x020a3720 end:0x020a3960
+
+libs/NitroSDK/src/card/card_request.c:
+    complete
+    .text       start:0x020089fc end:0x02008b3c
+
+libs/NitroSDK/src/card/card_pullout.c:
+    complete
+    .text       start:0x02008b3c end:0x02008c6c
+    .bss        start:0x020a3960 end:0x020a3968
+
+libs/NitroSDK/src/wm/wm_gameinfo.c:
+    complete
+    .text       start:0x02008c6c end:0x02008cd0
+
+libs/NitroSDK/src/cp/cp_context.c:
+    complete
+    .text       start:0x02008cd0 end:0x02008d4c
+
+libs/NitroSDK/src/ctrdg/ctrdg_common.c:
+    complete
+    .text       start:0x02008d4c end:0x02008f64
+    .bss        start:0x020a3968 end:0x020a3970
+
+libs/NitroSDK/src/ctrdg/ctrdg_init.c:
+    complete
+    .text       start:0x02008f64 end:0x0200919c
+    .bss        start:0x020a3980 end:0x020a3b48
+
+libs/NitroSDK/src/ctrdg/ctrdg_task.c:
+    complete
+    .text       start:0x0200919c end:0x020092a4
+    .bss        start:0x020a3b48 end:0x020a3f70
+
+libs/NitroSDK/src/math/math_sha1.c:
+    complete
+    .text       start:0x020092a4 end:0x020094e4
+    .data       start:0x0209b1e0 end:0x0209b2fc
+
+libs/NitroSDK/src/math/math_hmac.c:
+    complete
+    .text       start:0x020094e4 end:0x0200962c
+    .rodata     start:0x02095444 end:0x02095498
+
+libs/NitroSDK/src/math/math_sha1_block.c:
+    complete
+    .text       start:0x0200962c end:0x020098c0
+
+libs/NitroSDK/src/fs/fs_archive.c:
+    complete
+    .text       start:0x020098c0 end:0x0200a5d8
+    .rodata     start:0x02095498 end:0x020954bc
+    .data       start:0x0209b2fc end:0x0209b300
+    .bss        start:0x020a3f70 end:0x020a3f80
+
+libs/NitroSDK/src/fs/rom.c:
+    complete
+    .text       start:0x0200a934 end:0x0200aab4
+    .data       start:0x0209b300 end:0x0209b304
+    .bss        start:0x020a3f84 end:0x020a3ff8
+
+libs/NitroSDK/src/fx/fx_mtx22.c:
+    complete
+    .text       start:0x0200ae98 end:0x0200aeb0
+
+libs/NitroSDK/src/fx/fx_mtx33.c:
+    complete
+    .text       start:0x0200aeb0 end:0x0200b280
+
+libs/NitroSDK/src/fx/fx_mtx43.c:
+    complete
+    .text       start:0x0200b280 end:0x0200bb70
+
+libs/NitroSDK/src/fx/fx_mtx44.c:
+    complete
+    .text       start:0x0200bb70 end:0x0200c588
+
+libs/NitroSDK/src/gx/gx_sendfifo.c:
+    complete
+    .text       start:0x0200ee20 end:0x0200ee60
+
+libs/NitroSDK/src/mi/mi_wram.c:
+    complete
+    .text       start:0x0200f190 end:0x0200f19c
+
+libs/NitroSDK/src/mi/mi_dma_gxcommand.c:
+    complete
+    .text       start:0x0200f4f8 end:0x0200f6f0
+    .bss        start:0x020a4054 end:0x020a4074
+
+libs/NitroSDK/src/mi/cpumem.c:
+    complete
+    .text       start:0x0200f6f0 end:0x0200fb48
+
+libs/NitroSDK/src/mi/mi_uncomp.c:
+    complete
+    .text       start:0x0200fb48 end:0x0200fdac
+
+libs/NitroSDK/src/mi/mi_card_dma.c:
+    complete
+    .text       start:0x0200fdac end:0x0200fdfc
+
+libs/NitroSDK/src/mi/mi_uncomp_stream.c:
+    complete
+    .text       start:0x0200fdfc end:0x0200ffa8
+
+libs/NitroSDK/src/mi/mi_init.c:
+    complete
+    .text       start:0x0200ffa8 end:0x0200ffb8
+
+libs/NitroSDK/src/rtc/rtc_api.c:
+    complete
+    .text       start:0x0200ffb8 end:0x020103ec
+    .bss        start:0x020a4074 end:0x020a40a4
+
+libs/NitroSDK/src/rtc/rtc_internal.c:
+    complete
+    .text       start:0x020103ec end:0x02010424
+
+libs/NitroSDK/src/rtc/rtc_convert.c:
+    complete
+    .text       start:0x02010424 end:0x02010484
+
+libs/NitroSDK/src/snd/snd_interface.c:
+    complete
+    .text       start:0x02010484 end:0x020106d4
+
+libs/NitroSDK/src/snd/snd_main.c:
+    complete
+    .text       start:0x020106d4 end:0x0201071c
+    .bss        start:0x020a40a4 end:0x020a40c0
+
+libs/NitroSDK/src/snd/snd_command.c:
+    complete
+    .text       start:0x0201071c end:0x02010bb4
+    .bss        start:0x020a40c0 end:0x020a5ba0
+
+libs/NitroSDK/src/snd/snd_alarm.c:
+    complete
+    .text       start:0x02010bb4 end:0x02010c30
+    .bss        start:0x020a5ba0 end:0x020a5c00
+
+libs/NitroSDK/src/snd/snd_work.c:
+    complete
+    .text       start:0x02010c30 end:0x02010cd0
+    .bss        start:0x020a5c00 end:0x020a5c04
+
+libs/NitroSDK/src/snd/snd_bank.c:
+    complete
+    .text       start:0x02010d24 end:0x02010f7c
+
+libs/NitroSDK/src/std/std_string.c:
+    complete
+    .text       start:0x02011eb0 end:0x02011f8c
+
+libs/NitroSDK/src/wm/wm_system.c:
+    complete
+    .text       start:0x02011f8c end:0x020128b0
+    .data       start:0x0209b318 end:0x0209b31c
+    .bss        start:0x020a5c80 end:0x020a6720
+
+libs/NitroSDK/src/wm/wm_init.c:
+    complete
+    .text       start:0x020128b0 end:0x02012944
+
+libs/NitroSDK/src/wm/wm_ap.c:
+    complete
+    .text       start:0x02012944 end:0x02012a74
+
+libs/NitroSDK/src/wm/wm_sta.c:
+    complete
+    .text       start:0x02012a74 end:0x02012c30
+
+libs/NitroSDK/src/wm/wm_mp.c:
+    complete
+    .text       start:0x02012c30 end:0x02012e80
+
+libs/NitroSDK/src/wm/wm_ds.c:
+    complete
+    .text       start:0x02012e80 end:0x020136bc
+
+libs/NitroSDK/src/wm/wm_wep.c:
+    complete
+    .text       start:0x020136bc end:0x02013704
+
+libs/NitroSDK/src/wm/wm_etc.c:
+    complete
+    .text       start:0x02013704 end:0x020137bc
+    .bss        start:0x020a6720 end:0x020a67a0
+
+libs/NitroSystem/src/g3d/g3d_kernel.c:
+    complete
+    .text       start:0x020137bc end:0x02013a0c
+
+libs/NitroSystem/src/g3d/g3d_binres.c:
+    complete
+    .text       start:0x02013a0c end:0x02013fc8
+
+libs/NitroSystem/src/g3d/g3d_glbstate.c:
+    complete
+    .text       start:0x02013fc8 end:0x020144c4
+    .bss        start:0x020a67a0 end:0x020a6a04
+
+libs/NitroSystem/src/g3d/g3d_anmblend.c:
+    complete
+    .text       start:0x020144c4 end:0x020149b0
+    .data       start:0x0209b31c end:0x0209b390
+
+libs/NitroSystem/src/g3d/g3d_render.c:
+    complete
+    .text       start:0x020149b0 end:0x02014bfc
+    .data       start:0x0209b390 end:0x0209b3b8
+    .bss        start:0x020a6a04 end:0x020a9708
+
+libs/NitroSystem/src/g3d/g3d_sbc.c:
+    complete
+    .text       start:0x02014bfc end:0x020163bc
+    .rodata     start:0x0209a144 end:0x0209a188
+    .data       start:0x0209b3b8 end:0x0209b538
+
+libs/NitroSystem/src/g3d/g3d_gecom.c:
+    complete
+    .text       start:0x020163bc end:0x0201658c
+    .bss        start:0x020a9708 end:0x020a9714
+
+libs/NitroSystem/src/g3d/g3d_res_struct.c:
+    complete
+    .text       start:0x02016ac8 end:0x02016dd4
+
+libs/NitroSystem/src/g3d/g3d_anm_jnt.c:
+    complete
+    .text       start:0x02016dd4 end:0x0201774c
+    .rodata     start:0x0209a188 end:0x0209a1ac
+
+libs/NitroSystem/src/g3d/g3d_anm_jnt_rot.c:
+    complete
+    .text       start:0x0201774c end:0x02017d7c
+
+libs/NitroSystem/src/g3d/g3d_anm_mat.c:
+    complete
+    .text       start:0x02017d7c end:0x02018088
+
+libs/NitroSystem/src/g3d/g3d_anm_texsrt.c:
+    complete
+    .text       start:0x02018088 end:0x02018398
+
+libs/NitroSystem/src/g3d/g3d_anm_texpat.c:
+    complete
+    .text       start:0x02018398 end:0x02018554
+
+libs/NitroSystem/src/g3d/g3d_anm_vis.c:
+    complete
+    .text       start:0x02018554 end:0x020185b0
+
+libs/NitroSystem/src/g3d/g3d_basic.c:
+    complete
+    .text       start:0x020185b0 end:0x0201862c
+
+libs/NitroSystem/src/g3d/g3d_maya.c:
+    complete
+    .text       start:0x0201862c end:0x02018d84
+    .data       start:0x0209b538 end:0x0209b558
+
+libs/NitroSystem/src/g3d/g3d_si3d.c:
+    complete
+    .text       start:0x02018d84 end:0x02019298
+
+libs/NitroSystem/src/g3d/g3d_3dsmax.c:
+    complete
+    .text       start:0x02019298 end:0x020198dc
+    .data       start:0x0209b558 end:0x0209b578
+
+libs/NitroSystem/src/g3d/g3d_xsi.c:
+    complete
+    .text       start:0x020198dc end:0x02019f44
+    .data       start:0x0209b578 end:0x0209b598
+
+libs/NitroSystem/src/gfd/gfd_vramtransfer.c:
+    complete
+    .text       start:0x02019f5c end:0x0201a284
+    .rodata     start:0x0209a1ac end:0x0209a23c
+    .bss        start:0x020a9714 end:0x020a9728
+
+libs/NitroSystem/src/gfd/gfd_lnkvram.c:
+    complete
+    .text       start:0x0201a284 end:0x0201a504
+
+libs/NitroSystem/src/gfd/gfd_lnktex.c:
+    complete
+    .text       start:0x0201a504 end:0x0201a728
+    .rodata     start:0x0209a23c end:0x0209a26c
+    .bss        start:0x020a9728 end:0x020a9744
+
+libs/NitroSystem/src/gfd/gfd_lnkpltt.c:
+    complete
+    .text       start:0x0201a728 end:0x0201a854
+    .bss        start:0x020a9744 end:0x020a9758
+
+libs/NitroSystem/src/snd/snd_nns_main.c:
+    complete
+    .text       start:0x0201a854 end:0x0201a904
+    .bss        start:0x020a9760 end:0x020abb60
+
+libs/NitroSystem/src/snd/snd_resource.c:
+    complete
+    .text       start:0x0201a904 end:0x0201a9ac
+    .bss        start:0x020abb60 end:0x020abb6c
+
+libs/NitroSystem/src/snd/snd_player_init.c:
+    complete
+    .text       start:0x0201a9ac end:0x0201acc4
+    .bss        start:0x020abb6c end:0x020ac444
+
+libs/NitroSystem/src/snd/snd_player.c:
+    complete
+    .text       start:0x0201acc4 end:0x0201b000
+
+libs/NitroSystem/src/snd/snd_stream.c:
+    complete
+    .text       start:0x0201b000 end:0x0201b3b8
+    .bss        start:0x020ac444 end:0x020ac514
+
+libs/NitroSystem/src/snd/snd_capture.c:
+    complete
+    .text       start:0x0201b3b8 end:0x0201b558
+    .bss        start:0x020ac514 end:0x020acb10
+
+libs/NitroSystem/src/snd/snd_arc.c:
+    complete
+    .text       start:0x0201b558 end:0x0201ba8c
+    .bss        start:0x020acb10 end:0x020acb14
+
+libs/NitroSystem/src/snd/snd_heap.c:
+    complete
+    .text       start:0x0201ba8c end:0x0201bcd4
+
+libs/NitroSystem/src/snd/snd_arcload.c:
+    complete
+    .text       start:0x0201bcd4 end:0x0201c2e0
+    .bss        start:0x020acb14 end:0x020acb50
+
+libs/NitroSystem/src/snd/snd_arcplayer.c:
+    complete
+    .text       start:0x0201c2e0 end:0x0201c530
+
+libs/NitroSystem/src/snd/snd_seqarc.c:
+    complete
+    .text       start:0x0201d698 end:0x0201d6c4
+
+libs/NitroSystem/src/snd/snd_fader.c:
+    complete
+    .text       start:0x0201d6c4 end:0x0201d728
+
+libs/NitroSystem/src/bin/bin_block.c:
+    complete
+    .text       start:0x0201d728 end:0x0201d758
+
+libs/NitroSystem/src/g2d/g2d_softsprite.c:
+    complete
+    .text start:0x0201d758 end:0x0201d808
+
+libs/NitroSystem/src/g2d/g2d_font.c:
+    complete
+    .text       start:0x0201d808 end:0x0201d8fc
+    .rodata     start:0x0209a330 end:0x0209a340
+
+libs/NitroSystem/src/g2d/g2d_charcanvas.c:
+    complete
+    .text       start:0x0201d8fc end:0x0201e2c0
+    .rodata     start:0x0209a340 end:0x0209a3d0
+
+libs/NitroSystem/src/g2d/g2d_fontres.c:
+    complete
+    .text       start:0x0201e2c0 end:0x0201e428
+
+libs/NitroSystem/src/g2d/g2d_bitreader.c:
+    complete
+    .text       start:0x0201e428 end:0x0201e468
+
+libs/NitroSystem/src/g2d/g2d_splitchar.c:
+    complete
+    .text       start:0x0201e468 end:0x0201e500
+
+libs/Runtime/src/startup_hook.c:
+    complete
+    .text       start:0x0201e500 end:0x0201e504
+
+libs/NitroSDK/src/pxi/pxi_init.c:
+    complete
+    .text       start:0x0209049c end:0x020904a4
+
+libs/NitroSDK/src/pxi/pxi_fifo.c:
+    complete
+    .text       start:0x020904a4 end:0x020906f0
+    .bss        start:0x0212cd3c end:0x0212cdc0
+
+libs/NitroSDK/src/os/os_irqwait.c:
+    complete
+    .text       start:0x020906f0 end:0x02090820
+    .data       start:0x020a2af0 end:0x020a2b00
+
+libs/NitroSDK/src/os/os_interrupt.c:
+    complete
+    .text       start:0x02090820 end:0x02090a00
+    .bss        start:0x0212cdc0 end:0x0212ce20
+
+libs/NitroSDK/src/os/os_spinlock.c:
+    complete
+    .text       start:0x02090a00 end:0x02090cb0
+    .bss        start:0x0212ce20 end:0x0212ce24
+
+libs/NitroSDK/src/os/os_thread.c:
+    complete
+    .text       start:0x02090cb0 end:0x02091290
+    .bss        start:0x0212ce24 end:0x0212d0a0
+
+libs/NitroSDK/src/os/os_context.c:
+    complete
+    .text       start:0x02091290 end:0x020913a4
+
+libs/NitroSDK/src/os/os_emulator.c:
+    complete
+    .text       start:0x020913a4 end:0x020913b8
+    .data       start:0x020a2b00 end:0x020a2b04
+
+libs/NitroSDK/src/os/os_message.c:
+    complete
+    .text       start:0x020913b8 end:0x020914f0
+
+libs/NitroSDK/src/os/mutex.c:
+    complete
+    .text       start:0x020914f0 end:0x02091638
+
+libs/NitroSDK/src/os/init.c:
+    complete
+    .text       start:0x02091728 end:0x0209178c
+
+libs/NitroSDK/src/os/os_alloc.c:
+    complete
+    .text       start:0x02091a14 end:0x02091b88
+    .bss        start:0x0212d0a8 end:0x0212d0cc
+
+libs/NitroSDK/src/os/os_protection.c:
+    complete
+    .text       start:0x02091b88 end:0x02091be0
+
+libs/NitroSDK/src/os/os_timer.c:
+    complete
+    .text       start:0x02091dd0 end:0x02091de4
+    .bss        start:0x0212d178 end:0x0212d17c
+
+libs/NitroSDK/src/os/os_tick.c:
+    complete
+    .text       start:0x02091de4 end:0x02091efc
+    .bss        start:0x0212d17c end:0x0212d18c
+
+libs/NitroSDK/src/os/os_valarm.c:
+    complete
+    .text       start:0x02091efc end:0x02091f24
+    .bss        start:0x0212d18c end:0x0212d1a0
+
+libs/NitroSDK/src/os/cpustat.c:
+    complete
+    .text       start:0x02091f24 end:0x02091fc8
+
+libs/NitroSDK/src/os/os_reset.c:
+    complete
+    .text       start:0x02091fc8 end:0x02092050
+    .bss        start:0x0212d1a0 end:0x0212d1a4
+
+libs/NitroSDK/src/os/os_ownerinfo.c:
+    complete
+    .text       start:0x02092050 end:0x020920bc
+
+libs/NitroSDK/src/os/os_vramexclusive.c:
+    complete
+    .text       start:0x020920bc end:0x0209213c
+    .bss        start:0x0212d1a4 end:0x0212d1bc
+
+libs/NitroSDK/src/os/os_entropy.c:
+    complete
+    .text       start:0x0209213c end:0x020921dc
+
+libs/NitroSDK/src/os/os_terminate.c:
+    complete
+    .text       start:0x020921dc end:0x020921f4
+
+libs/NitroSystem/src/fnd/fnd_list.c:
+    complete
+    .text       start:0x020921f4 end:0x02092308
+
+libs/NitroSystem/src/fnd/fnd_heapcommon.c:
+    complete
+    .text       start:0x02092308 end:0x020923d0
+    .bss        start:0x0212d1bc end:0x0212d1cc
+
+libs/NitroSystem/src/fnd/fnd_frameheap.c:
+    complete
+    .text       start:0x020928c4 end:0x02092a64
+
+libs/NitroSystem/src/fnd/fnd_unitheap.c:
+    complete
+    .text       start:0x02092a64 end:0x02092aac
+
+libs/NitroSystem/src/fnd/fnd_allocator.c:
+    complete
+    .text       start:0x02092aac end:0x02092b48
+    .rodata     start:0x0209aba0 end:0x0209abc0
+
+src/main/btl/BattleMapList.cpp:
+    complete
+    .text start:0x02048590 end:0x020487c8
+
+src/main/btl/encount/BattleEncountCountDown.cpp:
+    complete
+    .text start:0x020903b0 end:0x0209049c
+    .data start:0x020a2a30 end:0x020a2af0
+
+src/main/btl/encount/BattleEncountScreenOver.cpp:
+    complete
+    .text start:0x0208fb4c end:0x0208fc34
+
+src/main/btl/encount/BattleEncountSpecial.cpp:
+    complete
+    .text start:0x0208fc34 end:0x0208fd58
+
+src/main/dss/GameSystemManager.cpp:
+    complete
+    .text start:0x0202f500 end:0x0202f7bc
+    .data start:0x0209c320 end:0x0209c34c
+    .bss start:0x020bb274 end:0x020bb984
+
+src/main/town/TownSystemRender.cpp:
+    complete
+    .text start:0x0202f7bc end:0x0202f7f0
+    .data start:0x0209c34c end:0x0209c364
+
+src/main/data/DataObject.cpp:
+    complete
+    .text start:0x0202f7f0 end:0x0202f968
+    .data start:0x0209c364 end:0x0209c394
+    .bss start:0x020bb984 end:0x020bb988
+
+src/main/data/ExcelBinaryData.cpp:
+    complete
+    .text start:0x0202f968 end:0x0202fb70
+
+src/main/dss/DssUtils.cpp:
+    complete
+    .text start:0x02029de8 end:0x02029f88
+
+src/main/dss/RandomGenerator.cpp:
+    complete
+    .text start:0x02029f88 end:0x0202a04c
+    .init start:0x02092f3c end:0x02092f50
+    .ctor start:0x0209ac0c end:0x0209ac10
+    .bss start:0x020ba3ac end:0x020ba3bc
+
+src/main/dss/CharacterPalette.cpp:
+    complete
+    .text start:0x0202a04c end:0x0202a180
+
+src/main/dss/CsvData.cpp:
+    complete
+    .text start:0x0202b960 end:0x0202bacc
+
+src/main/object/DSSACharacter.cpp:
+    complete
+    .text start:0x0202bacc end:0x0202cfcc
+    .init start:0x02093104 end:0x0209316c
+    .ctor start:0x0209ac34 end:0x0209ac38
+    .data start:0x0209c250 end:0x0209c270
+    .bss start:0x020bae80 end:0x020baef4
+
+src/main/dss/TextureObject.cpp:
+    complete
+    .text start:0x02023964 end:0x02023ea8
+
+src/main/dss/FreeCamera.cpp:
+    complete
+    .text start:0x0202b7a8 end:0x0202b8c4
+    .init start:0x02093080 end:0x020930d0
+    .ctor start:0x0209ac2c end:0x0209ac30
+    .data start:0x0209c220 end:0x0209c250
+    .bss start:0x020ba708 end:0x020ba778
+
+src/main/global/BuildDate.cpp:
+    complete
+    .text start:0x0202b8c4 end:0x0202b8c8
+
+src/main/dss/DssFix.cpp:
+    complete
+    .text start:0x02028224 end:0x020285fc
+
+src/main/dss/DssMath.cpp:
+    complete
+    .text start:0x020285fc end:0x02028698
+    .init start:0x02092e9c end:0x02092f1c
+    .ctor start:0x0209ac04 end:0x0209ac08
+    .data start:0x0209be64 end:0x0209be80
+
+src/main/dss/Matrix43.cpp:
+    complete
+    .text start:0x02028698 end:0x020287e0
+
+src/main/dss/Camera.cpp:
+    complete
+    .text start:0x02020440 end:0x020208f4
+    .data start:0x0209b9d8 end:0x0209b9f0
+
+src/main/dss/Fog.cpp:
+    complete
+    .text start:0x020208f4 end:0x02020aa8
+    .init start:0x02092c94 end:0x02092cb0
+    .ctor start:0x0209abd8 end:0x0209abdc
+    .data start:0x0209b9f0 end:0x0209bb30
+    .bss start:0x020ae244 end:0x020ae298
+
+src/main/dss/ModelFile.cpp:
+    complete
+    .text start:0x02020aa8 end:0x02020de0
+    .bss start:0x020ae298 end:0x020ae2a0
+
+src/main/dss/SystemText.cpp:
+    complete
+    .text start:0x02027950 end:0x02027b3c
+    .rodata start:0x0209a43c end:0x0209a45c
+    .bss start:0x020b9a8c end:0x020b9aa0
+
+src/main/dss/ScreenBuffer.cpp:
+    complete
+    .text start:0x02027b3c end:0x02028224
+
+src/main/dss/SleepControl.cpp:
+    complete
+    .text start:0x02025224 end:0x02025390
+    .bss start:0x020b514c end:0x020b5170
+
+src/main/dss/TouchPanel.cpp:
+    complete
+    .text start:0x02025390 end:0x02025480
+    .init start:0x02092e0c end:0x02092e20
+    .ctor start:0x0209abf0 end:0x0209abf4
+    .bss start:0x020b5170 end:0x020b51a0
+
+src/main/dss/ArrayWarning.cpp:
+    complete
+    .text start:0x02025480 end:0x02025578
+    .data start:0x0209bdd4 end:0x0209bdf4
+    .bss start:0x020b51a0 end:0x020b5264
+
+src/main/dss/MainHeap.cpp:
+    complete
+    .text start:0x02025578 end:0x02025998
+    .data start:0x0209bdf4 end:0x0209bdfc
+    .bss start:0x020b5264 end:0x020b52c4
+
+src/main/dss/HeapLog.cpp:
+    complete
+    .text start:0x02025998 end:0x02025ae4
+    .bss start:0x020b52c4 end:0x020b6bd0
+
+src/main/dss/arrayToIndex.cpp:
+    complete
+    .text start:0x0208d3b0 end:0x0208d434
+
+src/main/dss/getRandomVariation.cpp:
+    complete
+    .text start:0x0208d434 end:0x0208d490
+
+src/main/dss/arrayToMinIndex.cpp:
+    complete
+    .text start:0x0208d490 end:0x0208d4bc
+
+src/main/menu/MenuArrowDisplay.cpp:
+    complete
+    .text start:0x0203ea28 end:0x0203ec40
+    .data start:0x0209c7a8 end:0x0209c810
+
+src/main/menu/MenuDisplay.cpp:
+    complete
+    .text start:0x0203e8f8 end:0x0203e9f4
+    .data start:0x0209c778 end:0x0209c790
+
+src/main/menu/MenuFrameDisplay.cpp:
+    complete
+    .text start:0x0203e420 end:0x0203e590
+    .data start:0x0209c760 end:0x0209c778
+
+src/main/sound/Sound.cpp:
+    complete
+    .text start:0x02042c34 end:0x02042dc8
+
+src/main/menu/MenuSubManager.cpp:
+    complete
+    .text start:0x02042ae4 end:0x02042c34
+
+src/main/menu/MenuDummyDisplay.cpp:
+    complete
+    .text start:0x0203e9f4 end:0x0203ea28
+    .data start:0x0209c790 end:0x0209c7a8
+
+src/main/menu/MenuFrameDisplayAdd.cpp:
+    complete
+    .text start:0x0203e590 end:0x0203e8f8
+
+src/main/menu/HoppingNumberDisplay.cpp:
+    complete
+    .text start:0x0203fafc end:0x0203fd68
+    .rodata start:0x0209a498 end:0x0209a534
+    .data start:0x0209c8c4 end:0x0209c8e0
+
+src/main/menu/MenuSpriteDisplay.cpp:
+    complete
+    .text start:0x0203fd68 end:0x0203fde8
+    .data start:0x0209c8e0 end:0x0209c8f8
+
+src/main/menu/MenuTextDisplay.cpp:
+    complete
+    .text start:0x02041114 end:0x0204185c
+    .data start:0x0209cd94 end:0x0209cdac
+
+src/main/menu/MenuYesNoDisplay.cpp:
+    complete
+    .text start:0x0204185c end:0x02041b18
+    .data start:0x0209cdac end:0x0209cdc8
+
+src/main/global/GlobalGamePart.cpp:
+    complete
+    .text start:0x02041b18 end:0x02041f48
+    .init start:0x02093940 end:0x02093950
+    .ctor start:0x0209ac60 end:0x0209ac64
+    .data start:0x0209cdc8 end:0x0209ce04
+    .bss start:0x020d3c84 end:0x020d3dc0
+
+src/main/object/ModelAnimation.cpp:
+    complete
+    .text start:0x02020348 end:0x02020440
+
+src/main/text/MessageMacro.cpp:
+    complete
+    .text start:0x020489fc end:0x02048ce0
+
+src/main/object/DisplayCharacter.cpp:
+    complete
+    .text start:0x02048ce0 end:0x02049a50
+    .init start:0x020939a8 end:0x02093adc
+    .ctor start:0x0209ac68 end:0x0209ac6c
+    .data start:0x0209e564 end:0x0209e5ac
+    .bss start:0x020d5d1c end:0x020d5e48
+
+libs/NitroSDK/src/gx/gx_bgcnt.c:
+    complete
+    .text start:0x0200d98c end:0x0200dd44
+
+src/main/dss/Font.cpp:
+    complete
+    .text start:0x02027184 end:0x02027230
+
+src/main/dss/CharBuffer.cpp:
+    complete
+    .text start:0x02027840 end:0x02027950
+
+src/main/dss/Archive.cpp:
+    complete
+    .text start:0x02025ae4 end:0x02025b0c
+
+libs/NitroSDK/src/snd/snd_util.c:
+    complete
+    .text start:0x02010cd0 end:0x02010d24
+    .rodata start:0x02099670 end:0x0209a144
+
+libs/NitroSDK/src/os/os_exception.c:
+    complete
+    .text start:0x02091be0 end:0x02091dd0
+    .bss start:0x0212d0cc end:0x0212d178
+
+libs/Runtime/src/ExceptionHandlerTS.cpp:
+    complete
+    .text start:0x020078b0 end:0x02007c28
+
+src/main/cmn/CameraControl.cpp:
+    complete
+    .text start:0x0208002c end:0x02080544
+    .data start:0x020a0ebc end:0x020a0ed4
+
+src/main/menu/MenuStatusDraw.cpp:
+    complete
+    .text start:0x02080544 end:0x020812f8
+    .rodata start:0x0209a924 end:0x0209aab8
+    .data start:0x020a0ed4 end:0x020a16dc
+
+src/ov019/commonmenu/MenuPlayerControl.cpp:
+    complete
+    .text start:0x020812f8 end:0x0208131c
+
+src/main/menu/MenuUpdateAssist.cpp:
+    complete
+    .text start:0x02082e64 end:0x02082fd4
+
+src/main/dss/MessageFind.cpp:
+    complete
+    .text start:0x02025b0c end:0x02025b94
+    .data start:0x0209bdfc end:0x0209be00
+    .bss start:0x020b6bd0 end:0x020b6bdc
+
+src/main/dss/DisplayManager.cpp:
+    complete
+    .text start:0x02025b94 end:0x02026454
+    .init start:0x02092e20 end:0x02092e30
+    .ctor start:0x0209abf4 end:0x0209abf8
+    .bss start:0x020b6bdc end:0x020b88d0
+
+src/main/dss/DisplayPlugin.cpp:
+    complete
+    .text start:0x02026454 end:0x02026e60
+    .init start:0x02092e30 end:0x02092e60
+    .ctor start:0x0209abf8 end:0x0209abfc
+    .data start:0x0209be00 end:0x0209be64
+    .bss start:0x020b88d0 end:0x020b8924
+
+src/main/menu/MenuBase.cpp:
+    complete
+    .text start:0x02041f48 end:0x02041ff0
+    .data start:0x0209ce04 end:0x0209ce20
+
+src/main/menu/MenuItem.cpp:
+    complete
+    .text start:0x02041ff0 end:0x020428b8
+
+libs/NitroSDK/src/os/os_arena.c:
+    complete
+    .text start:0x0209178c end:0x02091a14
+    .bss start:0x0212d0a0 end:0x0212d0a8
+
+libs/NitroSDK/src/fx/fx_division.c:
+    complete
+    .text start:0x0200c588 end:0x0200c690
+
+libs/NitroSDK/src/gx/g2.c:
+    complete
+    .text start:0x0200dd44 end:0x0200de2c
+
+libs/NitroSDK/src/gx/g3.c:
+    complete
+    .text start:0x0200de2c end:0x0200de7c
+
+libs/NitroSDK/src/gx/g3_util.c:
+    complete
+    .text start:0x0200e284 end:0x0200e350
+
+libs/Runtime/src/StaticInitializers.cpp:
+    complete
+    .text start:0x02007688 end:0x020076f8
+    .bss start:0x020a306c end:0x020a3070
+
+libs/NitroSDK/src/fx/fx.c:
+    complete
+    .text start:0x0200cc84 end:0x0200ccc0
+
+libs/NitroSDK/src/fx/fx_vec.c:
+    complete
+    .text start:0x0200c690 end:0x0200cb0c
+
+libs/NitroSDK/src/gx/g3x.c:
+    complete
+    .text start:0x0200de7c end:0x0200e284
+
+libs/NitroSDK/src/fx/fx_trig.c:
+    complete
+    .rodata start:0x020954fc end:0x020994fc
+
+libs/NitroSDK/src/fx/fx_atan.c:
+    complete
+    .text start:0x0200cb0c end:0x0200cc84
+    .rodata start:0x020994fc end:0x02099600
+
+libs/NitroSDK/src/gx/gx.c:
+    complete
+    .text start:0x0200ccc0 end:0x0200cecc
+    .data start:0x0209b30c end:0x0209b314
+    .bss start:0x020a3ff8 end:0x020a3ffc
+
+libs/NitroSDK/src/gx/gx_vramcnt.c:
+    complete
+    .text start:0x0200cecc end:0x0200d98c
+    .bss start:0x020a3ffc end:0x020a4018
+
+src/main/object/ModelObjectBase.cpp:
+    complete
+    .text start:0x02022b8c end:0x0202307c
+    .data start:0x0209bd64 end:0x0209bd7c
+
+src/main/menu/MenuWindowFrame.cpp:
+    complete
+    .text start:0x0203f2cc end:0x0203fafc
+    .data start:0x0209c8ac end:0x0209c8c4
+
+src/main/cmn/CommonCounterInfo.cpp:
+    complete
+    .text start:0x02064678 end:0x020647a0
+    .bss start:0x020e1d60 end:0x020e1d74
+
+src/main/menu/MenuInstances.cpp:
+    complete
+    .text start:0x02082fd4 end:0x02082ffc
+    .init start:0x02094b2c end:0x02094bc0
+    .ctor start:0x0209ad2c end:0x0209ad30
+    .data start:0x020a1744 end:0x020a1760
+    .bss start:0x02126990 end:0x02127394
+
+src/main/menu/TownMenu_MESSAGE.cpp:
+    complete
+    .text start:0x02082ffc end:0x020834b8
+    .rodata start:0x0209aab8 end:0x0209aad4
+    .data start:0x020a1760 end:0x020a1790
+
+src/main/menu/CommonMenu_YESNO.cpp:
+    complete
+    .text start:0x020834b8 end:0x02083610
+    .data start:0x020a1790 end:0x020a17cc
+
+src/main/menu/CommonMenu_MESSAGE.cpp:
+    complete
+    .text start:0x02083610 end:0x02083698
+    .data start:0x020a17cc end:0x020a17e8
+
+src/main/menu/MenuIconDisplay.cpp:
+    complete
+    .text start:0x0203ef5c end:0x0203f2cc
+    .data start:0x0209c894 end:0x0209c8ac
+
+src/main/menu/MenuFaceDisplay.cpp:
+    complete
+    .text start:0x0203ec40 end:0x0203ef5c
+    .data start:0x0209c810 end:0x0209c894
+
+src/main/script/sys/ScriptParam.cpp:
+    complete
+    .text start:0x02030328 end:0x020306f4
+    .bss start:0x020bba18 end:0x020bba24
+
+src/main/script/sys/ScriptTree.cpp:
+    complete
+    .text start:0x020306f4 end:0x02030994
+    .data start:0x0209c3c4 end:0x0209c3dc
+    .bss start:0x020bba24 end:0x020bba3c
+
+src/main/object/BillboardCharacter.cpp:
+    complete
+    .text start:0x02030994 end:0x02031ee8
+    .init start:0x02093270 end:0x02093788
+    .ctor start:0x0209ac48 end:0x0209ac4c
+    .data start:0x0209c3dc end:0x0209c4f8
+    .bss start:0x020bba3c end:0x020be4b8
+
+src/main/script/sys/ScriptGroup.cpp:
+    complete
+    .text start:0x0202ff2c end:0x02030194
+    .bss start:0x020bba0c end:0x020bba14
+
+src/main/task/BaseTask.cpp:
+    complete
+    .text start:0x0202fb70 end:0x0202fe04
+    .init       start:0x02093250 end:0x02093270
+    .ctor       start:0x0209ac44 end:0x0209ac48
+    .data start:0x0209c394 end:0x0209c3c4
+    .bss        start:0x020bb988 end:0x020bba08
+
+src/main/script/sys/PlacementParameter.cpp:
+    complete
+    .text start:0x0202fe04 end:0x0202fe50
+    .bss start:0x020bba08 end:0x020bba0c
+
+src/main/script/sys/ScriptEngine.cpp:
+    complete
+    .text start:0x0202fe50 end:0x0202ff2c
+
+src/main/script/sys/ScriptObject.cpp:
+    complete
+    .text start:0x02030194 end:0x02030328
+    .bss start:0x020bba14 end:0x020bba18
+
+src/main/window/ImageMap.cpp:
+    complete
+    .text start:0x020873f0 end:0x02087410
+    .data start:0x020a1aa4 end:0x020a1acc
+
+src/main/cmn/CommonEffectLocation.cpp:
+    complete
+    .text start:0x0207a8c0 end:0x0207aba8
+    .bss start:0x02125034 end:0x02125070
+
+src/main/leveldata/DreamSpeakingList.cpp:
+    complete
+    .text start:0x02079720 end:0x02079780
+    .data start:0x020a0a50 end:0x020a0a84
+    .bss start:0x02124744 end:0x02124760
+
+src/main/leveldata/KeyTableArpha.cpp:
+    complete
+    .text start:0x02079780 end:0x020797e0
+    .data start:0x020a0a84 end:0x020a0ab0
+    .bss start:0x02124760 end:0x0212477c
+
+src/main/leveldata/AppriseItem.cpp:
+    complete
+    .text start:0x02077278 end:0x020772b8
+    .data start:0x0209fb84 end:0x0209fbb0
+    .bss start:0x021187d4 end:0x02118980
+
+src/main/leveldata/EffectParam.cpp:
+    complete
+    .text start:0x02076fa8 end:0x02077008
+    .data start:0x0209fa00 end:0x0209fa2c
+    .bss start:0x0210954c end:0x02109568
+
+src/main/leveldata/EncountData.cpp:
+    complete
+    .text start:0x02077008 end:0x02077048
+    .data start:0x0209fa2c end:0x0209fa58
+    .bss start:0x02109568 end:0x0210969c
+
+src/main/leveldata/EncountSpecial.cpp:
+    complete
+    .text start:0x0207709c end:0x020770dc
+    .data start:0x0209fa84 end:0x0209fab4
+    .bss start:0x02109a58 end:0x02109ac4
+
+src/main/leveldata/FukuroItem.cpp:
+    complete
+    .text start:0x02077964 end:0x020779c4
+    .data start:0x0209ff5c end:0x0209ff88
+    .bss start:0x02120c88 end:0x02120ca4
+
+src/main/leveldata/FurnitureList.cpp:
+    complete
+    .text start:0x020772b8 end:0x02077318
+    .data start:0x0209fbb0 end:0x0209fbdc
+    .bss start:0x02118980 end:0x0211899c
+
+src/main/leveldata/KeyDataArpha.cpp:
+    complete
+    .text start:0x02079840 end:0x020798a0
+    .data start:0x020a0adc end:0x020a0b08
+    .bss start:0x02124798 end:0x021247b4
+
+src/main/leveldata/KeyDataDire.cpp:
+    complete
+    .text start:0x020798a0 end:0x02079900
+    .data start:0x020a0b08 end:0x020a0b34
+    .bss start:0x021247b4 end:0x021247d0
+
+src/main/cmn/CommonParticleEmitter.cpp:
+    complete
+    .text start:0x02079900 end:0x0207a314
+    .init start:0x02094748 end:0x02094904
+    .ctor start:0x0209ad08 end:0x0209ad0c
+    .data start:0x020a0b34 end:0x020a0b98
+    .bss start:0x021247d0 end:0x02124fd4
+
+src/main/leveldata/KeyDataJH.cpp:
+    complete
+    .text start:0x02078144 end:0x020781a4
+    .data start:0x020a0384 end:0x020a03ac
+    .bss start:0x02121e84 end:0x02121ea0
+
+src/main/leveldata/KeyDataJK.cpp:
+    complete
+    .text start:0x020781a4 end:0x02078204
+    .data start:0x020a03ac end:0x020a03d4
+    .bss start:0x02121ea0 end:0x02121ebc
+
+src/main/leveldata/KeyTableDire.cpp:
+    complete
+    .text start:0x020797e0 end:0x02079840
+    .data start:0x020a0ab0 end:0x020a0adc
+    .bss start:0x0212477c end:0x02124798
+
+src/main/leveldata/KeyTableJH.cpp:
+    complete
+    .text start:0x02078084 end:0x020780e4
+    .data start:0x020a032c end:0x020a0358
+    .bss start:0x02121e4c end:0x02121e68
+
+src/main/leveldata/KeyTableJK.cpp:
+    complete
+    .text start:0x020780e4 end:0x02078144
+    .data start:0x020a0358 end:0x020a0384
+    .bss start:0x02121e68 end:0x02121e84
+
+src/main/leveldata/ActionParam.cpp:
+    complete
+    .text start:0x020770dc end:0x02077134
+    .data start:0x0209fab4 end:0x0209fad8
+    .bss start:0x02109ac4 end:0x021143a0
+
+src/main/leveldata/ActionTypeList.cpp:
+    complete
+    .text start:0x02077134 end:0x02077188
+    .data start:0x0209fad8 end:0x0209fb04
+    .bss start:0x021143a0 end:0x02114584
+
+src/main/leveldata/BattleMap.cpp:
+    complete
+    .text start:0x02077404 end:0x0207745c
+    .data start:0x0209fc5c end:0x0209fc84
+    .bss start:0x02119ce4 end:0x0211a368
+
+src/main/leveldata/BookData.cpp:
+    complete
+    .text start:0x02078044 end:0x02078084
+    .data start:0x020a0304 end:0x020a032c
+    .bss start:0x02121df0 end:0x02121e4c
+
+src/main/leveldata/CLUTCode.cpp:
+    complete
+    .text start:0x02077370 end:0x020773c4
+    .data start:0x0209fc08 end:0x0209fc30
+    .bss start:0x02119ba8 end:0x02119cc0
+
+src/main/leveldata/EffectColorParam.cpp:
+    complete
+    .text start:0x02076f54 end:0x02076fa8
+    .data start:0x0209f9d4 end:0x0209fa00
+    .bss start:0x02108070 end:0x0210954c
+
+src/main/leveldata/EffectMessage.cpp:
+    complete
+    .text start:0x02077188 end:0x020771dc
+    .data start:0x0209fb04 end:0x0209fb30
+    .bss start:0x02114584 end:0x02114ec0
+
+src/main/leveldata/EncountLayout.cpp:
+    complete
+    .text start:0x02077048 end:0x0207709c
+    .data start:0x0209fa58 end:0x0209fa84
+    .bss start:0x0210969c end:0x02109a58
+
+src/main/leveldata/FieldSymbol.cpp:
+    complete
+    .text start:0x02077318 end:0x02077370
+    .data start:0x0209fbdc end:0x0209fc08
+    .bss start:0x0211899c end:0x02119ba8
+
+src/main/leveldata/FloorList.cpp:
+    complete
+    .text start:0x0207745c end:0x020774b4
+    .data start:0x0209fc84 end:0x0209fcac
+    .bss start:0x0211a368 end:0x0211e5f4
+
+src/main/leveldata/FloorParam.cpp:
+    complete
+    .text start:0x020773c4 end:0x02077404
+    .data start:0x0209fc30 end:0x0209fc5c
+    .bss start:0x02119cc0 end:0x02119ce4
+
+src/main/leveldata/ItemList.cpp:
+    complete
+    .text start:0x02077220 end:0x02077278
+    .data start:0x0209fb5c end:0x0209fb84
+    .bss start:0x02115b34 end:0x021187d4
+
+src/main/leveldata/MonsterAnim.cpp:
+    complete
+    .text start:0x02076f10 end:0x02076f54
+    .data start:0x0209f9a8 end:0x0209f9d4
+    .bss start:0x02107f3c end:0x02108070
+
+src/main/leveldata/MonsterData.cpp:
+    complete
+    .text start:0x02076eb8 end:0x02076f10
+    .data start:0x0209f980 end:0x0209f9a8
+    .bss start:0x021046a8 end:0x02107f3c
+
+src/main/leveldata/SplitMessage.cpp:
+    complete
+    .text start:0x020771dc end:0x02077220
+    .data start:0x0209fb30 end:0x0209fb5c
+    .bss start:0x02114ec0 end:0x02115b34
+
+
+src/main/leveldata/CharacterWidth.cpp:
+    complete
+    .text start:0x02078d5c end:0x02078dbc
+    .data start:0x020a04b4 end:0x020a04e4
+    .bss start:0x02122148 end:0x02122164
+
+src/main/leveldata/CharaData.cpp:
+    complete
+    .text start:0x020774b4 end:0x02077508
+    .data start:0x0209fcac end:0x0209fcd4
+    .bss start:0x0211e5f4 end:0x0211f230
+
+src/main/leveldata/PartytalkMonster.cpp:
+    complete
+    .text start:0x020796c0 end:0x02079720
+    .data start:0x020a0a20 end:0x020a0a50
+    .bss start:0x02124728 end:0x02124744
+
+src/main/leveldata/PracticeMessage.cpp:
+    complete
+    .text start:0x02078bfc end:0x02078c54
+    .data start:0x020a03f8 end:0x020a0428
+    .bss start:0x02121f00 end:0x02121f5c
+
+src/main/leveldata/SpecialSaveMessage.cpp:
+    complete
+    .text start:0x02078c54 end:0x02078cac
+    .data start:0x020a0428 end:0x020a045c
+    .bss start:0x02121f5c end:0x02122040
+
+src/main/leveldata/PokerMessage.cpp:
+    complete
+    .text start:0x02078cac end:0x02078d04
+    .data start:0x020a045c end:0x020a0488
+    .bss start:0x02122040 end:0x021220dc
+
+src/main/leveldata/SlotMessage.cpp:
+    complete
+    .text start:0x02078d04 end:0x02078d5c
+    .data start:0x020a0488 end:0x020a04b4
+    .bss start:0x021220dc end:0x02122148
+
+libs/Runtime/src/runtime_init.c:
+    complete
+    .text start:0x02006164 end:0x02006168
+
+libs/NitroSystem/src/gfd/gfd_default.c:
+    complete
+    .text start:0x02019f44 end:0x02019f5c
+    .data start:0x0209b598 end:0x0209b5a8
+
+src/main/status/BaseStatus.cpp:
+    complete
+    .text start:0x02059300 end:0x0205955c
+
+src/main/status/CharacterStatus.cpp:
+    complete
+    .text start:0x0205955c end:0x02059a20
+
+src/main/status/HaveAction.cpp:
+    complete
+    .text start:0x02059a20 end:0x02059cf4
+    .data start:0x0209f27c end:0x0209f2c4
+    .bss start:0x020da984 end:0x020da988
+
+src/main/status/HaveActionLevelup.cpp:
+    complete
+    .text start:0x02059cf4 end:0x02059d84
+
+src/main/status/HaveAction_rest.cpp:
+    complete
+    .text start:0x02059d84 end:0x0205a080
+
+src/main/status/HaveBattleStatus.cpp:
+    complete
+    .text start:0x0205a080 end:0x0205a534
+
+src/main/status/HaveEquipment.cpp:
+    complete
+    .text start:0x0205a534 end:0x0205a7bc
+
+src/main/status/HaveItem.cpp:
+    complete
+    .text start:0x0205a7bc end:0x0205ab10
+    .data start:0x0209f2c4 end:0x0209f2e0
+
+src/main/status/HaveItemSack.cpp:
+    complete
+    .text start:0x0205ab10 end:0x0205adac
+    .data start:0x0209f2e0 end:0x0209f2f8
+
+src/main/leveldata/CharacterInitData.cpp:
+    complete
+    .text start:0x02077748 end:0x020777a0
+    .data start:0x0209fe60 end:0x0209fe8c
+    .bss start:0x0211f494 end:0x02120158
+
+src/main/status/HaveStatus.cpp:
+    complete
+    .text start:0x0205adac end:0x0205bb18
+    .init start:0x02093be4 end:0x02093c04
+    .ctor start:0x0209ac7c end:0x0209ac80
+    .bss start:0x020da988 end:0x020da9b0
+
+src/main/status/HaveStatusInfo.cpp:
+    complete
+    .text start:0x0205bb18 end:0x0205f054
+    .init start:0x02093c04 end:0x02093c24
+    .ctor start:0x0209ac80 end:0x0209ac84
+    .bss start:0x020da9b0 end:0x020daa00
+
+src/main/status/PlayerDataAll.cpp:
+    complete
+    .text start:0x0205fde0 end:0x0205fef0
+    .init start:0x02093c24 end:0x02093c70
+    .ctor start:0x0209ac84 end:0x0209ac88
+    .bss start:0x020daa00 end:0x020dd47c
+
+src/main/status/StatusChange.cpp:
+    complete
+    .text start:0x0205fef0 end:0x0206098c
+    .init start:0x02093c70 end:0x02093cf0
+    .ctor start:0x0209ac88 end:0x0209ac8c
+    .bss start:0x020dd47c end:0x020dd4f4
+
+src/main/status/StatusChangeOne.cpp:
+    complete
+    .text start:0x0206098c end:0x0206121c
+    .bss start:0x020dd4f4 end:0x020dd4fc
+
+src/main/status/ItemData.cpp:
+    complete
+    .text start:0x02058f98 end:0x02058ff0
+
+src/main/status/BaseHaveItem.cpp:
+    complete
+    .text start:0x02058ff0 end:0x02059300
+    .data start:0x0209f264 end:0x0209f27c
+
+src/main/status/BasePartyStatus.cpp:
+    complete
+    .text start:0x0206121c end:0x0206134c
+    .init start:0x02093cf0 end:0x02093d10
+    .ctor start:0x0209ac8c end:0x0209ac90
+    .bss start:0x020dd4fc end:0x020e1868
+
+src/main/status/PartyStatus.cpp:
+    complete
+    .text start:0x0206134c end:0x020624f4
+
+src/main/status/PartyStatusData.cpp:
+    complete
+    .text start:0x020624f4 end:0x02062c3c
+    .rodata start:0x0209a5e4 end:0x0209a644
+
+src/main/status/PartyStatusUtility.cpp:
+    complete
+    .text start:0x02062c3c end:0x02063430
+    .bss start:0x020e1868 end:0x020e1878
+
+src/main/status/PartyStatusUtilityExp.cpp:
+    complete
+    .text start:0x02063430 end:0x020634d8
+
+src/main/status/PartyStatusUtilityCount.cpp:
+    complete
+    .text start:0x020634d8 end:0x02063bdc
+
+src/main/status/PartyStatusUtilityParty.cpp:
+    complete
+    .text start:0x02063bdc end:0x02063d58
+    .rodata start:0x0209a664 end:0x0209a678
+    .data start:0x0209f2f8 end:0x0209f370
+
+src/main/status/PartyStatusUtilityRing.cpp:
+    complete
+    .text start:0x02063d58 end:0x02063e0c
+
+src/main/status/PlayerStatus.cpp:
+    complete
+    .text start:0x02063e0c end:0x020642ec
+    .data start:0x0209f370 end:0x0209f384
+
+src/main/status/BattleResult.cpp:
+    complete
+    .text start:0x020642ec end:0x02064678
+
+src/main/status/BattleResultData.cpp:
+    complete
+    .init start:0x02093d10 end:0x02093d30
+    .ctor start:0x0209ac90 end:0x0209ac94
+    .bss start:0x020e1878 end:0x020e1d60
+
+src/main/status/HaveJob.cpp:
+    complete
+    .text start:0x02069fcc end:0x0206a418
+
+src/main/status/GameFlag.cpp:
+    complete
+    .text start:0x020647a0 end:0x02064844
+
+src/main/status/GameFlagData.cpp:
+    complete
+    .init start:0x02093d30 end:0x02093d80
+    .ctor start:0x0209ac94 end:0x0209ac98
+    .bss start:0x020e1d74 end:0x020e1f18
+
+src/main/status/GameStatus.cpp:
+    complete
+    .text start:0x02064844 end:0x02064944
+
+src/main/status/MenuStatusWork.cpp:
+    complete
+    .text start:0x02064944 end:0x02064ce4
+
+src/main/status/MenuStatusWorkData.cpp:
+    complete
+    .init start:0x02093da0 end:0x02093dc0
+    .ctor start:0x0209ac9c end:0x0209aca0
+    .bss start:0x020e1f38 end:0x020e20cc
+
+src/main/status/GameStatusData.cpp:
+    complete
+    .init start:0x02093d80 end:0x02093da0
+    .ctor start:0x0209ac98 end:0x0209ac9c
+    .bss start:0x020e1f18 end:0x020e1f38
+
+src/main/status/OptionStatus.cpp:
+    complete
+    .text start:0x02064ce4 end:0x02064d84
+
+src/main/status/OptionStatusData.cpp:
+    complete
+    .init start:0x02093dc0 end:0x02093de0
+    .ctor start:0x0209aca0 end:0x0209aca4
+    .bss start:0x020e20cc end:0x020e20e4
+
+src/main/status/ShopList.cpp:
+    complete
+    .text start:0x02064d84 end:0x02064f68
+
+src/main/status/StageAttribute.cpp:
+    complete
+    .text start:0x02064f68 end:0x020658d4
+    .data start:0x0209f384 end:0x0209f3a4
+
+src/main/status/ShopListData.cpp:
+    complete
+    .init start:0x02093de0 end:0x02093e00
+    .ctor start:0x0209aca4 end:0x0209aca8
+    .bss start:0x020e20e4 end:0x020e20f4
+
+src/main/leveldata/ShopData.cpp:
+    complete
+    .text start:0x02077ac4 end:0x02077b04
+    .data start:0x020a0004 end:0x020a002c
+    .bss start:0x02120cf8 end:0x02120d64
+
+src/main/leveldata/ShopIndex.cpp:
+    complete
+    .text start:0x02077b04 end:0x02077b58
+    .data start:0x020a002c end:0x020a0054
+    .bss start:0x02120d64 end:0x02120e3c
+
+src/main/leveldata/PlayerData1.cpp:
+    complete
+    .text start:0x02077508 end:0x02077548
+    .data start:0x0209fcd4 end:0x0209fd00
+    .bss start:0x0211f230 end:0x0211f274
+
+src/main/leveldata/PlayerData2.cpp:
+    complete
+    .text start:0x02077548 end:0x02077588
+    .data start:0x0209fd00 end:0x0209fd2c
+    .bss start:0x0211f274 end:0x0211f2b8
+
+src/main/leveldata/PlayerData3.cpp:
+    complete
+    .text start:0x02077588 end:0x020775c8
+    .data start:0x0209fd2c end:0x0209fd58
+    .bss start:0x0211f2b8 end:0x0211f2fc
+
+src/main/leveldata/PlayerData4.cpp:
+    complete
+    .text start:0x020775c8 end:0x02077608
+    .data start:0x0209fd58 end:0x0209fd84
+    .bss start:0x0211f2fc end:0x0211f340
+
+src/main/leveldata/PlayerData5.cpp:
+    complete
+    .text start:0x02077608 end:0x02077648
+    .data start:0x0209fd84 end:0x0209fdb0
+    .bss start:0x0211f340 end:0x0211f384
+
+src/main/leveldata/PlayerData6.cpp:
+    complete
+    .text start:0x02077648 end:0x02077688
+    .data start:0x0209fdb0 end:0x0209fddc
+    .bss start:0x0211f384 end:0x0211f3c8
+
+src/main/leveldata/PlayerData7.cpp:
+    complete
+    .text start:0x02077688 end:0x020776c8
+    .data start:0x0209fddc end:0x0209fe08
+    .bss start:0x0211f3c8 end:0x0211f40c
+
+src/main/leveldata/PlayerData8.cpp:
+    complete
+    .text start:0x020776c8 end:0x02077708
+    .data start:0x0209fe08 end:0x0209fe34
+    .bss start:0x0211f40c end:0x0211f450
+
+src/main/leveldata/PlayerData9.cpp:
+    complete
+    .text start:0x02077708 end:0x02077748
+    .data start:0x0209fe34 end:0x0209fe60
+    .bss start:0x0211f450 end:0x0211f494
+
+src/main/leveldata/PlayerData10.cpp:
+    complete
+    .text start:0x02079394 end:0x020793d4
+    .data start:0x020a0858 end:0x020a0884
+    .bss start:0x02122c94 end:0x02122cd8
+
+src/main/leveldata/PlayerData11.cpp:
+    complete
+    .text start:0x020793d4 end:0x02079414
+    .data start:0x020a0884 end:0x020a08b0
+    .bss start:0x02122cd8 end:0x02122d1c
+
+src/main/leveldata/PlayerData12.cpp:
+    complete
+    .text start:0x02079414 end:0x02079454
+    .data start:0x020a08b0 end:0x020a08dc
+    .bss start:0x02122d1c end:0x02122d60
+
+src/main/leveldata/PlayerData13.cpp:
+    complete
+    .text start:0x02079294 end:0x020792d4
+    .data start:0x020a07a8 end:0x020a07d4
+    .bss start:0x02122b84 end:0x02122bc8
+
+src/main/leveldata/PlayerData14.cpp:
+    complete
+    .text start:0x020792d4 end:0x02079314
+    .data start:0x020a07d4 end:0x020a0800
+    .bss start:0x02122bc8 end:0x02122c0c
+
+src/main/leveldata/PlayerData15.cpp:
+    complete
+    .text start:0x02079314 end:0x02079354
+    .data start:0x020a0800 end:0x020a082c
+    .bss start:0x02122c0c end:0x02122c50
+
+src/main/leveldata/PlayerData16.cpp:
+    complete
+    .text start:0x02079354 end:0x02079394
+    .data start:0x020a082c end:0x020a0858
+    .bss start:0x02122c50 end:0x02122c94
+
+src/main/status/PlayerDataStats.cpp:
+    complete
+    .text start:0x0205f840 end:0x0205fb8c
+
+src/main/status/PlayerDataFlags.cpp:
+    complete
+    .text start:0x0205fd38 end:0x0205fde0
+
+src/main/status/PlayerDataLifecycle.cpp:
+    complete
+    .text start:0x0205f054 end:0x0205f0b0
+
+src/main/status/PlayerDataMetadata.cpp:
+    complete
+    .text start:0x0205fb8c end:0x0205fd38
+
+src/main/status/PlayerData.cpp:
+    complete
+    .text start:0x0205f0b0 end:0x0205f840
+
+src/main/text/UserExtractWordHook.cpp:
+    complete
+    .text start:0x02084b3c end:0x02084cc4
+    .init start:0x02094bd0 end:0x02094be0
+    .ctor start:0x0209ad34 end:0x0209ad38
+    .data start:0x020a19c0 end:0x020a19cc
+    .bss start:0x0212741c end:0x02127420
+
+src/main/text/UserExtractWordHookPlayerSex.cpp:
+    complete
+    .text start:0x02084cc4 end:0x02084d88
+
+src/main/menu/MaterielMenu_WINDOW_MANAGER.cpp:
+    complete
+    .text start:0x02084d88 end:0x020854d0
+    .bss start:0x02127420 end:0x02127438
+
+src/main/leveldata/PlayerJob.cpp:
+    complete
+    .text start:0x0207784c end:0x020778a4
+    .data start:0x0209fee0 end:0x0209ff08
+    .bss start:0x0212080c end:0x02120c50
+
+src/main/leveldata/MapChurch.cpp:
+    complete
+    .text start:0x020778a4 end:0x02077904
+    .data start:0x0209ff08 end:0x0209ff30
+    .bss start:0x02120c50 end:0x02120c6c
+
+src/main/leveldata/FukuroArmor.cpp:
+    complete
+    .text start:0x02077904 end:0x02077964
+    .data start:0x0209ff30 end:0x0209ff5c
+    .bss start:0x02120c6c end:0x02120c88
+
+src/main/leveldata/FukuroWeapon.cpp:
+    complete
+    .text start:0x020779c4 end:0x02077a24
+    .data start:0x0209ff88 end:0x0209ffb4
+    .bss start:0x02120ca4 end:0x02120cc0
+
+src/main/leveldata/EventFlag.cpp:
+    complete
+    .text start:0x02077a24 end:0x02077a74
+    .data start:0x0209ffb4 end:0x0209ffdc
+    .bss start:0x02120cc0 end:0x02120cdc
+
+src/main/leveldata/EventList.cpp:
+    complete
+    .text start:0x02077a74 end:0x02077ac4
+    .data start:0x0209ffdc end:0x020a0004
+    .bss start:0x02120cdc end:0x02120cf8
+
+src/main/leveldata/VehicleData.cpp:
+    complete
+    .text start:0x020777a0 end:0x020777f8
+    .data start:0x0209fe8c end:0x0209feb4
+    .bss start:0x02120158 end:0x0212069c
+
+src/main/leveldata/PlayAction.cpp:
+    complete
+    .text start:0x020777f8 end:0x0207784c
+    .data start:0x0209feb4 end:0x0209fee0
+    .bss start:0x0212069c end:0x0212080c
+
+src/main/leveldata/ChurchMessage.cpp:
+    complete
+    .text start:0x02077b58 end:0x02077b9c
+    .data start:0x020a0054 end:0x020a0080
+    .bss start:0x02120e3c end:0x02121068
+
+src/main/leveldata/CoinMessage.cpp:
+    complete
+    .text start:0x02077b9c end:0x02077bf4
+    .data start:0x020a0080 end:0x020a00ac
+    .bss start:0x02121068 end:0x021210ec
+
+src/main/leveldata/GiftMessage.cpp:
+    complete
+    .text start:0x02077bf4 end:0x02077c4c
+    .data start:0x020a00ac end:0x020a00d8
+    .bss start:0x021210ec end:0x021211c0
+
+src/main/leveldata/InnMessage.cpp:
+    complete
+    .text start:0x02077c4c end:0x02077ca4
+    .data start:0x020a00d8 end:0x020a0104
+    .bss start:0x021211c0 end:0x0212121c
+
+src/main/leveldata/MedalMessage.cpp:
+    complete
+    .text start:0x02077ca4 end:0x02077ce8
+    .data start:0x020a0104 end:0x020a0130
+    .bss start:0x0212121c end:0x021212c0
+
+src/main/leveldata/MedalPrize.cpp:
+    complete
+    .text start:0x02077ce8 end:0x02077d40
+    .data start:0x020a0130 end:0x020a015c
+    .bss start:0x021212c0 end:0x02121308
+
+src/main/leveldata/NameMessage.cpp:
+    complete
+    .text start:0x02077d40 end:0x02077d98
+    .data start:0x020a015c end:0x020a0188
+    .bss start:0x02121308 end:0x0212146c
+
+src/main/leveldata/ShopMessage.cpp:
+    complete
+    .text start:0x02077d98 end:0x02077df0
+    .data start:0x020a0188 end:0x020a01b4
+    .bss start:0x0212146c end:0x02121794
+
+src/main/leveldata/BankMessage.cpp:
+    complete
+    .text start:0x02077df0 end:0x02077e48
+    .data start:0x020a01b4 end:0x020a01e0
+    .bss start:0x02121794 end:0x02121868
+
+src/main/leveldata/BlacksmithMessage.cpp:
+    complete
+    .text start:0x02077e48 end:0x02077ea0
+    .data start:0x020a01e0 end:0x020a0210
+    .bss start:0x02121868 end:0x02121954
+
+src/main/leveldata/JobTraitMessage.cpp:
+    complete
+    .text start:0x02077ea0 end:0x02077ef8
+    .data start:0x020a0210 end:0x020a0240
+    .bss start:0x02121954 end:0x02121aec
+
+src/main/leveldata/JobCommentMessage.cpp:
+    complete
+    .text start:0x02077ef8 end:0x02077f50
+    .data start:0x020a0240 end:0x020a0274
+    .bss start:0x02121aec end:0x02121b48
+
+src/main/leveldata/LuidaMessage.cpp:
+    complete
+    .text start:0x02077f50 end:0x02077f94
+    .data start:0x020a0274 end:0x020a02a0
+    .bss start:0x02121b48 end:0x02121c54
+
+src/main/leveldata/BlacksmithItemList.cpp:
+    complete
+    .text start:0x02077f94 end:0x02077fec
+    .data start:0x020a02a0 end:0x020a02d4
+    .bss start:0x02121c54 end:0x02121d04
+
+src/main/leveldata/JobChangeMessage.cpp:
+    complete
+    .text start:0x02077fec end:0x02078044
+    .data start:0x020a02d4 end:0x020a0304
+    .bss start:0x02121d04 end:0x02121df0
+
+src/main/leveldata/LevelData.cpp:
+    complete
+    .text start:0x02078204 end:0x020782fc
+    .data start:0x020a03d4 end:0x020a03f8
+
+src/main/leveldata/LevelDataData.cpp:
+    complete
+    .init start:0x02094708 end:0x02094728
+    .ctor start:0x0209ad00 end:0x0209ad04
+    .bss start:0x02121ebc end:0x02121ef0
+
+src/main/leveldata/ArenaMessage.cpp:
+    complete
+    .text start:0x02078dbc end:0x02078e14
+    .data start:0x020a04e4 end:0x020a0510
+    .bss start:0x02122164 end:0x021222c0
+
+src/main/leveldata/ArenaParam.cpp:
+    complete
+    .text start:0x02078e14 end:0x02078e6c
+    .data start:0x020a0510 end:0x020a053c
+    .bss start:0x021222c0 end:0x0212236c
+
+src/main/leveldata/PartyTalkChapter1.cpp:
+    complete
+    .text start:0x02078e6c end:0x02078ebc
+    .data start:0x020a053c end:0x020a056c
+    .bss start:0x0212236c end:0x02122388
+
+src/main/leveldata/PartyTalkChapter1Index.cpp:
+    complete
+    .text start:0x02078ebc end:0x02078f1c
+    .data start:0x020a056c end:0x020a05a4
+    .bss start:0x02122388 end:0x021223a4
+
+src/main/leveldata/EventJob.cpp:
+    complete
+    .text start:0x02078f1c end:0x02078f7c
+    .data start:0x020a05a4 end:0x020a05cc
+    .bss start:0x021223a4 end:0x021223c0
+
+src/main/leveldata/PartyTalkChapter2.cpp:
+    complete
+    .text start:0x02078f7c end:0x02078fcc
+    .data start:0x020a05cc end:0x020a05fc
+    .bss start:0x021223c0 end:0x021223dc
+
+src/main/leveldata/PartyTalkChapter2Index.cpp:
+    complete
+    .text start:0x02078fcc end:0x0207902c
+    .data start:0x020a05fc end:0x020a0634
+    .bss start:0x021223dc end:0x021223f8
+
+src/main/leveldata/PartyTalkChapter3.cpp:
+    complete
+    .text start:0x0207902c end:0x0207907c
+    .data start:0x020a0634 end:0x020a0664
+    .bss start:0x021223f8 end:0x02122414
+
+src/main/leveldata/PartyTalkChapter3Index.cpp:
+    complete
+    .text start:0x0207907c end:0x020790dc
+    .data start:0x020a0664 end:0x020a069c
+    .bss start:0x02122414 end:0x02122430
+
+src/main/leveldata/PartyTalkChapter4.cpp:
+    complete
+    .text start:0x020790dc end:0x0207912c
+    .data start:0x020a069c end:0x020a06cc
+    .bss start:0x02122430 end:0x0212244c
+
+src/main/leveldata/PartyTalkChapter4Index.cpp:
+    complete
+    .text start:0x0207912c end:0x0207918c
+    .data start:0x020a06cc end:0x020a0704
+    .bss start:0x0212244c end:0x02122468
+
+src/main/leveldata/PartyTalkChapterEnding.cpp:
+    complete
+    .text start:0x0207918c end:0x020791dc
+    .data start:0x020a0704 end:0x020a073c
+    .bss start:0x02122468 end:0x02122484
+
+src/main/leveldata/PartyTalkChapterEndingIndex.cpp:
+    complete
+    .text start:0x020791dc end:0x0207923c
+    .data start:0x020a073c end:0x020a0778
+    .bss start:0x02122484 end:0x021224a0
+
+src/main/leveldata/FurnitureParam.cpp:
+    complete
+    .text start:0x0207923c end:0x02079294
+    .data start:0x020a0778 end:0x020a07a8
+    .bss start:0x021224a0 end:0x02122b84
+
+src/main/leveldata/PictureCharacter.cpp:
+    complete
+    .text start:0x02079454 end:0x020794a8
+    .data start:0x020a08dc end:0x020a090c
+    .bss start:0x02122d60 end:0x02122e00
+
+src/main/leveldata/LoadMessage.cpp:
+    complete
+    .text start:0x020794a8 end:0x020794fc
+    .data start:0x020a090c end:0x020a0938
+    .bss start:0x02122e00 end:0x02122eac
+
+src/main/leveldata/DreamResultList.cpp:
+    complete
+    .text start:0x020794fc end:0x0207955c
+    .data start:0x020a0938 end:0x020a0968
+    .bss start:0x02122eac end:0x02122ec8
+
+src/main/leveldata/DreamActorList.cpp:
+    complete
+    .text start:0x0207955c end:0x020795bc
+    .data start:0x020a0968 end:0x020a0998
+    .bss start:0x02122ec8 end:0x02122ee4
+
+src/main/leveldata/SurechigaiMessage.cpp:
+    complete
+    .text start:0x020795bc end:0x02079614
+    .data start:0x020a0998 end:0x020a09c8
+    .bss start:0x02122ee4 end:0x021230e8
+
+src/main/leveldata/CameraFile.cpp:
+    complete
+    .text start:0x02079614 end:0x0207966c
+    .data start:0x020a09c8 end:0x020a09f4
+    .bss start:0x021230e8 end:0x021246a4
+
+src/main/leveldata/ParticleData.cpp:
+    complete
+    .text start:0x0207966c end:0x020796c0
+    .data start:0x020a09f4 end:0x020a0a20
+    .bss start:0x021246a4 end:0x02124728
+
+src/main/status/StageInfoFlags.cpp:
+    complete
+    .text start:0x02065cd8 end:0x02065ee8
+
+src/main/leveldata/LevelDataUtilityMap.cpp:
+    complete
+    .text start:0x020786a4 end:0x020787a8
+
+src/main/status/StageInfo.cpp:
+    complete
+    .text start:0x020658d4 end:0x02065b94
+
+src/main/status/StageInfoVeil.cpp:
+    complete
+    .text start:0x02065b94 end:0x02065cd8
+
+src/main/leveldata/LevelDataUtilityFloor.cpp:
+    complete
+    .text start:0x020787a8 end:0x02078850
+
+src/main/leveldata/LevelDataUtilityJob.cpp:
+    complete
+    .text start:0x02078850 end:0x020789b4
+
+src/main/leveldata/LevelDataUtilityItem.cpp:
+    complete
+    .text start:0x020789b4 end:0x02078bfc
+
+src/main/leveldata/LevelDataUtilitySearch.cpp:
+    complete
+    .text start:0x020782fc end:0x02078398
+    .init       start:0x02094728 end:0x02094748
+    .ctor       start:0x0209ad04 end:0x0209ad08
+    .bss        start:0x02121ef0 end:0x02121f00
+
+src/main/leveldata/LevelDataUtilityLookup.cpp:
+    complete
+    .text start:0x0207854c end:0x020786a4
+
+src/main/status/StageInfoLifecycle.cpp:
+    complete
+    .text start:0x02066174 end:0x02066200
+
+src/main/status/StageInfoTime.cpp:
+    complete
+    .text start:0x02065ee8 end:0x02065ef8
+
+src/main/status/StageInfoChurch.cpp:
+    complete
+    .text start:0x02065ef8 end:0x02066100
+
+src/main/status/StageInfoFieldChange.cpp:
+    complete
+    .text start:0x02066100 end:0x02066174
+    .data start:0x0209f3a4 end:0x0209f3ac
+
+src/main/status/StageAttributeData.cpp:
+    complete
+    .init start:0x02093e00 end:0x02093e20
+    .ctor start:0x0209aca8 end:0x0209acac
+    .bss start:0x020e20f4 end:0x020e21a4
+
+src/main/status/StageInfoData.cpp:
+    complete
+    .init start:0x02093e20 end:0x02093e40
+    .ctor start:0x0209acac end:0x0209acb0
+    .bss start:0x020e21a4 end:0x020e23ac
+
+src/main/leveldata/LevelDataUtilityRura.cpp:
+    complete
+    .text start:0x02078398 end:0x0207854c
+
+libs/NitroSystem/src/snd/snd_arcstrm.c:
+    complete
+    .text start:0x0201c530 end:0x0201d698
+    .rodata start:0x0209a26c end:0x0209a330
+    .bss start:0x020acb50 end:0x020ad9c0
+
+libs/NitroSDK/src/fs/fs_file.c:
+    complete
+    .text start:0x0200a5d8 end:0x0200a934
+    .bss start:0x020a3f80 end:0x020a3f84
+
+libs/NitroSDK/src/mi/mi_dma.c:
+    complete
+    .text start:0x0200f19c end:0x0200f4f8
+
+src/main/menu/IconFile.cpp:
+    complete
+    .text start:0x020487c8 end:0x020489fc
+
+src/main/fld/MapLink.cpp:
+    complete
+    .text start:0x0203ba20 end:0x0203bbdc
+
+src/main/text/MsgData.cpp:
+    complete
+    .text start:0x02046068 end:0x02046648
+    .data start:0x0209ce4c end:0x0209cea4
+
+src/main/menu/MenuBgDraw.cpp:
+    complete
+    .text start:0x0203bbdc end:0x0203c584
+    .data start:0x0209c5d4 end:0x0209c668
+    .bss start:0x020be968 end:0x020be980
+
+src/main/menu/MenuSystem.cpp:
+    complete
+    .text start:0x0203c584 end:0x0203c5d8
+
+src/main/menu/UiMsg.cpp:
+    complete
+    .text start:0x0203c5d8 end:0x0203ca94
+    .data start:0x0209c668 end:0x0209c670
+    .bss start:0x020be980 end:0x020bea00
+
+libs/NitroSDK/src/card/card_backup.c:
+    complete
+    .text start:0x02007eec end:0x020084d4
+
+src/main/script/ScriptFlagCommand.cpp:
+    complete
+    .text start:0x0206d9a8 end:0x0206da60
+    .init start:0x02093f1c end:0x02093f80
+    .ctor start:0x0209acd0 end:0x0209acd4
+    .data start:0x0209f490 end:0x0209f4c0
+
+src/main/script/ScriptLinkCommand.cpp:
+    complete
+    .text start:0x0206da60 end:0x0206ddfc
+
+src/main/script/ScriptMessageCommand.cpp:
+    complete
+    .text start:0x0206ddfc end:0x0206f104
+    .init start:0x02093f80 end:0x020941ac
+    .ctor start:0x0209acd4 end:0x0209acd8
+    .rodata start:0x0209a6e8 end:0x0209a708
+    .data start:0x0209f4c0 end:0x0209f648
+    .bss start:0x020e4a1c end:0x020e4b3c
+
+src/main/script/ScriptPartyCommand.cpp:
+    complete
+    .text start:0x0206f104 end:0x0206f904
+    .rodata start:0x0209a708 end:0x0209a788
+
+src/main/script/ScriptStatusCommand.cpp:
+    complete
+    .text start:0x0206f904 end:0x02070b20
+    .init start:0x020941ac end:0x02094210
+    .ctor start:0x0209acd8 end:0x0209acdc
+    .rodata start:0x0209a788 end:0x0209a7d8
+    .data start:0x0209f648 end:0x0209f678
+
+src/main/window/WorldMap.cpp:
+    complete
+    .text start:0x02087410 end:0x02087584
+    .data start:0x020a1acc end:0x020a1af0
+
+src/main/cmn/CommonActionMoveToTarget.cpp:
+    complete
+    .text start:0x0207a314 end:0x0207a5d8
+    .init start:0x02094904 end:0x02094948
+    .ctor start:0x0209ad0c end:0x0209ad10
+    .data start:0x020a0b98 end:0x020a0bc8
+    .bss start:0x02124fd4 end:0x02125034
+
+src/main/cmn/CommonEffectData.cpp:
+    complete
+    .text start:0x0207a5d8 end:0x0207a8c0
+    .data start:0x020a0bc8 end:0x020a0c88
+
+src/main/cmn/CommonEffectResource.cpp:
+    complete
+    .text start:0x0207aba8 end:0x0207ac90
+    .data start:0x020a0c88 end:0x020a0ca0
+
+src/main/cmn/CommonEffectSimple.cpp:
+    complete
+    .text start:0x0207ac90 end:0x0207b18c
+    .data start:0x020a0ca0 end:0x020a0d90
+
+src/main/cmn/ResourceStorage.cpp:
+    complete
+    .text start:0x0207b18c end:0x0207b2d8
+    .data start:0x020a0d90 end:0x020a0da8
+
+src/main/status/UseActionMessage.cpp:
+    complete
+    .text start:0x020566c0 end:0x02056768
+    .data start:0x0209f1f4 end:0x0209f1fc
+
+src/main/status/UseActionParam.cpp:
+    complete
+    .text start:0x02056768 end:0x02056a50
+
+src/main/status/MonsterParty.cpp:
+    complete
+    .text start:0x02056a50 end:0x02057550
+    .rodata start:0x0209a5c4 end:0x0209a5e4
+    .data start:0x0209f1fc end:0x0209f238
+
+src/main/status/MonsterPartyWithDraw.cpp:
+    complete
+    .text start:0x02057550 end:0x020578ec
+    .init start:0x02093bc4 end:0x02093be4
+    .ctor start:0x0209ac78 end:0x0209ac7c
+    .data start:0x0209f238 end:0x0209f250
+    .bss start:0x020d6464 end:0x020da97c
+
+src/main/status/MonsterStatus.cpp:
+    complete
+    .text start:0x020578ec end:0x02058150
+    .data start:0x0209f250 end:0x0209f264
+    .bss start:0x020da97c end:0x020da980
+
+src/main/status/ActionDefence.cpp:
+    complete
+    .text start:0x02058150 end:0x02058f98
+    .bss start:0x020da980 end:0x020da984
+
+src/main/action/BaseAfterMessage.cpp:
+    complete
+    .text start:0x02089dd8 end:0x02089e40
+    .data start:0x020a2048 end:0x020a206c
+
+src/main/action/BaseBeforeMessage.cpp:
+    complete
+    .text start:0x02089e40 end:0x02089e88
+    .data start:0x020a206c end:0x020a2090
+
+src/main/action/BaseExecAction.cpp:
+    complete
+    .text start:0x02089e88 end:0x02089ed8
+    .data start:0x020a2090 end:0x020a20b4
+
+src/main/action/BaseExecMessage.cpp:
+    complete
+    .text start:0x02089ed8 end:0x02089f24
+    .data start:0x020a20b4 end:0x020a20d8
+
+src/main/action/BaseResultMessage.cpp:
+    complete
+    .text start:0x02089f24 end:0x02089f6c
+    .data start:0x020a20d8 end:0x020a20fc
+
+src/main/action/BaseSpecialMessage.cpp:
+    complete
+    .text start:0x02089f6c end:0x02089fb0
+    .data start:0x020a20fc end:0x020a2120
+
+src/main/action/BattleAfterMessage.cpp:
+    complete
+    .text start:0x02089fb0 end:0x0208a038
+    .data start:0x020a2120 end:0x020a2144
+
+src/main/action/BattleBeforeMessage.cpp:
+    complete
+    .text start:0x0208a038 end:0x0208a114
+    .data start:0x020a2144 end:0x020a2168
+
+src/main/action/BattleExecAction.cpp:
+    complete
+    .text start:0x0208a114 end:0x0208a124
+    .data start:0x020a2168 end:0x020a218c
+
+src/main/action/BattleExecFinish.cpp:
+    complete
+    .text start:0x0208a124 end:0x0208a1d0
+    .data start:0x020a218c end:0x020a21a4
+
+src/main/action/BattleExecMessage.cpp:
+    complete
+    .text start:0x0208a1d0 end:0x0208a324
+    .data start:0x020a21a4 end:0x020a21c8
+
+src/main/action/BattleResultMessage.cpp:
+    complete
+    .text start:0x0208a324 end:0x0208a424
+    .data start:0x020a21c8 end:0x020a21ec
+
+src/main/action/BattleSpecialMessage.cpp:
+    complete
+    .text start:0x0208a424 end:0x0208a49c
+    .data start:0x020a21ec end:0x020a2210
+
+src/main/action/NormalAfterMessage.cpp:
+    complete
+    .text start:0x0208a49c end:0x0208a500
+    .data start:0x020a2210 end:0x020a2234
+
+src/main/action/NormalBeforeMessage.cpp:
+    complete
+    .text start:0x0208a500 end:0x0208a56c
+    .data start:0x020a2234 end:0x020a2258
+
+src/main/action/NormalExecAction.cpp:
+    complete
+    .text start:0x0208a56c end:0x0208a57c
+    .data start:0x020a2258 end:0x020a227c
+
+src/main/action/NormalExecMessage.cpp:
+    complete
+    .text start:0x0208a57c end:0x0208a734
+    .data start:0x020a227c end:0x020a22a0
+
+src/main/action/NormalResultMessage.cpp:
+    complete
+    .text start:0x0208a734 end:0x0208a874
+    .data start:0x020a22a0 end:0x020a22c4
+
+src/main/action/NormalSpecialMessage.cpp:
+    complete
+    .text start:0x0208a874 end:0x0208a8c0
+    .data start:0x020a22c4 end:0x020a22e8
+
+src/main/action/ActionFlow.cpp:
+    complete
+    .text start:0x0208a8c0 end:0x0208a904
+    .data start:0x020a22e8 end:0x020a2300
+    .bss start:0x02129fb0 end:0x02129fc0
+
+src/main/btl/BattleAutoFeed.cpp:
+    complete
+    .text start:0x0208b168 end:0x0208b618
+    .bss start:0x0212c60c end:0x0212c62c
+
+src/main/btl/BattleMessage.cpp:
+    complete
+    .text start:0x0208b618 end:0x0208b958
+    .data start:0x020a23e8 end:0x020a240c
+
+src/main/action/NormalMessage.cpp:
+    complete
+    .text start:0x0208b958 end:0x0208bc14
+    .data start:0x020a240c end:0x020a2434
+    .bss start:0x0212c62c end:0x0212c63c
+
+src/main/btl/BattleActorMacro.cpp:
+    complete
+    .text start:0x0208bc14 end:0x0208be20
+
+src/main/action/BattleExecStart.cpp:
+    complete
+    .text start:0x0208b0d8 end:0x0208b128
+    .data start:0x020a2388 end:0x020a23a0
+
+src/main/action/BattleResultAction.cpp:
+    complete
+    .text start:0x0208b128 end:0x0208b134
+    .data start:0x020a23a0 end:0x020a23c4
+
+src/main/action/BaseResultAction.cpp:
+    complete
+    .text start:0x0208b134 end:0x0208b168
+    .data start:0x020a23c4 end:0x020a23e8
+
+src/main/action/BattleActionActor.cpp:
+    complete
+    .text start:0x0208be20 end:0x0208c02c
+    .data start:0x020a2434 end:0x020a2468
+    .bss start:0x0212c63c end:0x0212c640
+
+src/main/action/BattleActionTarget.cpp:
+    complete
+    .text start:0x0208c02c end:0x0208c17c
+    .data start:0x020a2468 end:0x020a249c
+    .bss start:0x0212c640 end:0x0212c644
+
+src/main/action/BattleActionFlowManager.cpp:
+    complete
+    .text start:0x0208a904 end:0x0208adb8
+    .data start:0x020a2300 end:0x020a233c
+    .bss start:0x02129fc0 end:0x0212b3ac
+
+src/main/action/NormalActionFlowManager.cpp:
+    complete
+    .text start:0x0208adb8 end:0x0208b0d8
+    .data start:0x020a233c end:0x020a2388
+    .bss start:0x0212b3ac end:0x0212c60c
+
+src/main/action/BattleActionFlowExecOneTask.cpp:
+    complete
+    .text start:0x0208c17c end:0x0208c558
+    .data start:0x020a249c end:0x020a24d0
+    .bss start:0x0212c644 end:0x0212c648
+
+src/main/action/BattleExecDummy.cpp:
+    complete
+    .text start:0x0208d39c end:0x0208d3b0
+    .data start:0x020a2504 end:0x020a251c
+
+src/main/action/NormalActionFlowExecOneTask.cpp:
+    complete
+    .text start:0x0208c558 end:0x0208c604
+    .data start:0x020a24d0 end:0x020a2504
+
+src/main/action/Confusion.cpp:
+    complete
+    .text start:0x0208c604 end:0x0208c938
+    .init start:0x02095048 end:0x02095138
+    .ctor start:0x0209ad60 end:0x0209ad64
+    .bss start:0x0212c648 end:0x0212c6dc
+
+src/main/action/Parupunte.cpp:
+    complete
+    .text start:0x0208c938 end:0x0208cacc
+    .init start:0x02095138 end:0x020951d0
+    .ctor start:0x0209ad64 end:0x0209ad68
+    .bss start:0x0212c6dc end:0x0212c750
+
+src/main/action/Asobi.cpp:
+    complete
+    .text start:0x0208cacc end:0x0208ccc8
+    .bss start:0x0212c750 end:0x0212c754
+
+src/ov000/btl/BattleActorSound.cpp:
+    complete
+    .text start:0x0208ccc8 end:0x0208d39c
+
+libs/NitroSystem/src/fnd/fnd_expheap.c:
+    complete
+    .text start:0x020923d0 end:0x020928c4
+
+libs/NitroSystem/src/g3d/g3d_util.c:
+    complete
+    .text start:0x0201658c end:0x02016954
+
+libs/NitroSystem/src/g3d/g3d_mdl.c:
+    complete
+    .text start:0x02016954 end:0x02016ac8
+
+src/main/menu/MenuManager.cpp:
+    complete
+    .text start:0x020428b8 end:0x02042ae4
+    .bss start:0x020d3dc0 end:0x020d3e78
+
+libs/NitroSDK/src/spi/tp.c:
+    complete
+    .text start:0x02010f7c end:0x02011524
+    .bss start:0x020a5c04 end:0x020a5c40
+
+libs/NitroSDK/src/spi/pm.c:
+    complete
+    .text       start:0x02011524 end:0x02011eb0
+    .data       start:0x0209b314 end:0x0209b318
+    .bss        start:0x020a5c40 end:0x020a5c80
+
+libs/NitroSDK/src/fs/overlay.c:
+    complete
+    .text start:0x0200aab4 end:0x0200ae98
+    .rodata start:0x020954bc end:0x020954fc
+    .data start:0x0209b304 end:0x0209b30c
+
+src/main/dss/VramTransferManager.cpp:
+    complete
+    .text start:0x02023ea8 end:0x02024180
+    .init start:0x02092dbc end:0x02092de8
+    .ctor start:0x0209abe4 end:0x0209abe8
+    .bss start:0x020af37c end:0x020b0ba0
+
+src/main/sound/SoundPlayer.cpp:
+    complete
+    .text start:0x0202f180 end:0x0202f500
+    .init start:0x02093230 end:0x02093250
+    .ctor start:0x0209ac40 end:0x0209ac44
+    .bss start:0x020baf78 end:0x020bb274
+
+src/main/object/DSSAObject.cpp:
+    complete
+    .text start:0x0202cfcc end:0x0202e9b0
+    .init start:0x0209316c end:0x02093200
+    .ctor start:0x0209ac38 end:0x0209ac3c
+    .rodata start:0x0209a45c end:0x0209a48c
+    .data start:0x0209c270 end:0x0209c2e0
+    .bss start:0x020baef4 end:0x020baf68
+
+src/main/object/DSSAObjectWithCamera.cpp:
+    complete
+    .text start:0x0202e9b0 end:0x0202f180
+    .init start:0x02093200 end:0x02093230
+    .ctor start:0x0209ac3c end:0x0209ac40
+    .data start:0x0209c2e0 end:0x0209c320
+    .bss start:0x020baf68 end:0x020baf78
+
+src/main/dss/BgText.cpp:
+    complete
+    .text start:0x02027230 end:0x02027840
+    .init start:0x02092e70 end:0x02092e9c
+    .ctor start:0x0209ac00 end:0x0209ac04
+    .bss start:0x020b972c end:0x020b9a8c
+
+src/main/menu/MenuDisplays.cpp:
+    complete
+    .text start:0x0203de3c end:0x0203e420
+    .init start:0x020938b4 end:0x02093940
+    .ctor start:0x0209ac5c end:0x0209ac60
+    .data start:0x0209c75c end:0x0209c760
+    .bss start:0x020cd8a0 end:0x020d3c84
+
+src/main/dss/PaletteEffect.cpp:
+    complete
+    .text start:0x0202307c end:0x02023964
+    .init start:0x02092d9c end:0x02092dbc
+    .ctor start:0x0209abe0 end:0x0209abe4
+    .data start:0x0209bd7c end:0x0209bd84
+    .bss start:0x020ae368 end:0x020af37c
+
+src/main/dss/VramRequest.cpp:
+    complete
+    .text start:0x02026e60 end:0x02027184
+    .init start:0x02092e60 end:0x02092e70
+    .ctor start:0x0209abfc end:0x0209ac00
+    .bss start:0x020b8924 end:0x020b972c
+
+src/main/cmn/CommonCalculate.cpp:
+    complete
+    .text start:0x0207bc4c end:0x0207c1d8
+    .init start:0x02094978 end:0x020949dc
+    .ctor start:0x0209ad14 end:0x0209ad18
+    .rodata start:0x0209a818 end:0x0209a83c
+    .data start:0x020a0dac end:0x020a0ddc
+
+src/main/dss/MenuSprite.cpp:
+    complete
+    .text start:0x0202aea4 end:0x0202b05c
+
+src/main/script/ScriptSystemCommand.cpp:
+    complete
+    .text start:0x02070b20 end:0x02071bac
+    .init start:0x02094210 end:0x02094318
+    .ctor start:0x0209acdc end:0x0209ace0
+    .rodata start:0x0209a7d8 end:0x0209a7e8
+    .data start:0x0209f678 end:0x0209f720
+    .bss start:0x020e4b3c end:0x020e4bac
+
+src/main/script/ScriptSoundCommand.cpp:
+    complete
+    .text start:0x02071bac end:0x02071d10
+    .init start:0x02094318 end:0x02094340
+    .ctor start:0x0209ace0 end:0x0209ace4
+    .data start:0x0209f720 end:0x0209f738
+    .bss start:0x020e4bac end:0x020e4bd0
+
+src/main/script/ScriptBaseCommand.cpp:
+    complete
+    .text start:0x02071d10 end:0x02071eb4
+    .bss start:0x020e4bd0 end:0x020e4d58
+
+src/main/script/ScriptCommand.cpp:
+    complete
+    .text start:0x02071eb4 end:0x02074504
+
+src/main/script/ScriptCommandCommon.cpp:
+    complete
+    .text start:0x02074504 end:0x02074bac
+    .init start:0x02094340 end:0x02094414
+    .ctor start:0x0209ace4 end:0x0209ace8
+    .data start:0x0209f738 end:0x0209f7b0
+    .bss start:0x020e4d58 end:0x020e4db0
+
+src/main/script/ScriptSystem.cpp:
+    complete
+    .text start:0x02074bac end:0x02074df4
+    .data start:0x0209f7b0 end:0x0209f800
+    .bss start:0x020e4db0 end:0x02104384
+
+src/main/script/ScriptTypesUtility.cpp:
+    complete
+    .text start:0x02074df4 end:0x02074fc4
+
+src/main/script/ScriptPlayerCommand.cpp:
+    complete
+    .text start:0x02074fc4 end:0x02075c2c
+    .init start:0x02094414 end:0x02094478
+    .ctor start:0x0209ace8 end:0x0209acec
+    .rodata start:0x0209a7e8 end:0x0209a818
+    .data start:0x0209f800 end:0x0209f830
+
+src/main/script/CmdPlayScreenEffect.cpp:
+    complete
+    .text start:0x02075c2c end:0x02075d90
+    .init start:0x02094478 end:0x020944dc
+    .ctor start:0x0209acec end:0x0209acf0
+    .data start:0x0209f830 end:0x0209f878
+
+src/main/script/CmdPlayScreenEffectObject.cpp:
+    complete
+    .text start:0x02075d90 end:0x02075d94
+    .init start:0x020944dc end:0x02094504
+    .ctor start:0x0209acf0 end:0x0209acf4
+    .bss start:0x02104384 end:0x021043a0
+
+src/main/script/CmdSetMermaidCharacter.cpp:
+    complete
+    .text start:0x02075d94 end:0x020762f4
+    .init start:0x02094504 end:0x0209458c
+    .ctor start:0x0209acf4 end:0x0209acf8
+    .data start:0x0209f878 end:0x0209f8c0
+    .bss start:0x021043a0 end:0x021043bc
+
+src/main/cmn/SaveScriptManager.cpp:
+    complete
+    .text start:0x020762f4 end:0x02076534
+    .bss start:0x021043bc end:0x021045a0
+
+src/main/script/ScriptCameraCommand.cpp:
+    complete
+    .text start:0x02076534 end:0x02076dec
+    .init start:0x0209458c end:0x020946f8
+    .ctor start:0x0209acf8 end:0x0209acfc
+    .data start:0x0209f8c0 end:0x0209f980
+    .bss start:0x021045a0 end:0x0210469c
+
+src/main/dss/DssCore.cpp:
+    complete
+    .text start:0x02024180 end:0x0202482c
+    .init       start:0x02092de8 end:0x02092df8
+    .ctor       start:0x0209abe8 end:0x0209abec
+    .bss start:0x020b0ba0 end:0x020b1820
+
+src/main/dss/OverlaySlot.cpp:
+    complete
+    .text start:0x0202482c end:0x020249ac
+    .data start:0x0209bd84 end:0x0209bd88
+
+src/main/fld/FLDObject.cpp:
+    complete
+    .text start:0x020368c8 end:0x0203ba20
+    .rodata start:0x0209a48c end:0x0209a498
+    .data start:0x0209c5d0 end:0x0209c5d4
+    .bss start:0x020be93c end:0x020be968
+
+src/main/fld/Coll.cpp:
+    complete
+    .text start:0x02032b9c end:0x02035978
+
+src/main/fld/Coll2.cpp:
+    complete
+    .text start:0x02035978 end:0x020368c8
+
+src/main/dss/RenderObject.cpp:
+    complete
+    .text start:0x02020de0 end:0x020226d8
+    .init start:0x02092cb0 end:0x02092d9c
+    .ctor start:0x0209abdc end:0x0209abe0
+    .rodata start:0x0209a3d0 end:0x0209a430
+    .data start:0x0209bb30 end:0x0209bd64
+    .bss start:0x020ae2a0 end:0x020ae318
+
+src/main/text/MsgVar.cpp:
+    complete
+    .text start:0x02046648 end:0x02046820
+    .data start:0x0209cea4 end:0x0209cec8
+
+src/main/text/TextEnvMacroTable.cpp:
+    complete
+    .data start:0x0209cec8 end:0x0209de7c
+
+src/main/text/TextEnv.cpp:
+    complete
+    .text start:0x02046820 end:0x02046e20
+    .data start:0x0209de7c end:0x0209de9c
+    .bss start:0x020d3e90 end:0x020d4290
+
+src/main/text/TextAPI.cpp:
+    complete
+    .text start:0x02046e20 end:0x02047604
+    .data start:0x0209de9c end:0x0209ded8
+    .bss start:0x020d4290 end:0x020d4824
+
+src/main/text/TextSystem.cpp:
+    complete
+    .text start:0x02047604 end:0x02047964
+    .init start:0x02093950 end:0x020939a8
+    .ctor start:0x0209ac64 end:0x0209ac68
+    .bss start:0x020d4824 end:0x020d5d1c
+
+src/main/menu/CursorMoveGridLoop.cpp:
+    complete
+    .text start:0x02083698 end:0x0208388c
+    .data start:0x020a17e8 end:0x020a1800
+
+src/main/menu/MenuAPI.cpp:
+    complete
+    .text start:0x0208388c end:0x02083f50
+    .data start:0x020a1800 end:0x020a1904
+    .bss start:0x02127394 end:0x0212739c
+
+src/main/text/TextHook.cpp:
+    complete
+    .text start:0x02083f50 end:0x02084b3c
+    .rodata start:0x0209aad4 end:0x0209ab08
+    .init start:0x02094bc0 end:0x02094bd0
+    .ctor start:0x0209ad30 end:0x0209ad34
+    .data start:0x020a1904 end:0x020a19c0
+    .bss start:0x0212739c end:0x0212741c
+
+src/main/dss/TextureBillboard.cpp:
+    complete
+    .text start:0x0202a180 end:0x0202a1d0
+
+src/main/object/ModelObject.cpp:
+    complete
+    .text start:0x0202a1d0 end:0x0202a5a8
+    .init start:0x02092f50 end:0x02092f64
+    .ctor start:0x0209ac10 end:0x0209ac14
+    .data start:0x0209c138 end:0x0209c168
+    .bss start:0x020ba3bc end:0x020ba3c0
+
+src/main/object/ModelObjectWithCamera.cpp:
+    complete
+    .text start:0x0202a5a8 end:0x0202aa40
+    .init start:0x02092f64 end:0x02092f88
+    .ctor start:0x0209ac14 end:0x0209ac18
+    .data start:0x0209c168 end:0x0209c188
+    .bss start:0x020ba3c0 end:0x020ba3cc
+
+src/main/object/PaletteAnimationObject.cpp:
+    complete
+    .text start:0x0202aa40 end:0x0202ac54
+    .bss start:0x020ba3cc end:0x020ba5cc
+
+src/main/dss/PadCamera.cpp:
+    complete
+    .text start:0x0202b05c end:0x0202b2e8
+    .init start:0x02092fe8 end:0x02093038
+    .ctor start:0x0209ac24 end:0x0209ac28
+    .data start:0x0209c1a4 end:0x0209c1d4
+    .bss start:0x020ba698 end:0x020ba708
+
+src/main/dss/DualCamera.cpp:
+    complete
+    .text start:0x0202b2e8 end:0x0202b7a8
+    .init start:0x02093038 end:0x02093080
+    .ctor start:0x0209ac28 end:0x0209ac2c
+    .data start:0x0209c1d4 end:0x0209c220
+
+src/main/window/MapPoint.cpp:
+    complete
+    .text start:0x0202b8c8 end:0x0202b960
+    .init start:0x020930d0 end:0x02093104
+    .ctor start:0x0209ac30 end:0x0209ac34
+    .bss start:0x020ba778 end:0x020bae80
+
+src/main/dss/Pad.cpp:
+    complete
+    .text start:0x020249ac end:0x02025224
+    .init start:0x02092df8 end:0x02092e0c
+    .ctor start:0x0209abec end:0x0209abf0
+    .data start:0x0209bd88 end:0x0209bdd4
+    .bss start:0x020b1820 end:0x020b5148
+
+src/main/menu/MenuBg.cpp:
+    complete
+    .text start:0x0203d64c end:0x0203de3c
+    .init start:0x020938a4 end:0x020938b4
+    .ctor start:0x0209ac58 end:0x0209ac5c
+    .bss start:0x020bebd4 end:0x020cd8a0
+
+libs/NitroSDK/src/gx/gx_load2d.c:
+    complete
+    .text start:0x0200e350 end:0x0200eb58
+    .bss start:0x020a4018 end:0x020a4034
+
+libs/NitroSDK/src/gx/gx_load3d.c:
+    complete
+    .text start:0x0200eb58 end:0x0200ee20
+    .rodata start:0x02099600 end:0x02099670
+    .bss start:0x020a4034 end:0x020a4054
+
+src/main/dss/DssVector.cpp:
+    complete
+    .text start:0x020287e0 end:0x02029024
+
+src/main/sound/NnsSound.cpp:
+    complete
+    .text start:0x02029024 end:0x020296fc
+    .init start:0x02092f1c end:0x02092f3c
+    .ctor start:0x0209ac08 end:0x0209ac0c
+    .data start:0x0209be80 end:0x0209be88
+    .bss start:0x020b9aa0 end:0x020b9b9c
+
+src/main/dss/Utf8Iterator.cpp:
+    complete
+    .text start:0x020296fc end:0x02029de8
+    .data start:0x0209be88 end:0x0209c138
+    .bss start:0x020b9b9c end:0x020ba3ac
+
+src/main/menu/MenuFadePicture.cpp:
+    complete
+    .text start:0x020854d0 end:0x020855cc
+    .rodata start:0x0209ab08 end:0x0209ab24
+    .data start:0x020a19cc end:0x020a19e8
+
+src/main/window/ScreenEffectBase.cpp:
+    complete
+    .text start:0x020855cc end:0x02085c44
+    .init start:0x02094be0 end:0x02094e50
+    .ctor start:0x0209ad38 end:0x0209ad3c
+    .data start:0x020a19e8 end:0x020a1a1c
+    .bss start:0x02127438 end:0x021274ac
+
+src/main/window/ScreenEffectBattle.cpp:
+    complete
+    .text start:0x02085c44 end:0x02085f40
+    .rodata start:0x0209ab24 end:0x0209ab34
+    .data start:0x020a1a1c end:0x020a1a30
+
+src/main/window/ScreenEffectManager.cpp:
+    complete
+    .text start:0x0208643c end:0x020868f0
+    .init start:0x02094ea0 end:0x02094f20
+    .ctor start:0x0209ad40 end:0x0209ad44
+    .bss start:0x0212753c end:0x021276c8
+
+src/main/window/ScreenEffectRiremito.cpp:
+    complete
+    .text start:0x020868f0 end:0x02086c44
+    .rodata start:0x0209ab44 end:0x0209ab50
+    .data start:0x020a1a58 end:0x020a1a6c
+
+src/main/window/ScreenEffectTravelDoor.cpp:
+    complete
+    .text start:0x02086c44 end:0x02087038
+    .rodata start:0x0209ab50 end:0x0209ab5c
+    .data start:0x020a1a6c end:0x020a1a80
+
+src/main/window/GlobalMap.cpp:
+    complete
+    .text start:0x02087038 end:0x020873f0
+    .data start:0x020a1a80 end:0x020a1aa4
+
+src/main/window/MessageControl.cpp:
+    complete
+    .text start:0x02087584 end:0x02087648
+    .init start:0x02094f20 end:0x02094f40
+    .ctor start:0x0209ad44 end:0x0209ad48
+    .data start:0x020a1af0 end:0x020a1b00
+    .bss start:0x021276c8 end:0x021276e4
+
+src/main/window/InputControl.cpp:
+    complete
+    .text start:0x02087648 end:0x02087658
+    .data start:0x020a1b00 end:0x020a1b10
+
+src/main/window/MenuStateControl.cpp:
+    complete
+    .text start:0x02087658 end:0x020878f8
+    .init start:0x02094f40 end:0x02094f60
+    .ctor start:0x0209ad48 end:0x0209ad4c
+    .data start:0x020a1b10 end:0x020a1b20
+    .bss start:0x021276e4 end:0x02127710
+
+src/main/window/ShoplistControl.cpp:
+    complete
+    .text start:0x020878f8 end:0x02087ab0
+    .init start:0x02094f60 end:0x02094f80
+    .ctor start:0x0209ad4c end:0x0209ad50
+    .data start:0x020a1b20 end:0x020a1b30
+    .bss start:0x02127710 end:0x02127730
+
+src/main/window/MapControl.cpp:
+    complete
+    .text start:0x02087ab0 end:0x02087bdc
+    .init start:0x02094f80 end:0x02094fa0
+    .ctor start:0x0209ad50 end:0x0209ad54
+    .data start:0x020a1b30 end:0x020a1b40
+    .bss start:0x02127730 end:0x02127750
+
+src/main/window/NormalControl.cpp:
+    complete
+    .text start:0x02087bdc end:0x02087d2c
+    .init start:0x02094fa0 end:0x02094fbc
+    .ctor start:0x0209ad54 end:0x0209ad58
+    .bss start:0x02127750 end:0x02127760
+
+src/main/window/ScreenEffectExtraMenu.cpp:
+    complete
+    .text start:0x02087d2c end:0x02087e54
+
+src/main/ceremony/CeremonyOpeningSystem.cpp:
+    complete
+    .text start:0x02087e54 end:0x02088784
+    .data start:0x020a1b40 end:0x020a1cc4
+    .bss start:0x02127760 end:0x02127a78
+
+src/main/window/ScreenEffectRanaruta.cpp:
+    complete
+    .text start:0x02085f40 end:0x0208643c
+    .init start:0x02094e50 end:0x02094ea0
+    .ctor start:0x0209ad3c end:0x0209ad40
+    .rodata start:0x0209ab34 end:0x0209ab44
+    .data start:0x020a1a30 end:0x020a1a58
+    .bss start:0x021274ac end:0x0212753c
+
+libs/NitroSDK/src/math/math.c:
+    complete
+    .text start:0x0200ee60 end:0x0200f190
+
+src/main/object/SpriteCharacter.cpp:
+    complete
+    .text start:0x02032558 end:0x02032b9c
+    .init start:0x020937a8 end:0x020937d8
+    .ctor start:0x0209ac50 end:0x0209ac54
+    .data start:0x0209c578 end:0x0209c5d0
+    .bss start:0x020be918 end:0x020be93c
+
+src/main/btl/BattleScriptManager.cpp:
+    complete
+    .text start:0x02076dec end:0x02076eb8
+    .init start:0x020946f8 end:0x02094708
+    .ctor start:0x0209acfc end:0x0209ad00
+    .bss start:0x0210469c end:0x021046a8
+
+src/main/fld/FldCollision.cpp:
+    complete
+    .text start:0x02042dc8 end:0x020436ec
+    .data start:0x0209ce20 end:0x0209ce28
+    .bss start:0x020d3e7c end:0x020d3e88
+
+src/main/fld/FldCollision_rest.cpp:
+    complete
+    .text start:0x020436ec end:0x02044cfc
+
+src/main/fld/FldStage.cpp:
+    complete
+    .text start:0x02044cfc end:0x02046068
+    .rodata start:0x0209a538 end:0x0209a544
+    .data start:0x0209ce28 end:0x0209ce4c
+    .bss start:0x020d3e88 end:0x020d3e8c
+
+src/main/dss/Render.cpp:
+    complete
+    .text start:0x020226d8 end:0x02022b8c
+    .rodata start:0x0209a430 end:0x0209a43c
+    .bss start:0x020ae318 end:0x020ae368
+
+src/main/menu/MenuPartsDraw.cpp:
+    complete
+    .text start:0x0203ca94 end:0x0203d498
+    .bss start:0x020bea00 end:0x020bea10
+
+src/main/menu/MenuIconData.cpp:
+    complete
+    .text start:0x0203d498 end:0x0203d64c
+    .init start:0x020937d8 end:0x020938a4
+    .ctor start:0x0209ac54 end:0x0209ac58
+    .data start:0x0209c670 end:0x0209c75c
+    .bss start:0x020bea10 end:0x020bebd4
+
+src/main/text/TextExtractor.cpp:
+    complete
+    .text start:0x02047964 end:0x02048590
+    .data start:0x0209ded8 end:0x0209e564
+
+libs/NitroSDK/src/os/cache.c:
+    complete
+    .text start:0x02091638 end:0x02091728
+
+src/main/cmn/GameManager.cpp:
+    complete
+    .text start:0x0207c3b0 end:0x0207c3f8
+    .bss start:0x02125114 end:0x0212511c
+
+src/main/cmn/PartyMoveAction.cpp:
+    complete
+    .text start:0x0207c3f8 end:0x0207cbb0
+    .init start:0x020949ec end:0x02094a90
+    .ctor start:0x0209ad1c end:0x0209ad20
+    .data start:0x020a0ddc end:0x020a0dec
+    .bss start:0x0212511c end:0x02125fc0
+
+src/main/cmn/PlayerAction.cpp:
+    complete
+    .text start:0x0207cbb0 end:0x0207cbf8
+    .init       start:0x02094a90 end:0x02094aac
+    .ctor       start:0x0209ad20 end:0x0209ad24
+    .data start:0x020a0dec end:0x020a0dfc
+    .bss        start:0x02125fc0 end:0x0212600c
+
+src/main/cmn/PlayerManager.cpp:
+    complete
+    .text start:0x0207cbf8 end:0x0207cce0
+    .data start:0x020a0dfc end:0x020a0e6c
+    .bss start:0x0212600c end:0x02126010
+
+src/main/object/GameMonster.cpp:
+    complete
+    .text start:0x02031ee8 end:0x02031fcc
+    .init start:0x02093788 end:0x020937a8
+    .ctor start:0x0209ac4c end:0x0209ac50
+    .data start:0x0209c4f8 end:0x0209c514
+    .bss start:0x020be4b8 end:0x020be910
+
+src/main/object/GameMonsterData.cpp:
+    complete
+    .text start:0x02031fcc end:0x02032558
+    .data start:0x0209c514 end:0x0209c578
+    .bss start:0x020be910 end:0x020be918
+
+src/main/btl/EncountTile.cpp:
+    complete
+    .text start:0x0208fd58 end:0x0208fec4
+
+src/main/btl/Encount.cpp:
+    complete
+    .text start:0x0208fec4 end:0x020903b0
+    .rodata start:0x0209ab80 end:0x0209aba0
+    .bss start:0x0212cb98 end:0x0212cd3c
+
+src/main/btl/encount/BattleEncountData.cpp:
+    complete
+    .text start:0x0208f49c end:0x0208fb4c
+
+src/main/global/main.cpp:
+    complete
+    .text start:0x02000bd8 end:0x02000c14
+
+src/main/global/GameApplication.cpp:
+    complete
+    .text start:0x0201e504 end:0x0201ec38
+    .init start:0x02092b48 end:0x02092be4
+    .ctor start:0x0209abc0 end:0x0209abc4
+    .data start:0x0209b5a8 end:0x0209b7ac
+    .bss start:0x020ad9c0 end:0x020adac8
+
+src/main/global/Global.cpp:
+    complete
+    .text start:0x0201ec38 end:0x0201f504
+    .init start:0x02092be4 end:0x02092c04
+    .ctor start:0x0209abc4 end:0x0209abc8
+    .data start:0x0209b7ac end:0x0209b7b0
+    .bss start:0x020adacc end:0x020adb0c
+
+src/main/menu/MenuOverlay.cpp:
+    complete
+    .text start:0x0201f504 end:0x0201f620
+    .init start:0x02092c04 end:0x02092c54
+    .ctor start:0x0209abc8 end:0x0209abcc
+    .data start:0x0209b7b0 end:0x0209b7b8
+    .bss start:0x020adb0c end:0x020adb48
+
+src/main/debug/DebugDisplay.cpp:
+    complete
+    .text start:0x0201f620 end:0x0201f718
+
+src/main/debug/DebugInfo.cpp:
+    complete
+    .text start:0x0201f718 end:0x020200e8
+    .init start:0x02092c54 end:0x02092c74
+    .ctor start:0x0209abcc end:0x0209abd0
+    .data start:0x0209b7b8 end:0x0209b954
+    .bss start:0x020adb48 end:0x020ae214
+
+src/main/ceremony/CeremonySetting.cpp:
+    complete
+    .text start:0x02020258 end:0x02020278
+    .init start:0x02092c84 end:0x02092c94
+    .ctor start:0x0209abd4 end:0x0209abd8
+    .bss start:0x020ae22c end:0x020ae244
+
+src/main/dss/RegionInitializer.cpp:
+    complete
+    .text start:0x020201bc end:0x02020258
+    .init start:0x02092c74 end:0x02092c84
+    .ctor start:0x0209abd0 end:0x0209abd4
+    .data start:0x0209b954 end:0x0209b980
+    .bss start:0x020ae220 end:0x020ae22c
+
+src/main/debug/DebugConsole.cpp:
+    complete
+    .text start:0x020200e8 end:0x020201bc
+    .bss start:0x020ae214 end:0x020ae220
+
+src/main/btl/MonsterAtTai.cpp:
+    complete
+    .text start:0x02020278 end:0x02020348
+    .data start:0x0209b980 end:0x0209b9d8
+
+src/main/global/DssApplication.cpp:
+    complete
+    .text start:0x0202ac54 end:0x0202ac94
+    .init       start:0x02092f88 end:0x02092f98
+    .ctor       start:0x0209ac18 end:0x0209ac1c
+    .bss        start:0x020ba5cc end:0x020ba5d0
+
+src/main/global/GlobalSystem.cpp:
+    complete
+    .text start:0x0202ac94 end:0x0202adf4
+    .init start:0x02092f98 end:0x02092fc8
+    .ctor start:0x0209ac1c end:0x0209ac20
+    .data start:0x0209c188 end:0x0209c1a4
+    .bss start:0x020ba5d0 end:0x020ba66c
+
+src/main/global/GlobalGamePartManager.cpp:
+    complete
+    .text start:0x0202adf4 end:0x0202aea4
+    .init start:0x02092fc8 end:0x02092fe8
+    .ctor start:0x0209ac20 end:0x0209ac24
+    .bss start:0x020ba66c end:0x020ba698
+
+src/main/cmn/CommonPartyInfo.cpp:
+    complete
+    .text start:0x0207c1d8 end:0x0207c3b0
+    .init start:0x020949dc end:0x020949ec
+    .ctor start:0x0209ad18 end:0x0209ad1c
+    .bss start:0x02125090 end:0x02125114
+
+src/main/cmn/MoveBase.cpp:
+    complete
+    .text start:0x0207b2d8 end:0x0207bc4c
+    .init start:0x02094948 end:0x02094978
+    .ctor start:0x0209ad10 end:0x0209ad14
+    .data start:0x020a0da8 end:0x020a0dac
+    .bss start:0x02125070 end:0x02125090
+
+src/main/leveldata/EndrollSeparate.cpp:
+    complete
+    .text start:0x02089d80 end:0x02089dd8
+    .data start:0x020a2018 end:0x020a2048
+    .bss start:0x02129f80 end:0x02129fb0
+
+src/main/part/BattleMenuPart.cpp:
+    complete
+    .text start:0x0208ea18 end:0x0208f06c
+    .init start:0x02095324 end:0x02095334
+    .rodata start:0x0209ab68 end:0x0209ab80
+    .ctor start:0x0209adac end:0x0209adb0
+    .data start:0x020a2878 end:0x020a29f0
+    .bss start:0x0212cb2c end:0x0212cb70
+
+src/main/part/CeremonyPart.cpp:
+    complete
+    .text start:0x0208dc08 end:0x0208dce8
+    .init start:0x02095288 end:0x02095298
+    .ctor start:0x0209ad88 end:0x0209ad8c
+    .data start:0x020a267c end:0x020a26b4
+    .bss start:0x0212c7f4 end:0x0212c7f8
+
+src/main/part/GameEndPart.cpp:
+    complete
+    .text start:0x0208e044 end:0x0208e168
+    .init start:0x020952c8 end:0x020952d8
+    .ctor start:0x0209ad98 end:0x0209ad9c
+    .data start:0x020a275c end:0x020a2794
+    .bss start:0x0212c810 end:0x0212c820
+
+src/main/part/TitlePart.cpp:
+    complete
+    .text start:0x0208e1d8 end:0x0208e1fc
+    .init start:0x020952e8 end:0x02095304
+    .ctor start:0x0209ada0 end:0x0209ada4
+    .data start:0x020a27cc end:0x020a2804
+    .bss start:0x0212c824 end:0x0212c850
+
+src/main/part/CardCheckPart.cpp:
+    complete
+    .text start:0x0208da9c end:0x0208db50
+    .init start:0x02095268 end:0x02095278
+    .ctor start:0x0209ad80 end:0x0209ad84
+    .data start:0x020a260c end:0x020a2644
+    .bss start:0x0212c7ec end:0x0212c7f0
+
+src/main/part/MenuPart.cpp:
+    complete
+    .text start:0x0208e168 end:0x0208e1d8
+    .init start:0x020952d8 end:0x020952e8
+    .ctor start:0x0209ad9c end:0x0209ada0
+    .data start:0x020a2794 end:0x020a27cc
+    .bss start:0x0212c820 end:0x0212c824
+
+src/main/part/CasinoPart.cpp:
+    complete
+    .text start:0x0208db50 end:0x0208dc08
+    .init start:0x02095278 end:0x02095288
+    .ctor start:0x0209ad84 end:0x0209ad88
+    .data start:0x020a2644 end:0x020a267c
+    .bss start:0x0212c7f0 end:0x0212c7f4
+
+src/main/part/BattlePart.cpp:
+    complete
+    .text start:0x0208d970 end:0x0208da18
+    .init start:0x02095248 end:0x02095258
+    .ctor start:0x0209ad78 end:0x0209ad7c
+    .data start:0x020a259c end:0x020a25d4
+    .bss start:0x0212c7e4 end:0x0212c7e8
+
+src/main/part/BookPart.cpp:
+    complete
+    .text start:0x0208da18 end:0x0208da9c
+    .init start:0x02095258 end:0x02095268
+    .ctor start:0x0209ad7c end:0x0209ad80
+    .data start:0x020a25d4 end:0x020a260c
+    .bss start:0x0212c7e8 end:0x0212c7ec
+
+src/main/part/CurlingPart.cpp:
+    complete
+    .text start:0x0208dce8 end:0x0208dd88
+    .init start:0x02095298 end:0x020952a8
+    .ctor start:0x0209ad8c end:0x0209ad90
+    .data start:0x020a26b4 end:0x020a26ec
+    .bss start:0x0212c7f8 end:0x0212c7fc
+
+src/main/part/FieldPart.cpp:
+    complete
+    .text start:0x0208dd88 end:0x0208de80
+    .init start:0x020952a8 end:0x020952b8
+    .ctor start:0x0209ad90 end:0x0209ad94
+    .data start:0x020a26ec end:0x020a2724
+    .bss start:0x0212c7fc end:0x0212c800
+
+src/main/part/GameStartPart.cpp:
+    complete
+    .text start:0x0208de80 end:0x0208e044
+    .init start:0x020952b8 end:0x020952c8
+    .ctor start:0x0209ad94 end:0x0209ad98
+    .data start:0x020a2724 end:0x020a275c
+    .bss start:0x0212c800 end:0x0212c810
+
+src/main/part/TownPart.cpp:
+    complete
+    .text start:0x0208e804 end:0x0208ea18
+    .init start:0x02095314 end:0x02095324
+    .ctor start:0x0209ada8 end:0x0209adac
+    .data start:0x020a283c end:0x020a2878
+    .bss start:0x0212cb24 end:0x0212cb2c
+
+src/main/part/TownSubPart.cpp:
+    complete
+    .text start:0x0208f06c end:0x0208f1a8
+    .init start:0x02095334 end:0x02095344
+    .ctor start:0x0209adb0 end:0x0209adb4
+    .data start:0x020a29f0 end:0x020a2a2c
+    .bss start:0x0212cb70 end:0x0212cb78
+
+src/main/global/StageLink.cpp:
+    complete
+    .text start:0x0208d574 end:0x0208d79c
+    .init start:0x02095200 end:0x02095238
+    .ctor start:0x0209ad70 end:0x0209ad74
+    .data start:0x020a2530 end:0x020a2588
+    .bss start:0x0212c76c end:0x0212c7c8
+
+src/main/global/FadeEffector.cpp:
+    complete
+    .text start:0x0208d79c end:0x0208d970
+    .init start:0x02095238 end:0x02095248
+    .ctor start:0x0209ad74 end:0x0209ad78
+    .data start:0x020a2588 end:0x020a259c
+    .bss start:0x0212c7c8 end:0x0212c7e4
+
+src/main/global/GlobalChangePart.cpp:
+    complete
+    .text start:0x0208d4bc end:0x0208d4f8
+    .init start:0x020951d0 end:0x020951e0
+    .ctor start:0x0209ad68 end:0x0209ad6c
+    .data start:0x020a251c end:0x020a2530
+    .bss start:0x0212c754 end:0x0212c75c
+
+src/main/global/GlobalEmptyObject.cpp:
+    complete
+    .text start:0x0208d4f8 end:0x0208d500
+    .init start:0x020951e0 end:0x02095200
+    .ctor start:0x0209ad6c end:0x0209ad70
+    .bss start:0x0212c75c end:0x0212c76c
+
+src/main/util/PartUtility.cpp:
+    complete
+    .text start:0x0208d500 end:0x0208d574
+
+src/main/part/MPExchangePart.cpp:
+    complete
+    .text start:0x0208e1fc end:0x0208e804
+    .init start:0x02095304 end:0x02095314
+    .ctor start:0x0209ada4 end:0x0209ada8
+    .data start:0x020a2804 end:0x020a283c
+    .bss start:0x0212c850 end:0x0212cb24
+
+src/main/sound/SoundManager.cpp:
+    complete
+    .text start:0x0208f1a8 end:0x0208f49c
+    .data start:0x020a2a2c end:0x020a2a30
+    .bss start:0x0212cb78 end:0x0212cb98
+
+src/main/ceremony/CeremonySystem.cpp:
+    complete
+    .text start:0x0208943c end:0x020895ac
+    .bss start:0x021293f8 end:0x0212940c
+
+src/main/part/LogoSystem.cpp:
+    complete
+    .text start:0x020895ac end:0x02089884
+    .init start:0x0209500c end:0x02095048
+    .ctor start:0x0209ad5c end:0x0209ad60
+    .data start:0x020a1e1c end:0x020a1f28
+    .bss start:0x0212940c end:0x02129b2c
+
+src/main/ceremony/CeremonyCamera.cpp:
+    complete
+    .text start:0x02089170 end:0x02089374
+    .init start:0x02094fbc end:0x0209500c
+    .rodata start:0x0209ab60 end:0x0209ab64
+    .ctor start:0x0209ad58 end:0x0209ad5c
+    .data start:0x020a1df4 end:0x020a1e0c
+    .bss start:0x0212898c end:0x02128abc
+
+src/main/ceremony/CeremonyStage.cpp:
+    complete
+    .text start:0x02089374 end:0x0208943c
+    .data start:0x020a1e0c end:0x020a1e1c
+    .bss start:0x02128abc end:0x021293f8
+
+src/main/ceremony/CeremonyEndingFin.cpp:
+    complete
+    .text start:0x02089884 end:0x02089d80
+    .data start:0x020a1f28 end:0x020a2018
+    .bss start:0x02129b2c end:0x02129f80
+
+src/main/ceremony/CeremonyEndingFinWestern.cpp:
+    complete
+    .text start:0x02088784 end:0x02088a40
+    .data start:0x020a1cc4 end:0x020a1d1c
+    .bss start:0x02127a78 end:0x02128644
+
+src/main/ceremony/CeremonyEndingSystem.cpp:
+    complete
+    .text start:0x02088a40 end:0x02089170
+    .data start:0x020a1d1c end:0x020a1df4
+    .bss start:0x02128644 end:0x0212898c
+
+src/main/status/UseAction.cpp:
+    complete
+    .text start:0x020550ac end:0x02055a50
+    .bss start:0x020d5fc0 end:0x020d5fc8
+
+src/main/status/UseActionFlag.cpp:
+    complete
+    .text start:0x02055a50 end:0x02055b20
+    .init start:0x02093bac end:0x02093bc4
+    .ctor start:0x0209ac74 end:0x0209ac78
+    .bss start:0x020d5fc8 end:0x020d6460
+
+src/main/status/UseActionMacro.cpp:
+    complete
+    .text start:0x02055b20 end:0x020566c0
+    .rodata start:0x0209a578 end:0x0209a5c4
+    .bss start:0x020d6460 end:0x020d6464
+
+src/main/status/UseItem.cpp:
+    complete
+    .text start:0x0204aa94 end:0x0204b360
+    .data start:0x0209e5c4 end:0x0209f1f4
+    .bss start:0x020d5edc end:0x020d5ee4
+
+src/main/status/ActionCheckActor.cpp:
+    complete
+    .text start:0x0204b360 end:0x0204c6c8
+
+src/main/status/ActionCheckTarget.cpp:
+    complete
+    .text start:0x0204c6c8 end:0x0204de40
+
+src/main/status/ActionEffectValue.cpp:
+    complete
+    .text start:0x0204de40 end:0x0204ee8c
+    .bss start:0x020d5ee4 end:0x020d5eec
+
+src/main/status/ActionExecAfter.cpp:
+    complete
+    .text start:0x0204ee8c end:0x0204f078
+
+src/main/status/ActionExecBefore.cpp:
+    complete
+    .text start:0x0204f078 end:0x0204f1cc
+
+src/main/status/ActionExecItem.cpp:
+    complete
+    .text start:0x0204f1cc end:0x0204f50c
+
+src/main/status/ActionExecRefrection.cpp:
+    complete
+    .text start:0x0204f50c end:0x0204fa88
+
+src/main/status/ActionMessageSplit.cpp:
+    complete
+    .text start:0x0204fa88 end:0x02051f5c
+    .bss start:0x020d5eec end:0x020d5f10
+
+src/main/status/BaseAction.cpp:
+    complete
+    .text start:0x02051f5c end:0x02052528
+    .bss start:0x020d5f10 end:0x020d5f24
+
+src/main/status/BaseActionStatus.cpp:
+    complete
+    .text start:0x02052528 end:0x02054720
+    .init start:0x02093b9c end:0x02093bac
+    .ctor start:0x0209ac70 end:0x0209ac74
+    .rodata start:0x0209a544 end:0x0209a578
+    .bss start:0x020d5f24 end:0x020d5f78
+
+src/main/status/ExtraAction.cpp:
+    complete
+    .text start:0x02054720 end:0x020550ac
+    .bss start:0x020d5f78 end:0x020d5fc0
+
+src/main/dss/RandArrayIndex.cpp:
+    complete
+    .text start:0x02049a50 end:0x02049a90
+    .bss start:0x020d5e48 end:0x020d5e4c
+
+src/main/global/GlobalSpriteFade.cpp:
+    complete
+    .text start:0x02049a90 end:0x02049b30
+    .init start:0x02093adc end:0x02093b9c
+    .ctor start:0x0209ac6c end:0x0209ac70
+    .data start:0x0209e5ac end:0x0209e5c0
+    .bss start:0x020d5e4c end:0x020d5ed8
+
+src/main/status/Status.cpp:
+    complete
+    .text start:0x02049b30 end:0x0204aa94
+    .data start:0x0209e5c0 end:0x0209e5c4
+    .bss start:0x020d5ed8 end:0x020d5edc
+
+src/main/status/StageTemporary.cpp:
+    complete
+    .text start:0x02066200 end:0x02066348
+    .init start:0x02093e40 end:0x02093e60
+    .ctor start:0x0209acb0 end:0x0209acb4
+    .data start:0x0209f3ac end:0x0209f3b4
+    .bss start:0x020e23ac end:0x020e24b8
+
+src/main/status/StoryStatus.cpp:
+    complete
+    .text start:0x02066348 end:0x020666b8
+    .init start:0x02093e60 end:0x02093e80
+    .ctor start:0x0209acb4 end:0x0209acb8
+    .bss start:0x020e24b8 end:0x020e24f8
+
+src/main/status/VehicleStatus.cpp:
+    complete
+    .text start:0x020666b8 end:0x02066904
+    .init start:0x02093e80 end:0x02093ea0
+    .ctor start:0x0209acb8 end:0x0209acbc
+    .bss start:0x020e24f8 end:0x020e25b8
+
+src/main/status/ActionMessageSetup.cpp:
+    complete
+    .text start:0x02066904 end:0x02066cd4
+    .bss start:0x020e25b8 end:0x020e25c0
+
+src/main/status/ActionExecAdd.cpp:
+    complete
+    .text start:0x02066cd4 end:0x020688cc
+
+src/main/status/ActionExecMessage.cpp:
+    complete
+    .text start:0x020688cc end:0x02069120
+
+src/main/status/ActionExecMessageAfter.cpp:
+    complete
+    .text start:0x02069120 end:0x020692e8
+
+src/main/status/ActionCheckEnable.cpp:
+    complete
+    .text start:0x020692e8 end:0x02069fcc
+
+src/main/status/HaveMonsterAction.cpp:
+    complete
+    .text start:0x0206b964 end:0x0206c824
+    .init       start:0x02093f00 end:0x02093f1c
+    .rodata start:0x0209a6a8 end:0x0209a6e8
+    .ctor       start:0x0209accc end:0x0209acd0
+    .data start:0x0209f418 end:0x0209f490
+    .bss start:0x020e48ac end:0x020e48cc
+
+src/main/status/PartyStatusJobUtility.cpp:
+    complete
+    .text start:0x0206c824 end:0x0206d3dc
+    .bss start:0x020e48cc end:0x020e48e4
+
+src/main/status/DebugEnableFlag.cpp:
+    complete
+    .bss start:0x020e48e4 end:0x020e4930
+
+src/main/status/DreamStatus.cpp:
+    complete
+    .text start:0x0206a760 end:0x0206ad9c
+    .init start:0x02093eb0 end:0x02093ed0
+    .ctor start:0x0209acc0 end:0x0209acc4
+    .bss start:0x020e260c end:0x020e3aa8
+
+src/main/status/SlimeArenaData.cpp:
+    complete
+    .text start:0x0206a418 end:0x0206a760
+    .init start:0x02093ea0 end:0x02093eb0
+    .ctor start:0x0209acbc end:0x0209acc0
+    .bss start:0x020e25c0 end:0x020e260c
+
+src/main/status/ContestData.cpp:
+    complete
+    .text start:0x0206b8c4 end:0x0206b964
+    .init start:0x02093ee0 end:0x02093f00
+    .ctor start:0x0209acc8 end:0x0209accc
+    .bss start:0x020e483c end:0x020e48ac
+
+src/main/status/SlimeCurlingData.cpp:
+    complete
+    .text start:0x0206ad9c end:0x0206ae18
+    .init start:0x02093ed0 end:0x02093ee0
+    .ctor start:0x0209acc4 end:0x0209acc8
+    .bss start:0x020e3aa8 end:0x020e3ac0
+
+src/main/status/PartyStatusMantan.cpp:
+    complete
+    .text start:0x0206ae18 end:0x0206af90
+    .data start:0x0209f3b4 end:0x0209f3cc
+    .bss start:0x020e3ac0 end:0x020e483c
+
+src/main/status/PartyStatusMantanRecovery.cpp:
+    complete
+    .text start:0x0206af90 end:0x0206b690
+    .rodata start:0x0209a678 end:0x0209a6a8
+    .data start:0x0209f3cc end:0x0209f3e4
+
+src/main/status/PartyStatusMantanDestroy.cpp:
+    complete
+    .text start:0x0206b690 end:0x0206b89c
+    .data start:0x0209f3e4 end:0x0209f3fc
+
+src/main/status/PartyStatusMantanLinefeed.cpp:
+    complete
+    .text start:0x0206b89c end:0x0206b8c4
+    .data start:0x0209f3fc end:0x0209f414
+
+src/main/status/PartyStatusMantanLinefeedText.cpp:
+    complete
+    .data start:0x0209f414 end:0x0209f418
+
+src/main/status/DeadMonsterCollection.cpp:
+    complete
+    .text start:0x0206d3dc end:0x0206d9a8
+    .bss start:0x020e4930 end:0x020e4a1c
+
+src/main/cmn/VehicleBase.cpp:
+    complete
+    .text start:0x0207d040 end:0x0207d094
+
+src/main/cmn/VehicleManager.cpp:
+    complete
+    .text start:0x0207d094 end:0x0207d128
+
+src/main/cmn/BasicMapLink.cpp:
+    complete
+    .text start:0x0207d128 end:0x0207ddb0
+    .init start:0x02094aac end:0x02094b08
+    .ctor start:0x0209ad24 end:0x0209ad28
+    .bss start:0x021260bc end:0x021265b8
+
+src/main/cmn/PartyTalk.cpp:
+    complete
+    .text start:0x0207ddb0 end:0x0207e200
+    .bss start:0x021265b8 end:0x02126794
+
+src/main/cmn/PartyTalk_rest.cpp:
+    complete
+    .text start:0x0207e200 end:0x0207efc0
+    .rodata start:0x0209a84c end:0x0209a8d4
+
+src/main/cmn/PartyTalkData.cpp:
+    complete
+    .text start:0x0207efc0 end:0x0207f2d4
+
+src/main/cmn/PartyTalkData_rest.cpp:
+    complete
+    .text start:0x0207f2d4 end:0x0207f494
+
+src/main/cmn/SingleLinkControl.cpp:
+    complete
+    .text start:0x0207f494 end:0x0207f510
+    .bss start:0x02126794 end:0x02126798
+
+src/main/cmn/ShopPictureDraw.cpp:
+    complete
+    .text start:0x0207f510 end:0x0207f6c8
+    .data start:0x020a0e6c end:0x020a0ebc
+    .bss start:0x02126798 end:0x02126804
+
+src/main/cmn/FadeColor.cpp:
+    complete
+    .text start:0x0207f6c8 end:0x0207f858
+    .rodata start:0x0209a8e4 end:0x0209a924
+
+src/main/cmn/ControlChangeColor.cpp:
+    complete
+    .text start:0x0207f858 end:0x0207f904
+    .init start:0x02094b08 end:0x02094b2c
+    .ctor start:0x0209ad28 end:0x0209ad2c
+    .bss start:0x02126804 end:0x0212689c
+
+src/main/cmn/ChangeColor.cpp:
+    complete
+    .text start:0x0207f904 end:0x0207f9a0
+
+src/main/cmn/WalkEffect.cpp:
+    complete
+    .text start:0x0207f9a0 end:0x0208002c
+    .bss start:0x0212689c end:0x02126990
+
+src/main/menu/MenuStatusInfo.cpp:
+    complete
+    .text start:0x0208131c end:0x02082628
+    .data start:0x020a16dc end:0x020a16e4
+
+src/main/menu/MenuDataCommon.cpp:
+    complete
+    .text start:0x02082628 end:0x02082e00
+
+src/main/menu/MenuTemplate.cpp:
+    complete
+    .text start:0x02082e00 end:0x02082e64
+    .data start:0x020a16e4 end:0x020a1744
+
+src/main/cmn/CommonSoundManager.cpp:
+    complete
+    .text start:0x0207cec0 end:0x0207d040
+    .bss start:0x021260a0 end:0x021260bc
+
+src/main/cmn/TalkSoundManager.cpp:
+    complete
+    .text start:0x0207cce0 end:0x0207cec0
+    .bss start:0x02126010 end:0x021260a0
+
+src/main/menu/MessageWindow.cpp:
+    complete
+    .text start:0x0203fde8 end:0x02041114
+    .data start:0x0209c8f8 end:0x0209cd94

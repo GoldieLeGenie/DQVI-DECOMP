@@ -1,0 +1,50 @@
+    .text       start:0x02189fe0 end:0x0218c264 kind:code align:32
+    .ctor       start:0x0218c264 end:0x0218c264 kind:rodata align:4
+    .data       start:0x0218c280 end:0x0218c440 kind:data align:32
+    .bss        start:0x0218c440 end:0x0218c460 kind:bss align:32
+
+src/ov019/materielmenu/changename/MaterielMenuChangeNameEdit.cpp:
+    complete
+    .text start:0x02189fe0 end:0x0218a680
+    .data start:0x0218c280 end:0x0218c29c
+
+src/ov019/materielmenu/changename/MaterielMenuChangeNameRoot.cpp:
+    complete
+    .text start:0x0218a680 end:0x0218a89c
+    .data start:0x0218c29c end:0x0218c2b8
+
+src/ov019/materielmenu/changename/MaterielMenuChangeNameSelectChara.cpp:
+    complete
+    .text start:0x0218a89c end:0x0218ae64
+    .data start:0x0218c2b8 end:0x0218c2d4
+
+src/ov019/materielmenu/changename/MaterielMenuChangeNameSelectCharaSelect.cpp:
+    complete
+    .text start:0x0218ae64 end:0x0218ae80
+    .data start:0x0218c2d4 end:0x0218c358
+
+src/ov019/materielmenu/church/MaterielMenuChurchMiracle.cpp:
+    complete
+    .text start:0x0218ae80 end:0x0218b5b0
+    .data start:0x0218c358 end:0x0218c374
+
+src/ov019/materielmenu/church/MaterielMenuChurchMiracleSelect.cpp:
+    complete
+    .text start:0x0218b5b0 end:0x0218b5cc
+    .data start:0x0218c374 end:0x0218c3e4
+
+src/ov019/materielmenu/church/MaterielMenuChurchOmen.cpp:
+    complete
+    .text start:0x0218b5cc end:0x0218b7e8
+    .data start:0x0218c3e4 end:0x0218c400
+
+src/ov019/materielmenu/church/MaterielMenuChurchRoot.cpp:
+    complete
+    .text start:0x0218b7e8 end:0x0218bd14
+    .data start:0x0218c400 end:0x0218c420
+    .bss start:0x0218c440 end:0x0218c444
+
+src/ov019/materielmenu/medalking/MaterielMenuMedalKing.cpp:
+    complete
+    .text start:0x0218bd14 end:0x0218c264
+    .data start:0x0218c420 end:0x0218c43c

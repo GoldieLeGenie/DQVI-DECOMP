@@ -1,0 +1,1054 @@
+    .text       start:0x0212d1e0 end:0x0215428c kind:code align:32
+    .rodata     start:0x0215428c end:0x02154478 kind:rodata align:4
+    .init       start:0x02154478 end:0x02155b64 kind:code align:4
+    .ctor       start:0x02155b64 end:0x02155bf0 kind:rodata align:4
+    .data       start:0x02155c00 end:0x02157f00 kind:data align:32
+    .bss        start:0x02157f00 end:0x02172640 kind:bss align:32
+
+src/ov001/town/main/TownCamera.cpp:
+    complete
+    .text start:0x02134224 end:0x02135b8c
+    .rodata start:0x021542b0 end:0x021542b8
+    .init start:0x021544dc end:0x021545b0
+    .ctor start:0x02155b70 end:0x02155b74
+    .data start:0x021563f0 end:0x02156430
+    .bss start:0x02163404 end:0x02163d2c
+
+src/ov001/town/main/system/TownSystemScript.cpp:
+    complete
+    .text start:0x02133f84 end:0x02134054
+    .data start:0x02156360 end:0x02156378
+
+src/ov001/town/main/system/TownSystemStage.cpp:
+    complete
+    .text start:0x02134054 end:0x021340c8
+    .data start:0x02156378 end:0x02156390
+
+src/ov001/town/main/system/TownSystemCamera.cpp:
+    complete
+    .text start:0x021340c8 end:0x02134140
+    .data start:0x02156390 end:0x021563a8
+
+src/ov001/town/TownActionCalculate.cpp:
+    complete
+    .text start:0x02136c34 end:0x021380f8
+    .init start:0x021545b0 end:0x021545cc
+    .ctor start:0x02155b74 end:0x02155b78
+    .data start:0x021564c8 end:0x021564d8
+
+src/ov001/town/player/TownPartyAction.cpp:
+    complete
+    .text start:0x021380f8 end:0x02138758
+    .data start:0x021564d8 end:0x021564f8
+
+src/ov001/town/player/TownPartyDraw.cpp:
+    complete
+    .text start:0x02138758 end:0x021392d4
+    .init start:0x021545cc end:0x021545e0
+    .ctor start:0x02155b78 end:0x02155b7c
+    .data start:0x021564f8 end:0x02156540
+    .bss start:0x02164560 end:0x0216456c
+
+src/ov001/town/player/TownPlayerManager.cpp:
+    complete
+    .text start:0x02139f54 end:0x0213bccc
+    .data start:0x021565a8 end:0x02156644
+    .bss start:0x0216456c end:0x021662e4
+
+src/ov001/town/player/TownActionIce.cpp:
+    complete
+    .text start:0x0213bccc end:0x0213bf14
+    .rodata start:0x021542b8 end:0x021542c0
+    .data start:0x02156644 end:0x0215665c
+
+src/ov001/town/player/TownPlayerAction.cpp:
+    complete
+    .text start:0x021392d4 end:0x02139f54
+    .init start:0x021545e0 end:0x021546d8
+    .ctor start:0x02155b7c end:0x02155b80
+    .data start:0x02156540 end:0x021565a8
+
+src/ov001/town/main/system/TownSystemVehicle.cpp:
+    complete
+    .text start:0x021341fc end:0x02134224
+    .data start:0x021563d8 end:0x021563f0
+
+src/ov001/town/main/system/TownSystemGlobalMap.cpp:
+    complete
+    .text start:0x021341bc end:0x021341fc
+    .data start:0x021563c0 end:0x021563d8
+
+src/ov001/town/main/system/TownSystemCharacter.cpp:
+    complete
+    .text start:0x02134140 end:0x021341bc
+    .data start:0x021563a8 end:0x021563c0
+
+src/ov001/town/main/system/TownSystemCommandObject.cpp:
+    complete
+    .text start:0x021403bc end:0x02140588
+    .data start:0x02156a00 end:0x02156a78
+
+src/ov001/town/TownUpAndDown.cpp:
+    complete
+    .text start:0x021414c4 end:0x021416e4
+    .init start:0x021547dc end:0x02154818
+    .ctor start:0x02155b98 end:0x02155b9c
+    .bss start:0x0216b89c end:0x0216ba5c
+
+src/ov001/town/command/TownCommandBookingTownMenu.cpp:
+    complete
+    .text start:0x0214148c end:0x021414c4
+    .data start:0x02156ad8 end:0x02156aec
+
+src/ov001/town/command/TownCommandBookingMaterielMenu.cpp:
+    complete
+    .text start:0x02141198 end:0x0214148c
+    .data start:0x02156ac4 end:0x02156ad8
+
+src/ov001/town/command/TownCommandRiremito.cpp:
+    complete
+    .text start:0x02142530 end:0x0214267c
+    .data start:0x02156b00 end:0x02156b14
+
+src/ov001/town/command/TownCommandTravelDoor.cpp:
+    complete
+    .text start:0x02142470 end:0x02142530
+    .data start:0x02156aec end:0x02156b00
+
+src/ov001/town/stage/TownStageSprite.cpp:
+    complete
+    .text start:0x021416e4 end:0x02141874
+
+src/ov001/town/CommandObjectTown.cpp:
+    complete
+    .text start:0x02141874 end:0x02142470
+
+src/ov001/town/main/system/TownSystemMessage.cpp:
+    complete
+    .text start:0x02133ea0 end:0x02133ebc
+    .data start:0x02156318 end:0x02156330
+
+src/ov001/town/main/system/TownSystemMenu.cpp:
+    complete
+    .text start:0x02133e64 end:0x02133ea0
+    .data start:0x02156300 end:0x02156318
+
+src/ov001/town/main/system/TownSystemFurniture.cpp:
+    complete
+    .text start:0x02133e14 end:0x02133e64
+    .data start:0x021562e8 end:0x02156300
+
+src/ov001/town/main/system/TownSystemEncount.cpp:
+    complete
+    .text start:0x02133db8 end:0x02133e14
+    .data start:0x021562d0 end:0x021562e8
+
+src/ov001/town/main/system/TownSystemDrawTownMap.cpp:
+    complete
+    .text start:0x02133d40 end:0x02133db8
+    .data start:0x021562b8 end:0x021562d0
+
+src/ov001/town/main/system/TownSystemDrawShopList.cpp:
+    complete
+    .text start:0x02133cdc end:0x02133d40
+    .data start:0x021562a0 end:0x021562b8
+
+src/ov001/town/main/system/TownSystemParticle.cpp:
+    complete
+    .text start:0x02133c8c end:0x02133cdc
+    .data start:0x02156288 end:0x021562a0
+
+src/ov001/town/main/system/TownSystemStageEffect.cpp:
+    complete
+    .text start:0x02133c3c end:0x02133c8c
+    .data start:0x02156270 end:0x02156288
+
+src/ov001/town/main/system/TownSystemScreenEffect.cpp:
+    complete
+    .text start:0x02133b2c end:0x02133c3c
+    .data start:0x02156258 end:0x02156270
+
+src/ov001/town/stage/TownStageMirror.cpp:
+    complete
+    .text start:0x0213e49c end:0x0213eb10
+
+src/ov001/town/stage/TownExtraCollManager.cpp:
+    complete
+    .text start:0x0213eb10 end:0x0213f03c
+    .init start:0x02154738 end:0x0215478c
+    .ctor start:0x02155b8c end:0x02155b90
+    .data start:0x021569c4 end:0x021569cc
+    .bss start:0x0216a1ac end:0x0216a590
+
+src/ov001/town/TownVehicleRaft.cpp:
+    complete
+    .text start:0x02141170 end:0x02141198
+    .data start:0x02156ab0 end:0x02156ac4
+
+src/ov001/town/TownVehicleManager.cpp:
+    complete
+    .text start:0x0213bf14 end:0x0213bfc0
+    .data start:0x0215665c end:0x02156670
+    .bss start:0x021662e4 end:0x0216630c
+
+src/ov001/town/riseup/TownRiseupBase.cpp:
+    complete
+    .text start:0x0213bfc0 end:0x0213c0f0
+    .data start:0x02156670 end:0x02156750
+    .bss start:0x0216630c end:0x02166310
+
+src/ov001/town/shop/TownCurseSpotLight.cpp:
+    complete
+    .text start:0x0212d1e0 end:0x0212d384
+    .bss start:0x02157f00 end:0x02157f20
+
+src/ov001/town/stage/TownStageManager.cpp:
+    complete
+    .text start:0x0213f1f4 end:0x02140024
+    .data start:0x021569cc end:0x02156a00
+    .bss start:0x0216a6d8 end:0x0216b4c8
+
+src/ov001/town/stage/TownStageEffectManager.cpp:
+    complete
+    .text start:0x02140024 end:0x0214023c
+    .bss start:0x0216b4c8 end:0x0216b854
+
+src/ov001/town/main/system/TownSystemPlayer.cpp:
+    complete
+    .text start:0x02133ebc end:0x02133f34
+    .data start:0x02156330 end:0x02156348
+
+src/ov001/town/stage/MapObjectAnimation.cpp:
+    complete
+    .text start:0x0214023c end:0x021402bc
+
+src/ov001/town/riseup/TownRiseupModel.cpp:
+    complete
+    .text start:0x0213d6b8 end:0x0213d7d4
+    .data start:0x02156944 end:0x02156998
+
+src/ov001/town/riseup/TownRiseupScriptMove.cpp:
+    complete
+    .text start:0x0213d060 end:0x0213d1d0
+    .data start:0x0215689c end:0x021568f0
+
+src/ov001/town/riseup/BillboardItem.cpp:
+    complete
+    .text start:0x02148198 end:0x021483d8
+    .init start:0x02154958 end:0x02154b98
+    .ctor start:0x02155bac end:0x02155bb0
+    .data start:0x02156e28 end:0x02156e6c
+    .bss start:0x0216bea0 end:0x0216bf00
+
+src/ov001/town/stage/TownTextureEffect.cpp:
+    complete
+    .text start:0x021483d8 end:0x021486d4
+    .data start:0x02156e6c end:0x02156e9c
+
+src/ov001/town/window/TownGlobalMap.cpp:
+    complete
+    .text start:0x02149b6c end:0x02149e58
+    .data start:0x02156fbc end:0x0215703c
+    .bss start:0x0216bf30 end:0x0216c048
+
+src/ov001/town/stage/TownExtraMapObjManager.cpp:
+    complete
+    .text start:0x0213f03c end:0x0213f1f4
+    .bss start:0x0216a590 end:0x0216a6d8
+
+src/ov001/town/stage/effect/TownStageTinction.cpp:
+    complete
+    .text start:0x0213e120 end:0x0213e49c
+
+src/ov001/town/furniture/TownFurnitureNothing.cpp:
+    complete
+    .text start:0x02132608 end:0x02132650
+    .data start:0x021560b0 end:0x021560d8
+
+src/ov001/town/furniture/TownFurnitureMessage.cpp:
+    complete
+    .text start:0x02132580 end:0x02132608
+    .data start:0x02156088 end:0x021560b0
+
+src/ov001/town/furniture/TownFurnitureGold.cpp:
+    complete
+    .text start:0x02131170 end:0x02131268
+    .data start:0x02156038 end:0x02156060
+
+src/ov001/town/furniture/TownFurnitureItem.cpp:
+    complete
+    .text start:0x02131268 end:0x0213152c
+    .data start:0x02156060 end:0x02156088
+
+src/ov001/town/furniture/TownFurnitureEncount.cpp:
+    complete
+    .text start:0x021310e0 end:0x02131170
+    .data start:0x02156010 end:0x02156038
+
+src/ov001/town/furniture/TownFurnitureObject.cpp:
+    complete
+    .text start:0x02132650 end:0x02132988
+    .data start:0x021560d8 end:0x02156100
+
+src/ov001/town/furniture/TownFurnitureControlStorage.cpp:
+    complete
+    .text start:0x02130df0 end:0x021310e0
+
+src/ov001/town/furniture/TownFurnitureControlManager.cpp:
+    complete
+    .text start:0x0213094c end:0x02130d34
+    .bss start:0x02162a20 end:0x021631e8
+
+src/ov001/town/riseup/TownRiseupStorage.cpp:
+    complete
+    .text start:0x0213d7d4 end:0x0213db00
+
+src/ov001/town/riseup/TownRiseupSprite.cpp:
+    complete
+    .text start:0x0213d1d0 end:0x0213d6b8
+    .data start:0x021568f0 end:0x02156944
+
+src/ov001/town/window/TownWindowSystem.cpp:
+    complete
+    .text start:0x021402bc end:0x021403bc
+    .bss start:0x0216b854 end:0x0216b85c
+
+src/ov001/town/window/TownImageShoplist.cpp:
+    complete
+    .text start:0x0214a684 end:0x0214a978
+    .data start:0x021570b0 end:0x021570ec
+    .bss start:0x0216c260 end:0x0216c320
+
+src/ov001/town/riseup/BillbordItemResource.cpp:
+    complete
+    .text start:0x0213ceec end:0x0213d060
+    .data start:0x021567fc end:0x0215689c
+
+src/ov001/town/window/TownImageMap.cpp:
+    complete
+    .text start:0x02149e58 end:0x0214a684
+    .data start:0x0215703c end:0x021570b0
+    .bss start:0x0216c048 end:0x0216c260
+
+src/ov001/town/riseup/TownRiseupManager.cpp:
+    complete
+    .text start:0x0213c34c end:0x0213cbe0
+    .bss start:0x02166310 end:0x0216a088
+
+src/ov001/town/riseup/TownRiseupMedal.cpp:
+    complete
+    .text start:0x0213cbe0 end:0x0213ceec
+    .data start:0x021567a4 end:0x021567fc
+
+src/ov001/town/riseup/TownRiseupIcon.cpp:
+    complete
+    .text start:0x0213c0f0 end:0x0213c34c
+    .data start:0x02156750 end:0x021567a4
+
+src/ov001/town/main/system/TownSystemRiseup.cpp:
+    complete
+    .text start:0x02133f34 end:0x02133f84
+    .data start:0x02156348 end:0x02156360
+
+src/ov001/town/furniture/TownFurnitureControlFade.cpp:
+    complete
+    .text start:0x021308b8 end:0x0213094c
+    .data start:0x02155fb0 end:0x02155fe0
+
+src/ov001/town/character/TownCharacterBase.cpp:
+    complete
+    .text start:0x0212d384 end:0x0212e37c
+    .init start:0x02154478 end:0x0215449c
+    .ctor start:0x02155b64 end:0x02155b68
+    .data start:0x02155c00 end:0x02155c08
+
+src/ov001/town/character/TownCharacterDraw.cpp:
+    complete
+    .text start:0x0212e37c end:0x0212e850
+    .data start:0x02155c08 end:0x02155cc8
+
+src/ov001/town/character/TownCharacterManager.cpp:
+    complete
+    .text start:0x0212e850 end:0x0212fb64
+    .init start:0x0215449c end:0x021544ac
+    .ctor start:0x02155b68 end:0x02155b6c
+    .data start:0x02155cc8 end:0x02155ccc
+    .bss start:0x02157f20 end:0x02162a20
+
+src/ov001/town/character/TownCharacterStorage.cpp:
+    complete
+    .text start:0x0212fb64 end:0x0212fd08
+
+src/ov001/town/character/TownModelDraw.cpp:
+    complete
+    .text start:0x0212fd08 end:0x02130190
+    .data start:0x02155ccc end:0x02155de0
+
+src/ov001/town/character/TownMonsterDraw.cpp:
+    complete
+    .text start:0x02130190 end:0x02130678
+    .data start:0x02155de0 end:0x02155ef0
+
+src/ov001/town/furniture/TownFurnitureGroupRotate.cpp:
+    complete
+    .text start:0x02130678 end:0x02130708
+    .data start:0x02155ef0 end:0x02155f20
+
+src/ov001/town/furniture/TownFurnitureManager.cpp:
+    complete
+    .text start:0x0213152c end:0x02132580
+    .init start:0x021544ac end:0x021544dc
+    .ctor start:0x02155b6c end:0x02155b70
+    .bss start:0x021631e8 end:0x02163404
+
+src/ov001/town/furniture/TownFurnitureGroupMove.cpp:
+    complete
+    .text start:0x02130708 end:0x02130788
+    .data start:0x02155f20 end:0x02155f50
+
+src/ov001/town/furniture/TownFurnitureControlRotate.cpp:
+    complete
+    .text start:0x02130788 end:0x0213084c
+    .data start:0x02155f50 end:0x02155f80
+
+src/ov001/town/furniture/TownFurnitureControlMove.cpp:
+    complete
+    .text start:0x02130d34 end:0x02130df0
+    .data start:0x02155fe0 end:0x02156010
+
+src/ov001/town/stage/effect/TownSpotlight.cpp:
+    complete
+    .text start:0x0213de0c end:0x0213e120
+    .init start:0x02154704 end:0x02154738
+    .ctor start:0x02155b88 end:0x02155b8c
+    .data start:0x0215699c end:0x021569c4
+    .bss start:0x0216a100 end:0x0216a1ac
+
+src/ov001/town/stage/gimmick/GimmickGridGlobalData.cpp:
+    complete
+    .text start:0x0213dde4 end:0x0213de0c
+    .init start:0x021546e8 end:0x02154704
+    .ctor start:0x02155b84 end:0x02155b88
+    .bss start:0x0216a088 end:0x0216a100
+
+src/ov001/town/stage/gimmick/MapObjGridMove.cpp:
+    complete
+    .text start:0x0213db00 end:0x0213dde4
+    .init start:0x021546d8 end:0x021546e8
+    .ctor start:0x02155b80 end:0x02155b84
+    .data start:0x02156998 end:0x0215699c
+
+src/ov001/town/furniture/TownFurnitureControlBase.cpp:
+    complete
+    .text start:0x0213084c end:0x021308b8
+    .data start:0x02155f80 end:0x02155fb0
+
+src/ov001/leveldata/MapCamera.cpp:
+    complete
+    .text start:0x0214e1a8 end:0x0214e204
+    .data start:0x021571d8 end:0x02157200
+    .bss start:0x0216efc4 end:0x0216f62c
+
+src/ov001/leveldata/FloorBackColor.cpp:
+    complete
+    .text start:0x0214e204 end:0x0214e260
+    .data start:0x02157200 end:0x02157228
+    .bss start:0x0216f62c end:0x0216fa50
+
+src/ov001/leveldata/FloorFog.cpp:
+    complete
+    .text start:0x0214e260 end:0x0214e2b8
+    .data start:0x02157228 end:0x02157250
+    .bss start:0x0216fa50 end:0x0216fb48
+
+src/ov001/leveldata/ColorCorrect.cpp:
+    complete
+    .text start:0x0214e2b8 end:0x0214e310
+    .data start:0x02157250 end:0x0215727c
+    .bss start:0x0216fb48 end:0x021713e4
+
+src/ov001/leveldata/FurnitureData.cpp:
+    complete
+    .text start:0x0214e310 end:0x0214e354
+    .data start:0x0215727c end:0x021572a8
+    .bss start:0x021713e4 end:0x021714c8
+
+src/ov001/leveldata/MirrorMessage.cpp:
+    complete
+    .text start:0x0214e354 end:0x0214e3ac
+    .data start:0x021572a8 end:0x021572d4
+    .bss start:0x021714c8 end:0x02171748
+
+src/ov001/leveldata/LevelDataTown.cpp:
+    complete
+    .text start:0x0214e3ac end:0x0214e3ec
+
+src/ov001/leveldata/MirrorImage.cpp:
+    complete
+    .text start:0x0214e3ec end:0x0214e44c
+    .data start:0x021572d4 end:0x02157300
+    .bss start:0x02171748 end:0x02171764
+
+src/ov001/leveldata/CharacterScale.cpp:
+    complete
+    .text start:0x0214e44c end:0x0214e4a4
+    .data start:0x02157300 end:0x02157330
+    .bss start:0x02171764 end:0x02171b80
+
+src/ov001/leveldata/CharacterLight.cpp:
+    complete
+    .text start:0x0214e4a4 end:0x0214e504
+    .data start:0x02157330 end:0x0215735c
+    .bss start:0x02171b80 end:0x02171b9c
+
+src/ov001/leveldata/MirrorRect.cpp:
+    complete
+    .text start:0x0214e504 end:0x0214e564
+    .data start:0x0215735c end:0x02157388
+    .bss start:0x02171b9c end:0x02171bb8
+
+src/ov001/leveldata/CurlingCourceMenu.cpp:
+    complete
+    .text start:0x0214e564 end:0x0214e5bc
+    .data start:0x02157388 end:0x021573bc
+    .bss start:0x02171bb8 end:0x02171c60
+
+src/ov001/leveldata/CurlingMessage.cpp:
+    complete
+    .text start:0x0214e5bc end:0x0214e614
+    .data start:0x021573bc end:0x021573ec
+    .bss start:0x02171c60 end:0x02171d24
+
+src/ov001/leveldata/CurlingPackage.cpp:
+    complete
+    .text start:0x0214e614 end:0x0214e66c
+    .data start:0x021573ec end:0x0215741c
+    .bss start:0x02171d24 end:0x02171d78
+
+src/ov001/leveldata/DresserBonusEquipment.cpp:
+    complete
+    .text start:0x0214e66c end:0x0214e6cc
+    .data start:0x0215741c end:0x02157454
+    .bss start:0x02171d78 end:0x02171d94
+
+src/ov001/leveldata/DresserEntryList.cpp:
+    complete
+    .text start:0x0214e6cc end:0x0214e72c
+    .data start:0x02157454 end:0x02157484
+    .bss start:0x02171d94 end:0x02171db0
+
+src/ov001/leveldata/DresserGalleryMessage.cpp:
+    complete
+    .text start:0x0214e72c end:0x0214e78c
+    .data start:0x02157484 end:0x021574bc
+    .bss start:0x02171db0 end:0x02171dcc
+
+src/ov001/leveldata/DresserMessage.cpp:
+    complete
+    .text start:0x0214e78c end:0x0214e7ec
+    .data start:0x021574bc end:0x021574ec
+    .bss start:0x02171dcc end:0x02171de8
+
+src/ov001/leveldata/DresserRankList.cpp:
+    complete
+    .text start:0x0214e7ec end:0x0214e84c
+    .data start:0x021574ec end:0x0215751c
+    .bss start:0x02171de8 end:0x02171e04
+
+src/ov001/script/ScriptEffectCommandTown.cpp:
+    complete
+    .text start:0x0214e84c end:0x0214edc0
+    .init start:0x02154d18 end:0x02154dfc
+    .ctor start:0x02155bd0 end:0x02155bd4
+    .data start:0x0215751c end:0x021575ac
+    .bss start:0x02171e04 end:0x02171edc
+
+src/ov001/script/ScriptMapCommand.cpp:
+    complete
+    .text start:0x0214edc0 end:0x0214faf4
+    .init start:0x02154dfc end:0x02154fb0
+    .ctor start:0x02155bd4 end:0x02155bd8
+    .data start:0x021575ac end:0x021576d4
+    .bss start:0x02171edc end:0x0217204c
+
+src/ov001/script/ScriptPlayerCommandTown.cpp:
+    complete
+    .text start:0x0214faf4 end:0x02150454
+    .init start:0x02154fb0 end:0x021551d8
+    .ctor start:0x02155bd8 end:0x02155bdc
+    .rodata start:0x02154468 end:0x02154478
+    .data start:0x021576d4 end:0x02157854
+    .bss start:0x0217204c end:0x0217213c
+
+src/ov001/script/ScriptSurechigaiCommand.cpp:
+    complete
+    .text start:0x02150454 end:0x02150b2c
+    .init start:0x021551d8 end:0x02155304
+    .ctor start:0x02155bdc end:0x02155be0
+    .data start:0x02157854 end:0x0215792c
+    .bss start:0x0217213c end:0x021721ec
+
+src/ov001/script/ScriptMessageCommandTown.cpp:
+    complete
+    .text start:0x02150b2c end:0x021511c8
+    .init start:0x02155304 end:0x021554b0
+    .ctor start:0x02155be0 end:0x02155be4
+    .data start:0x0215792c end:0x02157a4c
+    .bss start:0x021721ec end:0x0217229c
+
+src/ov001/town/command/TownCommandScreenEffect.cpp:
+    complete
+    .text start:0x02132988 end:0x021329c4
+    .data start:0x02156100 end:0x02156114
+
+src/ov001/town/command/TownMapDrawCommand.cpp:
+    complete
+    .text start:0x021329c4 end:0x02132ab4
+    .data start:0x02156114 end:0x02156128
+
+src/ov001/town/command/TownCommandEncount.cpp:
+    complete
+    .text start:0x02132ab4 end:0x02132b38
+    .data start:0x02156128 end:0x0215613c
+
+src/ov001/town/command/TownShopListDrawCommand.cpp:
+    complete
+    .text start:0x02132b38 end:0x02132c28
+    .data start:0x0215613c end:0x02156150
+
+src/ov001/town/command/TownCommandEvent.cpp:
+    complete
+    .text start:0x02132c28 end:0x02132c48
+    .data start:0x02156150 end:0x02156164
+
+src/ov001/town/command/TownCommandMenuSearch.cpp:
+    complete
+    .text start:0x02132c48 end:0x02132d90
+    .data start:0x02156164 end:0x02156178
+
+src/ov001/town/command/TownCommandMenuTalk.cpp:
+    complete
+    .text start:0x02132d90 end:0x02132db4
+    .data start:0x02156178 end:0x0215618c
+
+src/ov001/town/command/TownCommandPartChange.cpp:
+    complete
+    .text start:0x02132db4 end:0x02132df0
+    .data start:0x0215618c end:0x021561a0
+
+src/ov001/town/command/TownCommandPartyTalk.cpp:
+    complete
+    .text start:0x02132df0 end:0x02132e3c
+    .data start:0x021561a0 end:0x021561b4
+
+src/ov001/town/command/TownCommandWalkCount.cpp:
+    complete
+    .text start:0x02132e3c end:0x02132f5c
+    .data start:0x021561b4 end:0x021561c8
+
+src/ov001/town/command/TownCommandButtonSearch.cpp:
+    complete
+    .text start:0x02132f5c end:0x02133050
+    .data start:0x021561c8 end:0x021561dc
+
+src/ov001/town/command/TownCommandButtonTalk.cpp:
+    complete
+    .text start:0x02133050 end:0x02133094
+    .data start:0x021561dc end:0x021561f0
+
+src/ov001/town/command/TownCommandLink.cpp:
+    complete
+    .text start:0x02133094 end:0x021330cc
+    .data start:0x021561f0 end:0x02156204
+
+src/ov001/town/command/TownCommandCurseSpotLight.cpp:
+    complete
+    .text start:0x02133528 end:0x02133560
+    .data start:0x0215622c end:0x02156240
+
+src/ov001/town/main/system/TownSystemCommand.cpp:
+    complete
+    .text start:0x02133560 end:0x02133b2c
+    .data start:0x02156240 end:0x02156258
+
+src/ov001/town/command/TownCommandPlayerAction.cpp:
+    complete
+    .text start:0x02141160 end:0x02141170
+    .data start:0x02156a9c end:0x02156ab0
+
+src/ov001/town/command/TownCommandComebackChurch.cpp:
+    complete
+    .text start:0x021330cc end:0x02133374
+    .rodata start:0x0215428c end:0x021542b0
+    .data start:0x02156204 end:0x02156218
+
+src/ov001/town/command/TownCommandRestartGame.cpp:
+    complete
+    .text start:0x02133374 end:0x02133528
+    .data start:0x02156218 end:0x0215622c
+
+src/ov001/town/main/system/TownSystemShopDraw.cpp:
+    complete
+    .text start:0x0214267c end:0x021426a4
+    .data start:0x02156b14 end:0x02156b2c
+
+src/ov001/town/player/TownActionKaidanDown.cpp:
+    complete
+    .text start:0x021426a4 end:0x02142c1c
+    .init start:0x02154818 end:0x0215483c
+    .ctor start:0x02155b9c end:0x02155ba0
+    .data start:0x02156b2c end:0x02156b4c
+
+src/ov001/town/player/TownPlayerActionInfo.cpp:
+    complete
+    .text start:0x02142c1c end:0x021430ec
+    .init start:0x0215483c end:0x02154910
+    .ctor start:0x02155ba0 end:0x02155ba4
+    .data start:0x02156b4c end:0x02156b7c
+    .bss start:0x0216ba5c end:0x0216bbc0
+
+src/ov001/town/player/TownPlayerActionUtil.cpp:
+    complete
+    .text start:0x021430ec end:0x02143c98
+    .rodata start:0x021542c0 end:0x021542d4
+    .bss start:0x0216bbc0 end:0x0216bbc4
+
+src/ov001/town/main/TownSystem.cpp:
+    complete
+    .text start:0x02135b8c end:0x021362b8
+    .bss start:0x02163d2c end:0x02164560
+
+src/ov001/town/character/TownCharacterMove.cpp:
+    complete
+    .text start:0x02140588 end:0x02140a38
+
+src/ov001/town/player/TownActionRura.cpp:
+    complete
+    .text start:0x021362b8 end:0x0213653c
+    .data start:0x02156430 end:0x02156448
+
+src/ov001/town/player/TownActionWalk.cpp:
+    complete
+    .text start:0x0213653c end:0x02136720
+    .data start:0x02156448 end:0x02156460
+
+src/ov001/town/player/TownActionKaifuku.cpp:
+    complete
+    .text start:0x02136720 end:0x021367bc
+    .data start:0x02156460 end:0x02156478
+
+src/ov001/town/player/TownActionGimmick.cpp:
+    complete
+    .text start:0x021367bc end:0x02136800
+    .data start:0x02156478 end:0x02156490
+
+src/ov001/town/player/gimmick/TownGimmickBase.cpp:
+    complete
+    .text start:0x02136800 end:0x02136c0c
+    .data start:0x02156490 end:0x021564ac
+
+src/ov001/town/player/gimmick/TownGimmickTrap.cpp:
+    complete
+    .text start:0x02136c0c end:0x02136c34
+    .data start:0x021564ac end:0x021564c8
+
+src/ov001/town/TownMoveReserve.cpp:
+    complete
+    .text start:0x02140a38 end:0x02140ac8
+    .init start:0x0215478c end:0x021547a8
+    .ctor start:0x02155b90 end:0x02155b94
+    .bss start:0x0216b85c end:0x0216b89c
+src/ov001/script/ScriptCommandTown.cpp:
+    complete
+    .text start:0x021511c8 end:0x02152150
+    .init start:0x021554b0 end:0x021557a4
+    .ctor start:0x02155be4 end:0x02155be8
+    .data start:0x02157a4c end:0x02157c4c
+    .bss start:0x0217229c end:0x02172450
+
+src/ov001/script/ScriptCharaCommand.cpp:
+    complete
+    .text start:0x02152150 end:0x02153d50
+    .init start:0x021557a4 end:0x02155adc
+    .ctor start:0x02155be8 end:0x02155bec
+    .data start:0x02157c4c end:0x02157e8c
+    .bss start:0x02172450 end:0x021725dc
+
+src/ov001/script/ScriptContestCommand.cpp:
+    complete
+    .text start:0x02153d50 end:0x0215428c
+    .init start:0x02155adc end:0x02155b64
+    .ctor start:0x02155bec end:0x02155bf0
+    .data start:0x02157e8c end:0x02157eec
+    .bss start:0x021725dc end:0x02172634
+
+src/ov001/town/TownContestManager.cpp:
+    complete
+    .text start:0x02143c98 end:0x02144a74
+    .bss start:0x0216bbc4 end:0x0216bbd8
+
+src/ov001/town/player/TownDamageFloor.cpp:
+    complete
+    .text start:0x02144a74 end:0x02144d90
+    .init start:0x02154910 end:0x02154934
+    .ctor start:0x02155ba4 end:0x02155ba8
+    .data start:0x02156b7c end:0x02156ba8
+    .bss start:0x0216bbd8 end:0x0216bc18
+
+src/ov001/town/player/TownPlayerActionCheck.cpp:
+    complete
+    .text start:0x02144d90 end:0x02145388
+    .rodata start:0x021542d4 end:0x021542e4
+    .bss start:0x0216bc18 end:0x0216bc1c
+
+src/ov001/town/player/TownActionBase.cpp:
+    complete
+    .text start:0x02145388 end:0x021453a0
+    .bss start:0x0216bc1c end:0x0216bc24
+
+src/ov001/town/player/TownActionKaidan.cpp:
+    complete
+    .text start:0x02140ac8 end:0x02141160
+    .init start:0x021547a8 end:0x021547dc
+    .ctor start:0x02155b94 end:0x02155b98
+    .data start:0x02156a78 end:0x02156a9c
+
+src/ov001/town/command/TownCommandWellLinkEffect.cpp:
+    complete
+    .text start:0x02147128 end:0x021471e0
+    .data start:0x02156c2c end:0x02156c40
+
+src/ov001/town/command/TownCommandPlayerActionEncount.cpp:
+    complete
+    .text start:0x021471e0 end:0x02147260
+    .data start:0x02156c40 end:0x02156c54
+
+src/ov001/town/player/gimmick/TownGimmickIceKanb.cpp:
+    complete
+    .text start:0x02145f14 end:0x021460b4
+    .data start:0x02156bc0 end:0x02156bdc
+
+src/ov001/town/character/CharacterExecute.cpp:
+    complete
+    .text start:0x021486d4 end:0x02148a2c
+    .init start:0x02154b98 end:0x02154be0
+    .ctor start:0x02155bb0 end:0x02155bb4
+    .bss start:0x0216bf00 end:0x0216bf20
+
+src/ov001/town/character/CharacterMoveJump.cpp:
+    complete
+    .text start:0x02148a2c end:0x02148ad0
+    .data start:0x02156e9c end:0x02156ec0
+
+src/ov001/town/character/CharacterMovePassive.cpp:
+    complete
+    .text start:0x02148ad0 end:0x021490e0
+    .init start:0x02154be0 end:0x02154c00
+    .ctor start:0x02155bb4 end:0x02155bb8
+    .data start:0x02156ec0 end:0x02156ee8
+    .bss start:0x0216bf20 end:0x0216bf2c
+
+src/ov001/town/character/CharacterMoveRandom.cpp:
+    complete
+    .text start:0x021490e0 end:0x02149228
+    .data start:0x02156ee8 end:0x02156f0c
+    .bss start:0x0216bf2c end:0x0216bf30
+
+src/ov001/town/character/CharacterMoveToPoint.cpp:
+    complete
+    .text start:0x02149228 end:0x02149700
+    .init start:0x02154c00 end:0x02154c44
+    .ctor start:0x02155bb8 end:0x02155bbc
+    .data start:0x02156f0c end:0x02156f3c
+
+src/ov001/town/character/CharacterMoveWithObject.cpp:
+    complete
+    .text start:0x02149700 end:0x02149818
+    .data start:0x02156f3c end:0x02156f60
+
+src/ov001/town/character/CharacterRotEndless.cpp:
+    complete
+    .text start:0x02149818 end:0x02149878
+    .data start:0x02156f60 end:0x02156f78
+
+src/ov001/town/character/CharacterRotNormal.cpp:
+    complete
+    .text start:0x02149878 end:0x021499d4
+    .data start:0x02156f78 end:0x02156fa4
+
+src/ov001/town/character/CharacterMoveEndless.cpp:
+    complete
+    .text start:0x021499d4 end:0x02149b4c
+    .data start:0x02156fa4 end:0x02156fbc
+
+src/ov001/town/character/CharacterMoveBase.cpp:
+    complete
+    .text start:0x02149b4c end:0x02149b6c
+
+src/ov001/town/main/TownSubSystem.cpp:
+    complete
+    .text start:0x0214a978 end:0x0214b06c
+    .bss start:0x0216c320 end:0x0216cb54
+
+src/ov001/town/player/TownActionSube.cpp:
+    complete
+    .text start:0x0214b06c end:0x0214b440
+    .init start:0x02154c44 end:0x02154c68
+    .ctor start:0x02155bbc end:0x02155bc0
+    .data start:0x021570ec end:0x0215710c
+
+src/ov001/town/player/TownActionDoor.cpp:
+    complete
+    .text start:0x0214b440 end:0x0214bb28
+    .init start:0x02154c68 end:0x02154c7c
+    .ctor start:0x02155bc0 end:0x02155bc4
+    .data start:0x0215710c end:0x02157140
+    .bss start:0x0216cb54 end:0x0216cb5c
+
+src/ov001/town/player/TownActionIkada.cpp:
+    complete
+    .text start:0x0214bb28 end:0x0214bfcc
+    .data start:0x02157140 end:0x02157158
+
+src/ov001/town/player/TownActionRope.cpp:
+    complete
+    .text start:0x0214bfcc end:0x0214c66c
+    .init start:0x02154c7c end:0x02154cc0
+    .ctor start:0x02155bc4 end:0x02155bc8
+    .data start:0x02157158 end:0x02157184
+
+src/ov001/town/player/TownActionRuraFailed.cpp:
+    complete
+    .text start:0x0214c66c end:0x0214c9f4
+    .data start:0x02157184 end:0x021571a0
+    .bss start:0x0216cb5c end:0x0216cb60
+
+src/ov001/town/player/TownActionShip.cpp:
+    complete
+    .text start:0x0214c9f4 end:0x0214d490
+    .data start:0x021571a0 end:0x021571b8
+
+src/ov001/ngword/NgRegexNode.cpp:
+    complete
+    .text start:0x0214d490 end:0x0214d864
+
+src/ov001/ngword/CheckBadWord.cpp:
+    complete
+    .text start:0x0214d864 end:0x0214ddd0
+    .init start:0x02154cc0 end:0x02154cec
+    .ctor start:0x02155bc8 end:0x02155bcc
+    .bss start:0x0216cb60 end:0x0216ef80
+
+
+src/ov001/ngword/NgWordList.cpp:
+    complete
+    .text start:0x0214ddd0 end:0x0214e1a8
+    .rodata start:0x02154364 end:0x02154468
+    .init start:0x02154cec end:0x02154d18
+    .ctor start:0x02155bcc end:0x02155bd0
+    .data start:0x021571b8 end:0x021571d8
+    .bss start:0x0216ef80 end:0x0216efc4
+
+
+
+
+
+
+src/ov001/town/camera/CameraControlBase.cpp:
+    complete
+    .text start:0x02147578 end:0x02147588
+    .data start:0x02156c70 end:0x02156c88
+
+src/ov001/town/camera/ControlAngleRotation.cpp:
+    complete
+    .text start:0x02147588 end:0x0214765c
+    .data start:0x02156c88 end:0x02156ca0
+
+src/ov001/town/camera/ControlBattleCameraPlaying.cpp:
+    complete
+    .text start:0x0214765c end:0x02147834
+    .data start:0x02156ca0 end:0x02156cb8
+
+src/ov001/town/camera/ControlCameraVibration.cpp:
+    complete
+    .text start:0x02147834 end:0x02147c20
+    .rodata start:0x02154334 end:0x02154364
+    .data start:0x02156cb8 end:0x02156cd0
+
+src/ov001/town/camera/ControlChangeDistance.cpp:
+    complete
+    .text start:0x02147c20 end:0x02147cd0
+    .data start:0x02156cd0 end:0x02156ce8
+
+src/ov001/town/camera/ControlEventCameraAllScreen.cpp:
+    complete
+    .text start:0x02147cd0 end:0x02147d74
+    .data start:0x02156ce8 end:0x02156d00
+
+src/ov001/town/camera/ControlEventCameraDownScreen.cpp:
+    complete
+    .text start:0x02147d74 end:0x02147ed8
+    .data start:0x02156d00 end:0x02156d18
+
+src/ov001/town/camera/ControlEyeSettingPos.cpp:
+    complete
+    .text start:0x02147ed8 end:0x02147f64
+    .data start:0x02156d18 end:0x02156d30
+
+src/ov001/town/camera/ControlLookAtCharacter.cpp:
+    complete
+    .text start:0x02147f64 end:0x02147f90
+    .data start:0x02156d30 end:0x02156d48
+
+src/ov001/town/camera/ControlLookAtPlayer.cpp:
+    complete
+    .text start:0x02147f90 end:0x02147fb8
+    .data start:0x02156d48 end:0x02156d60
+
+src/ov001/town/camera/ControlLookAtSettingPos.cpp:
+    complete
+    .text start:0x02147fb8 end:0x02148050
+    .data start:0x02156d60 end:0x02156d78
+
+src/ov001/town/camera/ControlNormalEye.cpp:
+    complete
+    .text start:0x02148050 end:0x02148104
+    .data start:0x02156d78 end:0x02156d90
+
+src/ov001/town/character/TownCharacterDrawBase.cpp:
+    complete
+    .text start:0x02148104 end:0x02148198
+    .data start:0x02156d90 end:0x02156e28
+
+src/ov001/town/player/gimmick/TownGimmickSaint.cpp:
+    complete
+    .text start:0x02147260 end:0x02147578
+    .data start:0x02156c54 end:0x02156c70
+
+src/ov001/town/player/gimmick/TownGimmickManager.cpp:
+    complete
+    .text start:0x02145c9c end:0x02145f14
+    .bss start:0x0216bc24 end:0x0216bea0
+
+src/ov001/town/player/TownActionJump.cpp:
+    complete
+    .text start:0x02146d7c end:0x02147128
+    .init start:0x02154934 end:0x02154958
+    .ctor start:0x02155ba8 end:0x02155bac
+    .data start:0x02156c0c end:0x02156c2c
+
+src/ov001/town/player/TownActionSpa.cpp:
+    complete
+    .text start:0x021467e0 end:0x02146d7c
+    .data start:0x02156bf4 end:0x02156c0c
+
+src/ov001/town/player/TownActionFall.cpp:
+    complete
+    .text start:0x021460b4 end:0x021467e0
+    .data start:0x02156bdc end:0x02156bf4
+
+src/ov001/town/player/TownActionClimb.cpp:
+    complete
+    .text start:0x021453a0 end:0x02145c9c
+    .rodata start:0x021542e4 end:0x02154334
+    .data start:0x02156ba8 end:0x02156bc0

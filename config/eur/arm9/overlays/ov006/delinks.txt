@@ -1,0 +1,52 @@
+    .text       start:0x0212d1e0 end:0x0212e8e4 kind:code align:32
+    .init       start:0x0212e8e4 end:0x0212e8f8 kind:code align:4
+    .ctor       start:0x0212e8f8 end:0x0212e8fc kind:rodata align:4
+    .data       start:0x0212e900 end:0x0212eb40 kind:data align:32
+    .bss        start:0x0212eb40 end:0x02131440 kind:bss align:32
+
+src/ov006/ov006_entry.cpp:
+    complete
+    .text start:0x0212d1e0 end:0x0212d1e4
+
+src/ov006/book/BookCamera.cpp:
+    complete
+    .text start:0x0212d1e4 end:0x0212d2cc
+    .init start:0x0212e8e4 end:0x0212e8f8
+    .ctor start:0x0212e8f8 end:0x0212e8fc
+    .bss start:0x0212eb40 end:0x0212ebc4
+
+src/ov006/book/BookEffectGroup.cpp:
+    complete
+    .text start:0x0212d2cc end:0x0212d540
+
+src/ov006/book/BookMonsterDraw.cpp:
+    complete
+    .text start:0x0212d540 end:0x0212dda4
+    .data start:0x0212e900 end:0x0212e91c
+    .bss start:0x0212ebc4 end:0x02130944
+
+src/ov006/book/BookSystem.cpp:
+    complete
+    .text start:0x0212dda4 end:0x0212dfec
+    .data start:0x0212e91c end:0x0212e954
+    .bss start:0x02130944 end:0x02131440
+
+src/ov006/materielmenu/MaterielMenu_PICTUREBOOK_DETAIL.cpp:
+    complete
+    .text start:0x0212dfec end:0x0212e1e0
+    .data start:0x0212e954 end:0x0212e984
+
+src/ov006/materielmenu/MaterielMenu_PICTUREBOOK_ROOT.cpp:
+    complete
+    .text start:0x0212e1e0 end:0x0212e4f0
+    .data start:0x0212e984 end:0x0212ea4c
+
+src/ov006/materielmenu/MaterielMenu_DREAM_ROOT.cpp:
+    complete
+    .text start:0x0212e4f0 end:0x0212e70c
+    .data start:0x0212ea4c end:0x0212ea90
+
+src/ov006/materielmenu/MaterielMenu_DREAM_LIST.cpp:
+    complete
+    .text start:0x0212e70c end:0x0212e8e4
+    .data start:0x0212ea90 end:0x0212eb40

@@ -1,0 +1,298 @@
+    .text       start:0x0212d1e0 end:0x02134534 kind:code align:32
+    .rodata     start:0x02134534 end:0x02134550 kind:rodata align:4
+    .init       start:0x02134550 end:0x02134910 kind:code align:4
+    .ctor       start:0x02134910 end:0x0213492c kind:rodata align:4
+    .data       start:0x02134940 end:0x02134ec0 kind:data align:32
+    .bss        start:0x02134ec0 end:0x021587e0 kind:bss align:32
+
+src/ov002/ov002_entry.cpp:
+    complete
+    .text start:0x0212d1e0 end:0x0212d1e4
+
+src/ov002/curling/CurlingCollCheck.cpp:
+    complete
+    .text start:0x0212d1e4 end:0x0212df34
+    .bss start:0x02134ec0 end:0x0213515c
+
+src/ov002/curling/CurlingMain.cpp:
+    complete
+    .text start:0x0212df34 end:0x0212ed28
+    .init start:0x02134550 end:0x0213457c
+    .ctor start:0x02134910 end:0x02134914
+    .data start:0x02134940 end:0x0213494c
+    .bss start:0x0213515c end:0x0213547c
+
+src/ov002/curling/CurlingCamera.cpp:
+    complete
+    .text start:0x0212ed28 end:0x0212f138
+    .rodata start:0x02134538 end:0x0213453c
+    .init start:0x0213457c end:0x021345dc
+    .ctor start:0x02134914 end:0x02134918
+    .data start:0x0213494c end:0x0213496c
+    .bss start:0x0213547c end:0x021355d8
+
+src/ov002/curling/CurlingStage.cpp:
+    complete
+    .text start:0x0212f138 end:0x0212f4b0
+    .data start:0x0213496c end:0x0213497c
+    .bss start:0x021355d8 end:0x021360a0
+
+src/ov002/curling/CurlingSystem.cpp:
+    complete
+    .text start:0x0212f4b0 end:0x0212f648
+    .bss start:0x021360a0 end:0x021360b4
+
+src/ov002/curling/CurlingBehavior.cpp:
+    complete
+    .text start:0x0212f648 end:0x0212f664
+    .data start:0x0213497c end:0x02134994
+
+src/ov002/curling/CurlingItemAction.cpp:
+    complete
+    .text start:0x0212f664 end:0x0212f858
+    .data start:0x02134994 end:0x021349ac
+
+src/ov002/curling/CurlingMonsterAction.cpp:
+    complete
+    .text start:0x0212f858 end:0x0212fe84
+    .data start:0x021349ac end:0x021349c4
+
+src/ov002/curling/CurlingMonsterDraw.cpp:
+    complete
+    .text start:0x0212fe84 end:0x0212ffa4
+    .data start:0x021349c4 end:0x021349dc
+
+src/ov002/curling/CurlingWallAction.cpp:
+    complete
+    .text start:0x0212ffa4 end:0x02130124
+    .data start:0x021349dc end:0x021349f4
+
+src/ov002/curling/CurlingEntityCollection.cpp:
+    complete
+    .text start:0x02130124 end:0x021302cc
+
+src/ov002/curling/CurlingPhaseHold.cpp:
+    complete
+    .text start:0x021302cc end:0x02130330
+    .data start:0x021349f4 end:0x02134a08
+
+src/ov002/curling/CurlingPhaseBase.cpp:
+    complete
+    .text start:0x02130330 end:0x0213035c
+    .data start:0x02134a08 end:0x02134a1c
+
+src/ov002/curling/CurlingPhaseBasic.cpp:
+    complete
+    .text start:0x0213035c end:0x021304d0
+    .data start:0x02134a1c end:0x02134a30
+
+src/ov002/curling/CurlingPhaseJump.cpp:
+    complete
+    .text start:0x021304d0 end:0x02130604
+    .data start:0x02134a30 end:0x02134a44
+
+src/ov002/curling/CurlingPhaseShoot.cpp:
+    complete
+    .text start:0x02130604 end:0x02130668
+    .data start:0x02134a44 end:0x02134a58
+
+src/ov002/curling/CurlingPhaseShow.cpp:
+    complete
+    .text start:0x02130668 end:0x021307b0
+    .data start:0x02134a58 end:0x02134a6c
+
+src/ov002/curling/CurlingPhaseWait.cpp:
+    complete
+    .text start:0x021307b0 end:0x021307f4
+    .data start:0x02134a6c end:0x02134a80
+
+src/ov002/curling/CurlingPhaseResult.cpp:
+    complete
+    .text start:0x021307f4 end:0x02130c18
+    .data start:0x02134a80 end:0x02134a94
+
+src/ov002/curling/CurlingSlide.cpp:
+    complete
+    .text start:0x02130c18 end:0x021311b4
+    .init start:0x021345dc end:0x021345f0
+    .ctor start:0x02134918 end:0x0213491c
+    .data start:0x02134a94 end:0x02134abc
+    .bss start:0x021360b4 end:0x02136484
+
+src/ov002/curling/CurlingShoot.cpp:
+    complete
+    .text start:0x021311b4 end:0x02131a70
+    .data start:0x02134abc end:0x02134ac8
+    .bss start:0x02136484 end:0x0213668c
+
+src/ov002/curling/CurlingItem.cpp:
+    complete
+    .text start:0x02131a70 end:0x02131ac4
+    .data start:0x02134ac8 end:0x02134af4
+    .bss start:0x0213668c end:0x02136778
+
+src/ov002/curling/CurlingMonster.cpp:
+    complete
+    .text start:0x02131ac4 end:0x02131b18
+    .data start:0x02134af4 end:0x02134b24
+    .bss start:0x02136778 end:0x021368f4
+
+src/ov002/curling/CurlingCource.cpp:
+    complete
+    .text start:0x02131b18 end:0x02131b6c
+    .data start:0x02134b24 end:0x02134b50
+    .bss start:0x021368f4 end:0x02136bb0
+
+src/ov002/curling/CurlingEffectBase.cpp:
+    complete
+    .text start:0x02131b6c end:0x02131bbc
+    .data start:0x02134b50 end:0x02134b70
+
+src/ov002/curling/CurlingEffectManager.cpp:
+    complete
+    .text start:0x02131bbc end:0x02131e14
+    .bss start:0x02136bb0 end:0x021392bc
+
+src/ov002/curling/CurlingEffectSprite.cpp:
+    complete
+    .text start:0x02131e14 end:0x02131f3c
+    .data start:0x02134b78 end:0x02134ba0
+
+src/ov002/curling/CurlingEffectStorage.cpp:
+    complete
+    .text start:0x02131f3c end:0x02131fb0
+
+src/ov002/curling/CurlingLineDraw.cpp:
+    complete
+    .text start:0x02131fb0 end:0x02132168
+    .data start:0x02134ba0 end:0x02134be8
+
+src/ov002/curling/CurlingCourseState.cpp:
+    complete
+    .text start:0x02132168 end:0x0213295c
+    .rodata start:0x0213453c end:0x02134550
+    .init start:0x021345f0 end:0x02134610
+    .ctor start:0x0213491c end:0x02134920
+    .bss start:0x021392bc end:0x0213944c
+
+src/ov002/curling/CurlingEntityData.cpp:
+    complete
+    .text start:0x0213295c end:0x02132ad8
+    .data start:0x02134be8 end:0x02134bf8
+
+src/ov002/curling/CurlingStoneState.cpp:
+    complete
+    .text start:0x02132ad8 end:0x02132e60
+    .init start:0x02134610 end:0x02134630
+    .ctor start:0x02134920 end:0x02134924
+    .data start:0x02134bf8 end:0x02134c08
+    .bss start:0x0213944c end:0x02139510
+
+src/ov002/curling/CurlingStorage.cpp:
+    complete
+    .text start:0x02132e60 end:0x02133258
+    .bss start:0x02139510 end:0x021584ec
+
+src/ov002/curling/CurlingPhaseAppear.cpp:
+    complete
+    .text start:0x02133258 end:0x021332f0
+    .data start:0x02134c08 end:0x02134c1c
+
+src/ov002/curling/CurlingCliffAction.cpp:
+    complete
+    .text start:0x021332f0 end:0x02133378
+    .data start:0x02134c1c end:0x02134c34
+
+src/ov002/curling/CurlingSlingDraw.cpp:
+    complete
+    .text start:0x02133378 end:0x02133448
+    .init start:0x02134630 end:0x02134900
+    .ctor start:0x02134924 end:0x02134928
+    .data start:0x02134c34 end:0x02134c60
+    .bss start:0x021584ec end:0x02158564
+
+src/ov002/curling/CurlingStoneDraw.cpp:
+    complete
+    .text start:0x02133448 end:0x021336c8
+    .data start:0x02134c60 end:0x02134ca8
+
+src/ov002/curling/CurlingEquipAction.cpp:
+    complete
+    .text start:0x021336c8 end:0x02133714
+    .data start:0x02134ca8 end:0x02134cc0
+
+src/ov002/curling/CurlingMagicAction.cpp:
+    complete
+    .text start:0x02133714 end:0x02133768
+    .data start:0x02134cc0 end:0x02134cd8
+
+src/ov002/curling/CurlingAttachmentDraw.cpp:
+    complete
+    .text start:0x02133768 end:0x021337d4
+    .data start:0x02134cd8 end:0x02134cf0
+
+src/ov002/curling/CurlingScoreDraw.cpp:
+    complete
+    .text start:0x021337d4 end:0x02133aa0
+    .data start:0x02134cf0 end:0x02134d3c
+    .bss start:0x02158564 end:0x021586d0
+
+src/ov002/curling/CurlingStampAction.cpp:
+    complete
+    .text start:0x02133aa0 end:0x02133c88
+    .data start:0x02134d3c end:0x02134d54
+
+src/ov002/curling/CurlingLandingAction.cpp:
+    complete
+    .text start:0x02133c88 end:0x02133d94
+    .data start:0x02134d54 end:0x02134d6c
+
+src/ov002/curling/CurlingEraseAction.cpp:
+    complete
+    .text start:0x02133d94 end:0x02133ddc
+    .data start:0x02134d6c end:0x02134d84
+
+src/ov002/curling/CurlingAccelerateAction.cpp:
+    complete
+    .text start:0x02133ddc end:0x02133e54
+    .init start:0x02134900 end:0x02134910
+    .ctor start:0x02134928 end:0x0213492c
+    .data start:0x02134d84 end:0x02134da0
+
+src/ov002/curling/CurlingStoneMove.cpp:
+    complete
+    .text start:0x02133e54 end:0x02133fd4
+    .data start:0x02134da0 end:0x02134db8
+    .bss start:0x021586d0 end:0x021586d4
+
+src/ov002/curling/CurlingDefaultMove.cpp:
+    complete
+    .text start:0x02133fd4 end:0x0213405c
+    .data start:0x02134db8 end:0x02134dd0
+
+src/ov002/curling/CurlingShuttleMove.cpp:
+    complete
+    .text start:0x0213405c end:0x021341dc
+    .data start:0x02134dd0 end:0x02134de8
+
+src/ov002/curling/CurlingDssaDraw.cpp:
+    complete
+    .text start:0x021341dc end:0x02134428
+    .data start:0x02134de8 end:0x02134e30
+
+src/ov002/curling/CurlingRockLocation.cpp:
+    complete
+    .text start:0x02134428 end:0x0213447c
+    .data start:0x02134e30 end:0x02134e64
+    .bss start:0x021586d4 end:0x02158758
+
+src/ov002/curling/CurlingBakudaniwaDraw.cpp:
+    complete
+    .text start:0x0213447c end:0x021344e0
+    .data start:0x02134e64 end:0x02134e7c
+
+src/ov002/curling/CurlingPinMotion.cpp:
+    complete
+    .text start:0x021344e0 end:0x02134534
+    .data start:0x02134e7c end:0x02134ec0
+    .bss start:0x02158758 end:0x021587e0

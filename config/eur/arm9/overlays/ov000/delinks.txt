@@ -1,0 +1,357 @@
+    .text       start:0x0212d1e0 end:0x02140c94 kind:code align:32
+    .rodata     start:0x02140c94 end:0x02140cec kind:rodata align:4
+    .init       start:0x02140cec end:0x02141388 kind:code align:4
+    .ctor       start:0x02141388 end:0x021413d4 kind:rodata align:4
+    .data       start:0x021413e0 end:0x021421e0 kind:data align:32
+    .bss        start:0x021421e0 end:0x02169460 kind:bss align:32
+
+src/ov000/btl/BattleEffectStorage.cpp:
+    complete
+    .text start:0x0212de90 end:0x0212df34
+
+src/ov000/btl/BattleEffectGroup.cpp:
+    complete
+    .text start:0x0212d8e8 end:0x0212dbb8
+
+src/ov000/btl/BattleStage.cpp:
+    complete
+    .text start:0x0212ef3c end:0x0212f1b8
+    .data start:0x02141430 end:0x02141458
+    .bss start:0x0214701c end:0x0214799c
+
+src/ov000/btl/BattleArray.cpp:
+    complete
+    .text start:0x0213c634 end:0x0213cfec
+
+src/ov000/btl/BattleCamera.cpp:
+    complete
+    .text start:0x0212d1e4 end:0x0212d798
+    .init start:0x02140cec end:0x02140d20
+    .ctor start:0x02141388 end:0x0214138c
+    .data start:0x021413e0 end:0x021413f8
+    .bss start:0x021421e0 end:0x02142eb4
+
+src/ov000/btl/BattleCameraHoming.cpp:
+    complete
+    .text start:0x0212d798 end:0x0212d8e8
+
+src/ov000/ov000_entry.cpp:
+    complete
+    .text start:0x0212d1e0 end:0x0212d1e4
+
+src/ov000/btl/BattleEffectManager.cpp:
+    complete
+    .text start:0x0212dbb8 end:0x0212de90
+    .bss start:0x02142eb4 end:0x02147014
+
+src/ov000/btl/BattleEffectUnit.cpp:
+    complete
+    .text start:0x0212df34 end:0x0212ef3c
+    .data start:0x021413f8 end:0x02141430
+    .bss start:0x02147014 end:0x0214701c
+
+src/ov000/btl/BattleMonster.cpp:
+    complete
+    .text start:0x0213cfec end:0x0213d7cc
+    .data start:0x02141c08 end:0x02141cfc
+    .bss start:0x02159b64 end:0x02159be4
+
+src/ov000/btl/BattleRoundSetup.cpp:
+    complete
+    .text start:0x021402c0 end:0x02140398
+    .data start:0x02142088 end:0x021420c8
+
+src/ov000/btl/BattleTaskMonsterEscape.cpp:
+    complete
+    .text start:0x0213e400 end:0x0213e4e0
+    .init start:0x021411e4 end:0x02141238
+    .ctor start:0x021413c4 end:0x021413c8
+    .data start:0x02141d94 end:0x02141de0
+    .bss start:0x0215ba24 end:0x0215bacc
+
+src/ov000/btl/BattleTaskMonsterDisappear.cpp:
+    complete
+    .text start:0x0213e4e0 end:0x0213e638
+    .init start:0x02141238 end:0x0214128c
+    .ctor start:0x021413c8 end:0x021413cc
+    .data start:0x02141de0 end:0x02141e2c
+    .bss start:0x0215bacc end:0x0215bb7c
+
+src/ov000/btl/BattleTaskStealItem.cpp:
+    complete
+    .text start:0x0213e638 end:0x0213e83c
+    .data start:0x02141e2c end:0x02141e90
+
+src/ov000/btl/BattleRoundEnd.cpp:
+    complete
+    .text start:0x0213e83c end:0x0213eaf0
+    .data start:0x02141e90 end:0x02141f28
+
+src/ov000/btl/BattleRoundExecute.cpp:
+    complete
+    .text start:0x0213eaf0 end:0x0213ed90
+    .data start:0x02141f28 end:0x02141f68
+
+src/ov000/btl/BattleRoundStart.cpp:
+    complete
+    .text start:0x0213ed90 end:0x0213ef68
+    .data start:0x02141f68 end:0x02141fb4
+
+src/ov000/btl/BattleRound.cpp:
+    complete
+    .text start:0x0213ef68 end:0x0213f05c
+    .data start:0x02141fb4 end:0x02141fcc
+
+src/ov000/btl/BattleTaskSleep.cpp:
+    complete
+    .text start:0x0213f05c end:0x0213f1a0
+    .data start:0x02141fcc end:0x02142018
+
+src/ov000/btl/BattleStartTask.cpp:
+    complete
+    .text start:0x0213e154 end:0x0213e1bc
+    .data start:0x02141d64 end:0x02141d7c
+
+src/ov000/btl/BattleFinishTask.cpp:
+    complete
+    .text start:0x0213e1bc end:0x0213e400
+    .data start:0x02141d7c end:0x02141d94
+
+src/ov000/btl/BattleTaskDefeatMonster.cpp:
+    complete
+    .text start:0x0213350c end:0x021336a8
+    .data start:0x02141868 end:0x021418b4
+
+src/ov000/btl/BattleTask.cpp:
+    complete
+    .text start:0x02134b20 end:0x02135034
+    .data start:0x021418b4 end:0x02141a0c
+    .bss start:0x0214ac74 end:0x0214ac7c
+
+src/ov000/btl/BattleSystem.cpp:
+    complete
+    .text start:0x0213d7cc end:0x0213daa0
+    .data start:0x02141cfc end:0x02141d38
+    .bss start:0x02159be4 end:0x0215b89c
+
+src/ov000/btl/BattleTransformManager.cpp:
+    complete
+    .text start:0x02140078 end:0x0214012c
+    .bss start:0x021683a4 end:0x021684f4
+
+src/ov000/btl/BattleHoppingNumber.cpp:
+    complete
+    .text start:0x0214012c end:0x021402c0
+    .bss start:0x021684f4 end:0x021686b4
+
+src/ov000/btl/BattleTransformAnimation.cpp:
+    complete
+    .text start:0x0213f1a0 end:0x0213f94c
+    .data start:0x02142018 end:0x0214207c
+
+src/ov000/btl/BattleMonsterDraw2.cpp:
+    complete
+    .text start:0x0213f94c end:0x0213ff20
+    .init start:0x0214128c end:0x021412a0
+    .ctor start:0x021413cc end:0x021413d0
+    .data start:0x0214207c end:0x02142088
+    .bss start:0x0215bb7c end:0x021683a4
+
+src/ov000/btl/BattleActorSynchronize.cpp:
+    complete
+    .text start:0x0213ff20 end:0x02140078
+
+src/ov000/leveldata/LevelDataBattle.cpp:
+    complete
+    .text start:0x02140398 end:0x021403c8
+
+src/ov000/leveldata/AIParam.cpp:
+    complete
+    .text start:0x021403c8 end:0x0214046c
+    .data start:0x021420c8 end:0x021420e8
+    .bss start:0x021686b4 end:0x02169240
+
+src/ov000/leveldata/MonsterSynchronize.cpp:
+    complete
+    .text start:0x0214046c end:0x021404c4
+    .data start:0x021420e8 end:0x0214211c
+    .bss start:0x02169240 end:0x021693a0
+
+src/ov000/leveldata/MonsterTransform.cpp:
+    complete
+    .text start:0x021404c4 end:0x0214051c
+    .data start:0x0214211c end:0x0214214c
+    .bss start:0x021693a0 end:0x0216940c
+
+src/ov000/btl/MonsterAnimInfo.cpp:
+    complete
+    .text start:0x0213dfa8 end:0x0213e154
+
+src/ov000/btl/BattleMonsterMask.cpp:
+    complete
+    .text start:0x0213daa0 end:0x0213dfa8
+    .init start:0x021411d0 end:0x021411e4
+    .ctor start:0x021413c0 end:0x021413c4
+    .data start:0x02141d38 end:0x02141d64
+    .bss start:0x0215b89c end:0x0215ba24
+
+src/ov000/btl/BattleSecondCheck.cpp:
+    complete
+    .text start:0x0212f1b8 end:0x02130850
+
+src/ov000/btl/BattleTaskDemolition.cpp:
+    complete
+    .text start:0x02131f88 end:0x02132038
+    .init start:0x02140d20 end:0x02140d60
+    .ctor start:0x0214138c end:0x02141390
+    .data start:0x02141458 end:0x02141488
+    .bss start:0x0214799c end:0x02147a3c
+
+src/ov000/btl/BattleTaskEncount.cpp:
+    complete
+    .text start:0x02132038 end:0x0213210c
+    .init start:0x02140d60 end:0x02140db4
+    .ctor start:0x02141390 end:0x02141394
+    .data start:0x02141488 end:0x021414d4
+    .bss start:0x02147a3c end:0x02147ae4
+
+src/ov000/btl/BattleTaskEscape.cpp:
+    complete
+    .text start:0x0213210c end:0x02132214
+    .init start:0x02140db4 end:0x02140df4
+    .ctor start:0x02141394 end:0x02141398
+    .data start:0x021414d4 end:0x02141504
+    .bss start:0x02147ae4 end:0x02147b84
+
+src/ov000/btl/BattleTaskExp.cpp:
+    complete
+    .text start:0x02132214 end:0x021322ec
+    .init start:0x02140df4 end:0x02140e48
+    .ctor start:0x02141398 end:0x0214139c
+    .data start:0x02141504 end:0x02141550
+    .bss start:0x02147b84 end:0x02147c34
+
+src/ov000/btl/BattleTaskFirstAttack.cpp:
+    complete
+    .text start:0x021322ec end:0x02132490
+    .init start:0x02140e48 end:0x02140e9c
+    .ctor start:0x0214139c end:0x021413a0
+    .data start:0x02141550 end:0x0214159c
+    .bss start:0x02147c34 end:0x02147ce0
+
+src/ov000/btl/BattleTaskGold.cpp:
+    complete
+    .text start:0x02132490 end:0x021326ec
+    .init start:0x02140e9c end:0x02140f10
+    .ctor start:0x021413a0 end:0x021413a4
+    .data start:0x0214159c end:0x02141600
+    .bss start:0x02147ce0 end:0x02147de0
+
+src/ov000/btl/BattleTaskItem.cpp:
+    complete
+    .text start:0x021326ec end:0x02132998
+    .data start:0x02141600 end:0x02141694
+
+src/ov000/btl/BattleTaskLevelup.cpp:
+    complete
+    .text start:0x02132998 end:0x02132f8c
+    .init start:0x02140f10 end:0x02140fe0
+    .ctor start:0x021413a4 end:0x021413a8
+    .data start:0x02141694 end:0x021417a4
+    .bss start:0x02147de0 end:0x02147f10
+
+src/ov000/btl/BattleTaskReorder.cpp:
+    complete
+    .text start:0x02132f8c end:0x02133278
+    .init start:0x02140fe0 end:0x0214105c
+    .ctor start:0x021413a8 end:0x021413ac
+    .data start:0x021417a4 end:0x0214181c
+    .bss start:0x02147f10 end:0x02147fd8
+
+src/ov000/btl/BattleTaskStatus.cpp:
+    complete
+    .text start:0x02133278 end:0x0213350c
+    .data start:0x0214181c end:0x02141868
+
+src/ov000/btl/BattleRoot.cpp:
+    complete
+    .text start:0x021336a8 end:0x02134b20
+    .init start:0x0214105c end:0x0214107c
+    .ctor start:0x021413ac end:0x021413b0
+    .bss start:0x02147fd8 end:0x0214ac74
+
+src/ov000/btl/BattleTaskJobLevelup.cpp:
+    complete
+    .text start:0x0213599c end:0x02135fb8
+    .init start:0x0214107c end:0x02141130
+    .ctor start:0x021413b0 end:0x021413b4
+    .data start:0x02141a0c end:0x02141b24
+    .bss start:0x0214ac9c end:0x0214ae40
+
+src/ov000/btl/AttackAutoActionParam.cpp:
+    complete
+    .text start:0x02135fb8 end:0x021367d8
+    .data start:0x02141b24 end:0x02141b54
+
+src/ov000/btl/RecoveryAutoActionParam.cpp:
+    complete
+    .text start:0x021367d8 end:0x02136ecc
+    .data start:0x02141b54 end:0x02141b84
+
+src/ov000/btl/AutoAction.cpp:
+    complete
+    .text start:0x02136ecc end:0x02138418
+    .data start:0x02141b84 end:0x02141b88
+
+src/ov000/btl/AssistAutoActionParam.cpp:
+    complete
+    .text start:0x02139e40 end:0x0213a28c
+    .init start:0x02141178 end:0x021411b0
+    .ctor start:0x021413b8 end:0x021413bc
+    .data start:0x02141bc0 end:0x02141bf0
+    .bss start:0x0214b0f4 end:0x0214b264
+
+src/ov000/btl/BattleActor.cpp:
+    complete
+    .text start:0x0213a28c end:0x0213a850
+    .init start:0x021411b0 end:0x021411d0
+    .ctor start:0x021413bc end:0x021413c0
+    .data start:0x02141bf0 end:0x02141c08
+    .bss start:0x0214b268 end:0x02159b5c
+
+src/ov000/btl/BattleActorEffect.cpp:
+    complete
+    .text start:0x0213a850 end:0x0213b6c4
+    .bss start:0x02159b5c end:0x02159b64
+
+src/ov000/btl/BattleActorAnimation.cpp:
+    complete
+    .text start:0x0213b6c4 end:0x0213c634
+
+src/ov000/btl/AutoActionParam.cpp:
+    complete
+    .text start:0x02138418 end:0x02139e40
+    .init start:0x02141130 end:0x02141178
+    .ctor start:0x021413b4 end:0x021413b8
+    .data start:0x02141b88 end:0x02141bc0
+    .bss start:0x0214ae40 end:0x0214b0f4
+
+src/ov000/script/ScriptBattleCommand.cpp:
+    complete
+    .text start:0x0214051c end:0x02140c94
+    .rodata start:0x02140cdc end:0x02140cec
+    .init start:0x021412a0 end:0x02141388
+    .ctor start:0x021413d0 end:0x021413d4
+    .data start:0x0214214c end:0x021421dc
+    .bss start:0x0216940c end:0x02169454
+
+src/ov000/btl/BattleSelectSpecialTarget.cpp:
+    complete
+    .text start:0x02135034 end:0x0213599c
+    .rodata start:0x02140ca4 end:0x02140cdc
+    .bss start:0x0214ac7c end:0x0214ac9c
+
+src/ov000/btl/BattleSelectTarget.cpp:
+    complete
+    .text start:0x02130850 end:0x02131f88
+    .rodata start:0x02140c94 end:0x02140ca4

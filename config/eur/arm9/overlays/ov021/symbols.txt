@@ -1,0 +1,2 @@
+ov021_entry kind:function(thumb,size=0x8) addr:0x02189fe0
+s_workArea kind:bss addr:0x0218a000 local

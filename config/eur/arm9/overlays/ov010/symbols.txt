@@ -1,0 +1,445 @@
+ov010_entry kind:function(thumb,size=0x2) addr:0x02177420
+_ZN22BattleMonsterNamePlate12getSingletonEv kind:function(thumb,size=0x8) addr:0x02177424
+_ZN22BattleMonsterNamePlate4initEv kind:function(thumb,size=0x30) addr:0x0217742c
+_ZN22BattleMonsterNamePlate10setMonsterEv kind:function(thumb,size=0xf4) addr:0x0217745c
+_ZN22BattleMonsterNamePlate14getMonsterDataEi kind:function(thumb,size=0xa) addr:0x02177550
+_ZN22BattleMonsterNamePlate11seekMonsterEi kind:function(thumb,size=0x48) addr:0x0217755c
+_ZN22BattleMonsterNamePlate19setMonsterParameterEii kind:function(thumb,size=0x188) addr:0x021775a4
+_ZN22BattleMonsterNamePlate14getGroupCenterEi kind:function(thumb,size=0x80) addr:0x0217772c
+_ZN22BattleMonsterNamePlate11maxPriorityEi kind:function(thumb,size=0x2c) addr:0x021777ac
+_ZN22BattleMonsterNamePlate15adjustFlyHeightEv kind:function(thumb,size=0xac) addr:0x021777d8
+_ZN22BattleMonsterNamePlate12sortPositionEv kind:function(thumb,size=0xa8) addr:0x02177884
+_ZN22BattleMonsterNamePlate12makeSortListEv kind:function(thumb,size=0x164) addr:0x0217792c
+_ZN22BattleMonsterNamePlate12changeHeightERNS_12Monster_DATAES1_ kind:function(thumb,size=0xca) addr:0x02177a90
+_ZN22BattleMonsterNamePlate10movePumpUpERNS_12Monster_DATAE kind:function(thumb,size=0x4e) addr:0x02177b5c
+_ZN22BattleMonsterNamePlate17adjustPlateCenterERNS_12Monster_DATAEb kind:function(thumb,size=0x58) addr:0x02177bac
+_ZN22BattleMonsterNamePlate14adjustPositionEsi kind:function(thumb,size=0x4a) addr:0x02177c04
+_Z22drawBattleCommandIconsiiii kind:function(thumb,size=0x38) addr:0x02177c50
+_Z25drawBattleMemberHpPercentiiiPN6status14HaveStatusInfoE kind:function(thumb,size=0x78) addr:0x02177c88
+_Z22drawBattleActiveMemberPN6status14HaveStatusInfoEii kind:function(thumb,size=0x22) addr:0x02177d00
+_Z21drawMonsterNamePlatesi kind:function(thumb,size=0x90) addr:0x02177d24
+_Z21drawBattleCommandIconiiii kind:function(thumb,size=0x12c) addr:0x02177db4
+_Z21drawBattleHelpMessageiii kind:function(thumb,size=0x20) addr:0x02177ee0
+_Z20drawBattlePageNumberiiiii kind:function(thumb,size=0xb4) addr:0x02177f00
+_Z19drawBattleItemEntryiiii kind:function(thumb,size=0x48) addr:0x02177fb4
+_Z20drawBattleActionNameiii kind:function(thumb,size=0x28) addr:0x02177ffc
+_Z27drawBattleMemberStatusPanelPN6status14HaveStatusInfoEi kind:function(thumb,size=0xdc) addr:0x02178024
+_Z26drawBattleMemberSelectListPiii kind:function(thumb,size=0x98) addr:0x02178100
+_Z30drawBattleMemberConditionMarksPN6status14HaveStatusInfoEii kind:function(thumb,size=0x94) addr:0x02178198
+_Z22drawBattleCancelButtonv kind:function(thumb,size=0x14) addr:0x0217822c
+_Z25drawBattleTopStatusWindowPN6status14HaveStatusInfoEiiii kind:function(thumb,size=0xc0) addr:0x02178240
+_Z23drawBattleActionHistoryiiii kind:function(thumb,size=0x70) addr:0x02178300
+_Z26drawBattleMemberIconInSlotiiii kind:function(thumb,size=0x78) addr:0x02178370
+_Z16drawBattleMpCostii kind:function(thumb,size=0x48) addr:0x021783e8
+_Z20drawBattleMemberIconiii kind:function(thumb,size=0x1c) addr:0x02178430
+_Z20drawBattleMemberFaceiiPN6status14HaveStatusInfoEi kind:function(thumb,size=0x24) addr:0x0217844c
+_Z30BattleDrawParts_getStatusColorRN6status14HaveStatusInfoE kind:function(thumb,size=0x28) addr:0x02178470
+_Z18drawBattleRootMenuv kind:function(thumb,size=0x10) addr:0x02178498
+_Z20drawBattleActionMenui kind:function(thumb,size=0x6e) addr:0x021784a8
+_Z20drawAttackCancelMenuv kind:function(thumb,size=0x8) addr:0x02178518
+_Z12drawItemMenuPiii kind:function(thumb,size=0x18) addr:0x02178520
+_Z20drawItemUseEquipMenuPiii kind:function(thumb,size=0x68) addr:0x02178538
+_Z22drawItemUseOnPartyMenuv kind:function(thumb,size=0xc) addr:0x021785a0
+_Z22drawItemUseOnEnemyMenuv kind:function(thumb,size=0x8) addr:0x021785ac
+_Z20drawAttackTargetMenui kind:function(thumb,size=0x8) addr:0x021785b4
+_Z13drawMagicMenuPsii kind:function(thumb,size=0xb8) addr:0x021785bc
+_Z20drawMagicOnEnemyMenuv kind:function(thumb,size=0x8) addr:0x02178674
+_Z20drawMagicOnPartyMenuv kind:function(thumb,size=0xc) addr:0x0217867c
+_Z21drawTacticsMemberMenuv kind:function(thumb,size=0xb4) addr:0x02178688
+_Z21drawTacticsSelectMenuv kind:function(thumb,size=0x108) addr:0x0217873c
+_Z17drawFormationMenuv kind:function(thumb,size=0x40) addr:0x02178844
+_Z29drawFormationChangeMemberMenui kind:function(thumb,size=0x9c) addr:0x02178884
+_Z29drawFormationChangeTargetMenuPiiii kind:function(thumb,size=0x70) addr:0x02178920
+_Z20drawFormationAllMenuPiiPaii kind:function(thumb,size=0x94) addr:0x02178990
+_Z19drawPartyHpPercentsv kind:function(thumb,size=0x40) addr:0x02178a24
+_Z21drawEnemyTargetSelecti kind:function(thumb,size=0x34) addr:0x02178a64
+_Z21drawPartyTargetSelectv kind:function(thumb,size=0x34) addr:0x02178a98
+_Z12drawItemListPiii kind:function(thumb,size=0xc0) addr:0x02178acc
+_Z23drawAttackCommandButtonv kind:function(thumb,size=0x10) addr:0x02178b8c
+_Z22drawMagicCommandHeaderv kind:function(thumb,size=0xa6) addr:0x02178b9c
+_Z21drawItemCommandHeaderv kind:function(thumb,size=0x34) addr:0x02178c44
+_Z24drawTacticsCommandButtonv kind:function(thumb,size=0x10) addr:0x02178c78
+_Z26drawFormationCommandButtonv kind:function(thumb,size=0x10) addr:0x02178c88
+_Z24drawFormationMemberIconsPii kind:function(thumb,size=0x88) addr:0x02178c98
+_Z19drawSelectedCharaHpi kind:function(thumb,size=0x5c) addr:0x02178d20
+_Z14drawMemberIconiii kind:function(thumb,size=0xac) addr:0x02178d7c
+_Z17drawBattleHistoryi kind:function(thumb,size=0xb0) addr:0x02178e28
+_ZN21BattleMenu_ACTIONMENU9menuSetupEv kind:function(thumb,size=0x7c) addr:0x02178ed8
+_ZN21BattleMenu_ACTIONMENU11menuExecuteEv kind:function(thumb,size=0x36) addr:0x02178f54
+_ZN21BattleMenu_ACTIONMENU8menuDrawEv kind:function(thumb,size=0x34) addr:0x02178f8c
+_ZN21BattleMenu_ACTIONMENU10menuUpdateEv kind:function(thumb,size=0xf4) addr:0x02178fc0
+_ZN21BattleMenu_ACTIONMENU15getUseActionNumERi kind:function(thumb,size=0x4c) addr:0x021790b4
+_ZN21BattleMenu_ACTIONMENU12selectAttackEv kind:function(thumb,size=0xbc) addr:0x02179100
+_ZN21BattleMenu_ACTIONMENU11selectMagicEv kind:function(thumb,size=0x70) addr:0x021791bc
+_ZN21BattleMenu_ACTIONMENU10selectItemEv kind:function(thumb,size=0x68) addr:0x0217922c
+_ZN21BattleMenu_ACTIONMENU13selectDefenceEv kind:function(thumb,size=0x26) addr:0x02179294
+_ZN20BattleMenu_ARRAY_ALL9menuSetupEv kind:function(thumb,size=0xf8) addr:0x021792bc
+_ZN20BattleMenu_ARRAY_ALL11menuExecuteEv kind:function(thumb,size=0x4a) addr:0x021793b4
+_ZN20BattleMenu_ARRAY_ALL8menuDrawEv kind:function(thumb,size=0x20) addr:0x02179400
+_ZN20BattleMenu_ARRAY_ALL14drawMemberListEv kind:function(thumb,size=0x4e) addr:0x02179420
+_ZN20BattleMenu_ARRAY_ALL19drawTargetSpellListEv kind:function(thumb,size=0x26) addr:0x02179470
+_ZN20BattleMenu_ARRAY_ALL10menuUpdateEv kind:function(thumb,size=0x1d4) addr:0x02179498
+_ZN20BattleMenu_ARRAY_ALL11changePartyEv kind:function(thumb,size=0x8e) addr:0x0217966c
+_ZN20BattleMenu_ARRAY_ALL16isCarriageUsableEv kind:function(thumb,size=0x34) addr:0x021796fc
+_ZN20BattleMenu_ARRAY_ALL14getMemberCountEv kind:function(thumb,size=0x1a) addr:0x02179730
+_ZN20BattleMenu_ARRAY_ALL8addOrderEi kind:function(thumb,size=0x5a) addr:0x0217974c
+_ZN20BattleMenu_ARRAY_ALL11removeOrderEv kind:function(thumb,size=0x80) addr:0x021797a8
+_ZN20BattleMenu_ARRAY_ALL11decideOrderEv kind:function(thumb,size=0x84) addr:0x02179828
+_ZN20BattleMenu_ARRAY_ALL12isOrderValidEv kind:function(thumb,size=0x6e) addr:0x021798ac
+_ZN23BattleMenu_ARRAY_CHANGE9menuSetupEv kind:function(thumb,size=0x80) addr:0x0217991c
+_ZN23BattleMenu_ARRAY_CHANGE11menuExecuteEv kind:function(thumb,size=0xdc) addr:0x0217999c
+_ZN23BattleMenu_ARRAY_CHANGE8menuDrawEv kind:function(thumb,size=0xc8) addr:0x02179a78
+_ZN23BattleMenu_ARRAY_CHANGE10menuUpdateEv kind:function(thumb,size=0xc0) addr:0x02179b40
+_ZN23BattleMenu_ARRAY_CHANGE12memberUpdateEv kind:function(thumb,size=0x8e) addr:0x02179c00
+_ZN23BattleMenu_ARRAY_CHANGE12targetUpdateEv kind:function(thumb,size=0x1fc) addr:0x02179c90
+_ZN23BattleMenu_ARRAY_CHANGE12cancelUpdateEv kind:function(thumb,size=0x44) addr:0x02179e8c
+_ZN20BattleMenu_ARRAYMENU9menuSetupEv kind:function(thumb,size=0x6c) addr:0x02179ed0
+_ZN20BattleMenu_ARRAYMENU11menuExecuteEv kind:function(thumb,size=0x16) addr:0x02179f3c
+_ZN20BattleMenu_ARRAYMENU8menuDrawEv kind:function(thumb,size=0x20) addr:0x02179f54
+_ZN20BattleMenu_ARRAYMENU12isChangelingEv kind:function(thumb,size=0x80) addr:0x02179f74
+_ZN20BattleMenu_ARRAYMENU10isBlockingEv kind:function(thumb,size=0x50) addr:0x02179ff4
+_ZN20BattleMenu_ARRAYMENU10menuUpdateEv kind:function(thumb,size=0xb0) addr:0x0217a044
+_ZN20BattleMenu_ARRAYMENU12changeUpdateEv kind:function(thumb,size=0x7c) addr:0x0217a0f4
+_ZN23BattleMenu_AttackCancel9menuSetupEv kind:function(thumb,size=0x10) addr:0x0217a170
+_ZN23BattleMenu_AttackCancel11menuExecuteEv kind:function(thumb,size=0xc) addr:0x0217a180
+_ZN23BattleMenu_AttackCancel8menuDrawEv kind:function(thumb,size=0xe) addr:0x0217a18c
+_ZN23BattleMenu_AttackCancel10menuUpdateEv kind:function(thumb,size=0x54) addr:0x0217a19c
+_ZN23BattleMenu_AttackCancel12decideAttackEv kind:function(thumb,size=0x4c) addr:0x0217a1f0
+_ZN15BattleMenu_ITEM9menuSetupEv kind:function(thumb,size=0xe0) addr:0x0217a23c
+_ZN15BattleMenu_ITEM11menuExecuteEv kind:function(thumb,size=0x94) addr:0x0217a31c
+_ZN15BattleMenu_ITEM8menuDrawEv kind:function(thumb,size=0x88) addr:0x0217a3b0
+_ZN15BattleMenu_ITEM10menuUpdateEv kind:function(thumb,size=0xe4) addr:0x0217a438
+_ZN15BattleMenu_ITEM13selectUseItemEv kind:function(thumb,size=0x17c) addr:0x0217a51c
+_ZN15BattleMenu_ITEM19isSelectEquipEnableEv kind:function(thumb,size=0x1c) addr:0x0217a698
+_ZN23BattleMenu_ITEMUSEEQUIP9menuSetupEv kind:function(thumb,size=0x5a) addr:0x0217a6b4
+_ZN23BattleMenu_ITEMUSEEQUIP11menuExecuteEv kind:function(thumb,size=0x4c) addr:0x0217a710
+_ZN23BattleMenu_ITEMUSEEQUIP8menuDrawEv kind:function(thumb,size=0x90) addr:0x0217a75c
+_ZN23BattleMenu_ITEMUSEEQUIP10menuUpdateEv kind:function(thumb,size=0x60) addr:0x0217a7ec
+_ZN23BattleMenu_ITEMUSEEQUIP12cancelUpdateEv kind:function(thumb,size=0x2c) addr:0x0217a84c
+_ZN23BattleMenu_ITEMUSEEQUIP13commandUpdateEv kind:function(thumb,size=0xac) addr:0x0217a878
+_ZN23BattleMenu_ITEMUSEEQUIP13selectUseItemEv kind:function(thumb,size=0x1ac) addr:0x0217a924
+_ZN23BattleMenu_ITEMUSEEQUIP11selectEquipEv kind:function(thumb,size=0x42) addr:0x0217aad0
+_ZN23BattleMenu_ITEMUSEEQUIP17updateEquipEnableEv kind:function(thumb,size=0x2a) addr:0x0217ab14
+_ZN24BattleMenu_ITEMUSE2ENEMY9menuSetupEv kind:function(thumb,size=0x2a) addr:0x0217ab40
+_ZN24BattleMenu_ITEMUSE2ENEMY11menuExecuteEv kind:function(thumb,size=0x14) addr:0x0217ab6c
+_ZN24BattleMenu_ITEMUSE2ENEMY8menuDrawEv kind:function(thumb,size=0xe) addr:0x0217ab80
+_ZN24BattleMenu_ITEMUSE2ENEMY10menuUpdateEv kind:function(thumb,size=0x2e) addr:0x0217ab90
+_ZN24BattleMenu_ITEMUSE2ENEMY12decideTargetEv kind:function(thumb,size=0x50) addr:0x0217abc0
+_ZN24BattleMenu_ITEMUSE2ENEMY12targetUpdateEv kind:function(thumb,size=0x26) addr:0x0217ac10
+_ZN24BattleMenu_ITEMUSE2ENEMY12cancelUpdateEv kind:function(thumb,size=0x34) addr:0x0217ac38
+_ZN24BattleMenu_ITEMUSE2ENEMY7setItemEii kind:function(thumb,size=0xc) addr:0x0217ac6c
+_ZN24BattleMenu_ITEMUSE2PARTY9menuSetupEv kind:function(thumb,size=0x8e) addr:0x0217ac78
+_ZN24BattleMenu_ITEMUSE2PARTY11menuExecuteEv kind:function(thumb,size=0x34) addr:0x0217ad08
+_ZN24BattleMenu_ITEMUSE2PARTY8menuDrawEv kind:function(thumb,size=0x18) addr:0x0217ad3c
+_ZN24BattleMenu_ITEMUSE2PARTY10menuUpdateEv kind:function(thumb,size=0xbc) addr:0x0217ad54
+_ZN24BattleMenu_ITEMUSE2PARTY12isReviveItemEi kind:function(thumb,size=0x14) addr:0x0217ae10
+_ZN15BattleMenuJudge9baseSetupEv kind:function(thumb,size=0x22) addr:0x0217ae24
+_ZN15BattleMenuJudge9turnSetupEv kind:function(thumb,size=0x30) addr:0x0217ae48
+_ZN15BattleMenuJudge12getSingletonEv kind:function(thumb,size=0x8) addr:0x0217ae78
+_ZN15BattleMenuJudge14judgeBackCharaEv kind:function(thumb,size=0x5e) addr:0x0217ae80
+_ZN15BattleMenuJudge14judgeNextCharaEv kind:function(thumb,size=0x42) addr:0x0217aee0
+_ZN15BattleMenuJudge14backActionMenuEi kind:function(thumb,size=0x28) addr:0x0217af24
+_ZN15BattleMenuJudge9setAttackEi kind:function(thumb,size=0x28) addr:0x0217af4c
+_ZN15BattleMenuJudge13setMagicEnemyEii kind:function(thumb,size=0x44) addr:0x0217af74
+_ZN15BattleMenuJudge13setMagicPartyEii kind:function(thumb,size=0x58) addr:0x0217afb8
+_ZN15BattleMenuJudge12setItemEnemyEii kind:function(thumb,size=0x46) addr:0x0217b010
+_ZN15BattleMenuJudge15setItemEnemyAllEi kind:function(thumb,size=0xc) addr:0x0217b058
+_ZN15BattleMenuJudge12setItemPartyEii kind:function(thumb,size=0x58) addr:0x0217b064
+_ZN15BattleMenuJudge15setItemPartyAllEi kind:function(thumb,size=0x24) addr:0x0217b0bc
+_ZN15BattleMenuJudge19getMonsterTouchRectEPN4menu9TOUCHRECTE kind:function(thumb,size=0x80) addr:0x0217b0e0
+_ZN15BattleMenuJudge16getLiveMonsterIDEv kind:function(thumb,size=0x38) addr:0x0217b160
+_ZN15BattleMenuJudge22judgeBattleArrayChangeEv kind:function(thumb,size=0x14) addr:0x0217b198
+_ZN15BattleMenuJudge13setNextPlayerEv kind:function(thumb,size=0x6c) addr:0x0217b1ac
+_ZN15BattleMenuJudge13setPrevPlayerEv kind:function(thumb,size=0x5c) addr:0x0217b218
+_ZN15BattleMenuJudge18isCommandingPlayerEi kind:function(thumb,size=0x52) addr:0x0217b274
+_ZN16BattleMenu_MAGIC9menuSetupEv kind:function(thumb,size=0xa6) addr:0x0217b2c8
+_ZN16BattleMenu_MAGIC17setActiveMagicPosEi kind:function(thumb,size=0x24) addr:0x0217b370
+_ZN16BattleMenu_MAGIC11menuExecuteEv kind:function(thumb,size=0x60) addr:0x0217b394
+_ZN16BattleMenu_MAGIC8menuDrawEv kind:function(thumb,size=0x44) addr:0x0217b3f4
+_ZN16BattleMenu_MAGIC10menuUpdateEv kind:function(thumb,size=0x1d4) addr:0x0217b438
+_ZN16BattleMenu_MAGIC19setMagicTargetEnemyEii kind:function(thumb,size=0xf8) addr:0x0217b60c
+_ZN16BattleMenu_MAGIC15setupActionListEv kind:function(thumb,size=0xa8) addr:0x0217b704
+_ZN16BattleMenu_MAGIC12getActionPosEi kind:function(thumb,size=0x5c) addr:0x0217b7ac
+_ZN16BattleMenu_MAGIC18setMagicTargetFreeEi kind:function(thumb,size=0x20) addr:0x0217b808
+_ZN22BattleMenu_MAGIC2ENEMY9menuSetupEv kind:function(thumb,size=0x1e) addr:0x0217b828
+_ZN22BattleMenu_MAGIC2ENEMY11menuExecuteEv kind:function(thumb,size=0xc) addr:0x0217b848
+_ZN22BattleMenu_MAGIC2ENEMY8menuDrawEv kind:function(thumb,size=0xe) addr:0x0217b854
+_ZN22BattleMenu_MAGIC2ENEMY10menuUpdateEv kind:function(thumb,size=0xc4) addr:0x0217b864
+_ZN22BattleMenu_MAGIC2PARTY9menuSetupEv kind:function(thumb,size=0x84) addr:0x0217b928
+_ZN22BattleMenu_MAGIC2PARTY11menuExecuteEv kind:function(thumb,size=0x34) addr:0x0217b9ac
+_ZN22BattleMenu_MAGIC2PARTY8menuDrawEv kind:function(thumb,size=0x12) addr:0x0217b9e0
+_ZN22BattleMenu_MAGIC2PARTY10menuUpdateEv kind:function(thumb,size=0x94) addr:0x0217b9f4
+_ZN22BattleMenu_MAGIC2PARTY13isReviveMagicEi kind:function(thumb,size=0x14) addr:0x0217ba88
+_ZN20BattleMenu_NGMESSAGE9menuSetupEv kind:function(thumb,size=0x8) addr:0x0217ba9c
+_ZN20BattleMenu_NGMESSAGE11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217baa4
+_ZN20BattleMenu_NGMESSAGE8menuDrawEv kind:function(thumb,size=0x2) addr:0x0217baa8
+_ZN20BattleMenu_NGMESSAGE10menuUpdateEv kind:function(thumb,size=0xa4) addr:0x0217baac
+_ZN23BattleMenuPlayerControl12getSingletonEv kind:function(thumb,size=0x8) addr:0x0217bb50
+_ZN23BattleMenuPlayerControl15getPlayerItemIdEv kind:function(thumb,size=0x10) addr:0x0217bb58
+_ZN23BattleMenuPlayerControl5clearEv kind:function(thumb,size=0x8a) addr:0x0217bb68
+_ZN23BattleMenuPlayerControl8allClearEv kind:function(thumb,size=0x8) addr:0x0217bbf4
+_ZN23BattleMenuPlayerControl17makePlayerHistoryEv kind:function(thumb,size=0xd6) addr:0x0217bbfc
+_ZN23BattleMenuPlayerControl18resetPlayerHistoryEi kind:function(thumb,size=0x20c) addr:0x0217bcd4
+_ZN23BattleMenuPlayerControl17setTacticsHistoryEi kind:function(thumb,size=0x5e) addr:0x0217bee0
+_ZN23BattleMenuPlayerControl16setAttackHistoryEv kind:function(thumb,size=0xf0) addr:0x0217bf40
+_ZN23BattleMenuPlayerControl17setDefenceHistoryEv kind:function(thumb,size=0x24) addr:0x0217c030
+_ZN23BattleMenuPlayerControl14setItemHistoryEv kind:function(thumb,size=0x58) addr:0x0217c054
+_ZN23BattleMenuPlayerControl15setMagicHistoryEv kind:function(thumb,size=0x8c) addr:0x0217c0ac
+_ZN23BattleMenuPlayerControl11flashStatusEi kind:function(thumb,size=0x5e) addr:0x0217c138
+_ZN23BattleMenuPlayerControl7flashHPEi kind:function(thumb,size=0x2c) addr:0x0217c198
+_ZN23BattleMenuPlayerControl7flashMPEi kind:function(thumb,size=0x2c) addr:0x0217c1c4
+_ZN23BattleMenuPlayerControl12flashHPColorEi kind:function(thumb,size=0x2c) addr:0x0217c1f0
+_ZN23BattleMenuPlayerControl14flashConditionEi kind:function(thumb,size=0x16c) addr:0x0217c21c
+_ZN23BattleMenuPlayerControl16isFlashConditionEii kind:function(thumb,size=0xca) addr:0x0217c388
+_ZN23BattleMenuPlayerControl14getTargetGroupEv kind:function(thumb,size=0x50) addr:0x0217c454
+_ZN23BattleMenuPlayerControl14setTargetGroupEi kind:function(thumb,size=0xc) addr:0x0217c4a4
+_ZN23BattleMenuPlayerControl16resetTargetGroupEv kind:function(thumb,size=0x10) addr:0x0217c4b0
+_ZN23BattleMenuPlayerControl18resetPlayerCommandEv kind:function(thumb,size=0x28) addr:0x0217c4c0
+_ZN23BattleMenuPlayerControl16setMagicPositionEi kind:function(thumb,size=0x10) addr:0x0217c4e8
+_ZN23BattleMenuPlayerControl16getMagicPositionEv kind:function(thumb,size=0xe) addr:0x0217c4f8
+_ZN23BattleMenuPlayerControl16checkSpecialFlagEi kind:function(thumb,size=0x24) addr:0x0217c508
+_ZN23BattleMenuPlayerControl13changeHistoryEv kind:function(thumb,size=0xa8) addr:0x0217c52c
+_ZN15BattleMenu_ROOT9menuSetupEv kind:function(thumb,size=0x80) addr:0x0217c5d4
+_ZN15BattleMenu_ROOT11menuExecuteEv kind:function(thumb,size=0x6a) addr:0x0217c654
+_ZN15BattleMenu_ROOT8menuDrawEv kind:function(thumb,size=0x1a) addr:0x0217c6c0
+_ZN15BattleMenu_ROOT10menuUpdateEv kind:function(thumb,size=0x1a8) addr:0x0217c6dc
+_ZN22BattleMenu_TACTICSMENU9menuSetupEv kind:function(thumb,size=0xc8) addr:0x0217c884
+_ZN22BattleMenu_TACTICSMENU11menuExecuteEv kind:function(thumb,size=0x56) addr:0x0217c94c
+_ZN22BattleMenu_TACTICSMENU8menuDrawEv kind:function(thumb,size=0x2e) addr:0x0217c9a4
+_ZN22BattleMenu_TACTICSMENU10menuUpdateEv kind:function(thumb,size=0x9e) addr:0x0217c9d4
+_ZN22BattleMenu_TACTICSMENU12memberUpdateEv kind:function(thumb,size=0x5c) addr:0x0217ca74
+_ZN22BattleMenu_TACTICSMENU13tacticsUpdateEv kind:function(thumb,size=0x74) addr:0x0217cad0
+_ZN22BattleMenu_TACTICSMENU12cancelUpdateEv kind:function(thumb,size=0x4c) addr:0x0217cb44
+_ZN22BattleMenu_TACTICSMENU12selectMemberEv kind:function(thumb,size=0x42) addr:0x0217cb90
+_ZN22BattleMenu_TACTICSMENU10setTacticsEv kind:function(thumb,size=0x94) addr:0x0217cbd4
+_ZN17BattleMenu_ATTACK9menuSetupEv kind:function(thumb,size=0xbe) addr:0x0217cc68
+_ZN17BattleMenu_ATTACK11menuExecuteEv kind:function(thumb,size=0x72) addr:0x0217cd28
+_ZN17BattleMenu_ATTACK8menuDrawEv kind:function(thumb,size=0x26) addr:0x0217cd9c
+_ZN17BattleMenu_ATTACK10menuUpdateEv kind:function(thumb,size=0x48) addr:0x0217cdc4
+_ZN17BattleMenu_ATTACK10isOneGroupEv kind:function(thumb,size=0x48) addr:0x0217ce0c
+_ZN17BattleMenu_ATTACK15selectNextGroupEi kind:function(thumb,size=0x42) addr:0x0217ce54
+_ZN17BattleMenu_ATTACK15selectPrevGroupEi kind:function(thumb,size=0x46) addr:0x0217ce98
+_ZN17BattleMenu_ATTACK12targetUpdateEv kind:function(thumb,size=0xdc) addr:0x0217cee0
+_ZN17BattleMenu_ATTACK12cancelUpdateEv kind:function(thumb,size=0x24) addr:0x0217cfbc
+_ZN15BattleMenu_TEST9menuSetupEv kind:function(thumb,size=0x10) addr:0x0217cfe0
+_ZN15BattleMenu_TEST11menuExecuteEv kind:function(thumb,size=0x28) addr:0x0217cff0
+_ZN15BattleMenu_TEST8menuDrawEv kind:function(thumb,size=0x38) addr:0x0217d018
+_ZN15BattleMenu_TEST10menuUpdateEv kind:function(thumb,size=0xc) addr:0x0217d050
+_ZN21BattleMenuSub_HISTORY9menuSetupEv kind:function(thumb,size=0x36) addr:0x0217d05c
+_ZN21BattleMenuSub_HISTORY11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217d094
+_ZN21BattleMenuSub_HISTORY8menuDrawEv kind:function(thumb,size=0x18) addr:0x0217d098
+_ZN21BattleMenuSub_HISTORY10menuUpdateEv kind:function(thumb,size=0x78) addr:0x0217d0b0
+_ZN20BattleMenu_STATUSBAR9menuSetupEv kind:function(thumb,size=0x2) addr:0x0217d128
+_ZN20BattleMenu_STATUSBAR11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217d12c
+_ZN20BattleMenu_STATUSBAR8menuDrawEv kind:function(thumb,size=0xe) addr:0x0217d130
+_ZN20BattleMenu_STATUSBAR10menuUpdateEv kind:function(thumb,size=0x2) addr:0x0217d140
+_Z17setupBattleCancelPN4menu8MenuItemE kind:function(thumb,size=0x14) addr:0x0217d144
+_Z22setupBattleFightCancelPN4menu8MenuItemE kind:function(thumb,size=0x14) addr:0x0217d158
+_Z22setupBattleMenuIcon2x2PN4menu8MenuItemEii kind:function(thumb,size=0x34) addr:0x0217d16c
+_Z19setupBattleMagic2x4PN4menu8MenuItemEi kind:function(thumb,size=0x14) addr:0x0217d1a0
+_Z21setupBattleTactics3x2PN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217d1b4
+_Z19setupBattleParty2x2PN4menu8MenuItemEi kind:function(thumb,size=0x14) addr:0x0217d1d0
+_Z23setupBattleArrayMenu2x1PN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217d1e4
+_Z27setupBattleTacticsChange5x1PN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217d200
+_Z25setupBattleArrayChange4x1PN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217d21c
+_Z27setupBattleArrayChangeTo4x1PN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217d238
+_Z22setupBattleArrayAll5x2PN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217d254
+_Z21setupBattleEnemyIconsPN4menu8MenuItemEiPNS_9TOUCHRECTEi kind:function(thumb,size=0x58) addr:0x0217d270
+_Z20setupBattleEnemyRectPN4menu8MenuItemE kind:function(thumb,size=0x2c) addr:0x0217d2c8
+_Z20setupBattlePageArrowPN4menu8MenuItemEiiii kind:function(thumb,size=0x40) addr:0x0217d2f4
+_ZN3btl18BattleActorManagerC1Ev kind:function(thumb,size=0x48) addr:0x0217d334
+_ZN3btl11BattleActorC1Ev kind:function(thumb,size=0x38) addr:0x0217d37c
+_ZN3btl11BattleActorD1Ev kind:function(thumb,size=0xc) addr:0x0217d3b4
+_ZN3btl18BattleActorManagerD1Ev kind:function(thumb,size=0x24) addr:0x0217d3c0
+_ZN3btl18BattleActorManager10initializeEv kind:function(thumb,size=0x54) addr:0x0217d3e4
+_ZN3btl18BattleActorManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0217d438
+_ZN3btl18BattleActorManager16initializeBattleEv kind:function(thumb,size=0x28) addr:0x0217d474
+_ZN3btl18BattleActorManager11selectActorEv kind:function(thumb,size=0x20) addr:0x0217d49c
+_ZN3btl18BattleActorManager17selectActorPlayerEv kind:function(thumb,size=0xf8) addr:0x0217d4bc
+_ZN3btl18BattleActorManager18selectActorMonsterEv kind:function(thumb,size=0x158) addr:0x0217d5b4
+_ZN3btl18BattleActorManager3addEPN6status15CharacterStatusE kind:function(thumb,size=0x28) addr:0x0217d70c
+_ZN3btl18BattleActorManager19selectRecoveryActorEv kind:function(thumb,size=0xdc) addr:0x0217d734
+_ZN3btl18BattleActorManager16selectVenomActorEv kind:function(thumb,size=0x1b0) addr:0x0217d810
+_ZN3btl18BattleActorManager13setActorOrderEb kind:function(thumb,size=0x18c) addr:0x0217d9c0
+_ZN3dss4swapIN3btl11BattleActorEEEvPT_S4_ kind:function(thumb,size=0x5c8) addr:0x0217db4c
+_ZN3btl18BattleActorManager14setActorActionEv kind:function(thumb,size=0x40) addr:0x0217e114
+_ZN3btl18BattleActorManager13getActorCountEv kind:function(thumb,size=0xc) addr:0x0217e154
+_ZN3btl18BattleActorManager14getBattleActorEi kind:function(thumb,size=0x10) addr:0x0217e160
+_ZN3btl18BattleActorManager16execStartOfRoundEv kind:function(thumb,size=0x11c) addr:0x0217e170
+_ZN3btl18BattleActorManager14execEndOfRoundEv kind:function(thumb,size=0x108) addr:0x0217e28c
+_ZN3dss5clampIjEET_S1_S1_S1_ kind:function(thumb,size=0x10) addr:0x0217e394 local
+_ZN3dss3maxIjEET_S1_S1_ kind:function(thumb,size=0x8) addr:0x0217e3a4 local
+_ZN3dss3minIjEET_S1_S1_ kind:function(thumb,size=0x8) addr:0x0217e3ac local
+_ZN3btl18BattleActorManager17execStartOfBattleEv kind:function(thumb,size=0x5c) addr:0x0217e3b4
+_ZN3btl18BattleActorManager15execEndOfBattleEv kind:function(thumb,size=0x60) addr:0x0217e410
+_ZN3btl18BattleActorManager16execLastOfBattleEv kind:function(thumb,size=0x4c) addr:0x0217e470
+_ZN3btl18BattleActorManager34execEndOfBattleStatusChangeReleaseEv kind:function(thumb,size=0x40) addr:0x0217e4bc
+_ZN3btl18BattleActorManager11isBattleEndEi kind:function(thumb,size=0x50) addr:0x0217e4fc
+_ZN3btl18BattleActorManager14setFirstAttackENS_11FirstAttackE kind:function(thumb,size=0xc) addr:0x0217e54c
+_ZN3btl18BattleActorManager14getFirstAttackEv kind:function(thumb,size=0xc) addr:0x0217e558
+_ZN3btl18BattleActorManager16clearFirstAttackEv kind:function(thumb,size=0xc) addr:0x0217e564
+_ZN3btl18BattleActorManager9setEscapeEb kind:function(thumb,size=0x118) addr:0x0217e570
+_ZN3btl18BattleActorManager14setEventBattleEii kind:function(thumb,size=0x10) addr:0x0217e688
+_ZN3btl18BattleActorManager15setMonsterLeaveEv kind:function(thumb,size=0x80) addr:0x0217e698
+_ZN3btl18BattleActorManager5isEndEv kind:function(thumb,size=0x4) addr:0x0217e718
+_ZN3btl18BattleActorManager7executeEv kind:function(thumb,size=0x2) addr:0x0217e71c
+_ZN3btl18BattleActorManager9terminateEv kind:function(thumb,size=0x2) addr:0x0217e720
+@3336 kind:data(any) addr:0x0217e724 local
+@3320 kind:data(any) addr:0x0217e734 local
+@3328 kind:data(any) addr:0x0217e744 local
+@3112 kind:data(any) addr:0x0217e814 local
+@3037 kind:data(any) addr:0x0217e824 local
+@2396 kind:data(any) addr:0x0217e844 local
+@2400 kind:data(any) addr:0x0217e860 local
+@2398 kind:data(any) addr:0x0217e880 local
+@1690 kind:data(any) addr:0x0217e8a0 local
+__sinit_BattleMenu.cpp kind:function(thumb,size=0x1e8) addr:0x0217e918 local
+.p__sinit_BattleMenu.cpp kind:data(word) addr:0x0217eb00 local
+menu$3004 kind:data(any) addr:0x0217f570 local
+_ZTV24BattleMenu_ITEMUSE2ENEMY kind:data(any) addr:0x0217f590
+_ZTV24BattleMenu_ITEMUSE2PARTY kind:data(any) addr:0x0217f5ac
+_ZTV16BattleMenu_MAGIC kind:data(any) addr:0x0217f5c8
+menu$1235 kind:data(any) addr:0x0217f6a8 local
+s_parts kind:data(any) addr:0x0217f6dc local
+@1254 kind:data(any) addr:0x0217f75c local
+s_PageArrow_menu kind:data(any) addr:0x0217f7a0 local
+s_FightCancel_menu kind:data(any) addr:0x0217f7b4 local
+s_EnemyRect_menu kind:data(any) addr:0x0217f7c8 local
+s_Cancel_menu kind:data(any) addr:0x0217f7dc local
+s_ArrayMenu2x1_menu kind:data(any) addr:0x0217f7f0 local
+s_MenuIcon2x2_menuB kind:data(any) addr:0x0217f80e local
+s_ArrayChange4x1_menu kind:data(any) addr:0x0217f82c local
+s_ArrayChangeTo4x1_menu kind:data(any) addr:0x0217f85e local
+s_MenuIcon2x2_menuA kind:data(any) addr:0x0217f890 local
+s_Party2x2_menu kind:data(any) addr:0x0217f8c2 local
+s_TacticsChange5x1_menu kind:data(any) addr:0x0217f8f4 local
+s_Tactics3x2_menu kind:data(any) addr:0x0217f930 local
+s_Magic2x4_menu kind:data(any) addr:0x0217f978 local
+s_ArrayAll5x2_menu kind:data(any) addr:0x0217f9d4 local
+menu$1099 kind:data(any) addr:0x0217fa44 local
+_ZN22BattleMonsterNamePlate11m_singletonE kind:bss addr:0x0217fae0
+gBattleMenu_STATUSBAR kind:bss addr:0x0217fb58
+gBattleMenu_NGMESSAGE kind:bss addr:0x0217fb74
+gBattleMenuSub_HISTORY kind:bss addr:0x0217fb9c
+gBattleMenu_TEST kind:bss addr:0x0217fbcc
+gBattleMenu_AttackCancel kind:bss addr:0x0217fc4c
+gBattleMenu_MAGIC2ENEMY kind:bss addr:0x0217fcd4
+gBattleMenu_ARRAYMENU kind:bss addr:0x0217fd60
+gBattleMenu_ROOT kind:bss addr:0x0217fe48
+gBattleMenu_ITEMUSE2PARTY kind:bss addr:0x0217ff40
+gBattleMenu_MAGIC2PARTY kind:bss addr:0x0218003c
+gBattleMenu_ITEMUSE2ENEMY kind:bss addr:0x0218013c
+gBattleMenu_ARRAY_ALL kind:bss addr:0x0218023c
+gBattleMenu_ITEMUSEEQUIP kind:bss addr:0x02180368
+gBattleMenu_ITEM kind:bss addr:0x021804c0
+gBattleMenu_ACTIONMENU kind:bss addr:0x0218061c
+gBattleMenu_ATTACK kind:bss addr:0x02180778
+gBattleMenu_MAGIC kind:bss addr:0x021808e8
+gBattleMenu_ARRAY_CHANGE kind:bss addr:0x02180a60
+gBattleMenu_TACTICSMENU kind:bss addr:0x02180c3c
+_ZN15BattleMenuJudge11m_singletonE kind:bss addr:0x02180e3c
+_ZN23BattleMenuPlayerControl11m_singletonE kind:bss addr:0x02180ec4
+s_param kind:bss addr:0x02181264 local
+_ZTV17BattleMenu_ATTACK kind:data(any) addr:0x0217f670
+_ZTV15BattleMenu_TEST kind:data(any) addr:0x0217f68c
+_ZTV23BattleMenu_ITEMUSEEQUIP kind:data(any) addr:0x0217f554
+_ZTV23BattleMenu_AttackCancel kind:data(any) addr:0x0217f51c
+_ZTV15BattleMenu_ITEM kind:data(any) addr:0x0217f538
+_ZTV20BattleMenu_NGMESSAGE kind:data(any) addr:0x0217f61c
+_ZTV21BattleMenuSub_HISTORY kind:data(any) addr:0x0217f768
+_ZTV22BattleMenu_MAGIC2ENEMY kind:data(any) addr:0x0217f5e4
+_ZTV22BattleMenu_MAGIC2PARTY kind:data(any) addr:0x0217f600
+_ZTV21BattleMenu_ACTIONMENU kind:data(any) addr:0x0217f4ac
+_ZTV20BattleMenu_ARRAY_ALL kind:data(any) addr:0x0217f4c8
+_ZTV23BattleMenu_ARRAY_CHANGE kind:data(any) addr:0x0217f4e4
+_ZTV20BattleMenu_ARRAYMENU kind:data(any) addr:0x0217f500
+_ZTV15BattleMenu_ROOT kind:data(any) addr:0x0217f638
+_ZTV22BattleMenu_TACTICSMENU kind:data(any) addr:0x0217f654
+_ZTVN3btl18BattleActorManagerE kind:data(any) addr:0x0217fac8
+_ZTV20BattleMenu_STATUSBAR kind:data(any) addr:0x0217f784
+@2525 kind:data(any) addr:0x0217e7dc local
+@2547 kind:data(any) addr:0x0217e7f8 local
+@3093 kind:data(any) addr:0x0217e8b8 local
+@3101 kind:data(any) addr:0x0217e8e8 local
+s_parts_0217f1f0 kind:data(any) addr:0x0217f1f0 local
+s_parts_0217f228 kind:data(any) addr:0x0217f228 local
+s_parts_0217f244 kind:data(any) addr:0x0217f244 local
+s_parts_0217f260 kind:data(any) addr:0x0217f260 local
+s_parts_0217f27c kind:data(any) addr:0x0217f27c local
+s_parts_0217f298 kind:data(any) addr:0x0217f298 local
+s_parts_0217f2b4 kind:data(any) addr:0x0217f2b4 local
+s_parts_0217f2de kind:data(any) addr:0x0217f2de local
+s_parts_0217f308 kind:data(any) addr:0x0217f308 local
+s_parts_0217f332 kind:data(any) addr:0x0217f332 local
+s_parts_0217f35c kind:data(any) addr:0x0217f35c local
+s_parts_0217f386 kind:data(any) addr:0x0217f386 local
+s_parts_0217f3b0 kind:data(any) addr:0x0217f3b0 local
+s_parts_0217f3da kind:data(any) addr:0x0217f3da local
+s_parts_0217f404 kind:data(any) addr:0x0217f404 local
+s_parts_0217f43c kind:data(any) addr:0x0217f43c local
+s_param kind:bss addr:0x0217fb50 local
+_ZGVbattleActorManager$3043 kind:bss addr:0x021812e4 local
+@3046 kind:bss addr:0x021812e8 local
+battleActorManager$3043 kind:bss addr:0x021812f4 local
+data_ov010_021894d0 kind:bss addr:0x021894d0
+s_parts_0217f20c kind:data(any) addr:0x0217f20c local
+s_parts_0217f474 kind:data(any) addr:0x0217f474 local
+@2533 kind:data(any) addr:0x0217e7e4 local
+@1822 kind:data(any) addr:0x0217e754 local
+@1894 kind:data(any) addr:0x0217e75c local
+@1884 kind:data(any) addr:0x0217e768 local
+@1944 kind:data(any) addr:0x0217e774 local
+@1989 kind:data(any) addr:0x0217e780 local
+@1875 kind:data(any) addr:0x0217e78c local
+@2011 kind:data(any) addr:0x0217e79c local
+@1864 kind:data(any) addr:0x0217e7ac local
+@1896 kind:data(any) addr:0x0217e7c0 local
+s_str_0217eb20 kind:data(any) addr:0x0217eb20 local
+s_str_0217eb24 kind:data(any) addr:0x0217eb24 local
+s_str_0217eb2c kind:data(any) addr:0x0217eb2c local
+s_str_0217eb34 kind:data(any) addr:0x0217eb34 local
+s_str_0217eb3c kind:data(any) addr:0x0217eb3c local
+s_str_0217eb44 kind:data(any) addr:0x0217eb44 local
+s_str_0217eb4c kind:data(any) addr:0x0217eb4c local
+s_str_0217eb54 kind:data(any) addr:0x0217eb54 local
+s_str_0217eb5c kind:data(any) addr:0x0217eb5c local
+s_parts_0217eb64 kind:data(any) addr:0x0217eb64 local
+s_parts_0217eb80 kind:data(any) addr:0x0217eb80 local
+s_parts_0217eb9c kind:data(any) addr:0x0217eb9c local
+s_parts_0217ebb8 kind:data(any) addr:0x0217ebb8 local
+s_parts_0217ebd4 kind:data(any) addr:0x0217ebd4 local
+s_parts_0217ebf0 kind:data(any) addr:0x0217ebf0 local
+s_parts_0217ec0c kind:data(any) addr:0x0217ec0c local
+s_parts_0217ec28 kind:data(any) addr:0x0217ec28 local
+s_parts_0217ec44 kind:data(any) addr:0x0217ec44 local
+s_parts_0217ec60 kind:data(any) addr:0x0217ec60 local
+s_parts_0217ec7c kind:data(any) addr:0x0217ec7c local
+s_parts_0217ec98 kind:data(any) addr:0x0217ec98 local
+s_parts_0217ecb4 kind:data(any) addr:0x0217ecb4 local
+s_parts_0217ecd0 kind:data(any) addr:0x0217ecd0 local
+s_parts_0217ecec kind:data(any) addr:0x0217ecec local
+s_parts_0217ed08 kind:data(any) addr:0x0217ed08 local
+s_parts_0217ed24 kind:data(any) addr:0x0217ed24 local
+s_parts_0217ed40 kind:data(any) addr:0x0217ed40 local
+s_parts_0217ed5c kind:data(any) addr:0x0217ed5c local
+s_parts_0217ed86 kind:data(any) addr:0x0217ed86 local
+s_parts_0217edb0 kind:data(any) addr:0x0217edb0 local
+s_parts_0217edda kind:data(any) addr:0x0217edda local
+s_parts_0217ee04 kind:data(any) addr:0x0217ee04 local
+s_parts_0217ee2e kind:data(any) addr:0x0217ee2e local
+s_parts_0217ee58 kind:data(any) addr:0x0217ee58 local
+s_parts_0217ee82 kind:data(any) addr:0x0217ee82 local
+s_parts_0217eeac kind:data(any) addr:0x0217eeac local
+s_parts_0217eed6 kind:data(any) addr:0x0217eed6 local
+s_parts_0217ef00 kind:data(any) addr:0x0217ef00 local
+s_parts_0217ef38 kind:data(any) addr:0x0217ef38 local
+s_parts_0217ef70 kind:data(any) addr:0x0217ef70 local
+s_parts_0217efa8 kind:data(any) addr:0x0217efa8 local
+s_parts_0217efe0 kind:data(any) addr:0x0217efe0 local
+s_parts_0217f028 kind:data(any) addr:0x0217f028 local
+s_parts_0217f070 kind:data(any) addr:0x0217f070 local
+s_parts_0217f0b8 kind:data(any) addr:0x0217f0b8 local
+s_parts_0217f11c kind:data(any) addr:0x0217f11c local
+@2217 kind:data(any) addr:0x0217f1e0 local
+@2218 kind:data(any) addr:0x0217f1e8 local
+@2278 kind:data(any) addr:0x0217f1ec local

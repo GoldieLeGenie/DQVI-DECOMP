@@ -1,0 +1,77 @@
+    .text       start:0x02189fe0 end:0x0218c43c kind:code align:32
+    .rodata     start:0x0218c43c end:0x0218c44c kind:rodata align:4
+    .ctor       start:0x0218c44c end:0x0218c44c kind:rodata align:4
+    .data       start:0x0218c460 end:0x0218c660 kind:data align:32
+    .bss        start:0x0218c660 end:0x0218c680 kind:bss align:32
+
+src/ov017/materielmenu/dama/MaterielMenuDamaChangeJob.cpp:
+    complete
+    .text start:0x02189fe0 end:0x0218a4dc
+    .data start:0x0218c460 end:0x0218c47c
+
+src/ov017/materielmenu/dama/MaterielMenuDamaRetireJob.cpp:
+    complete
+    .text start:0x0218a4dc end:0x0218a6f8
+    .data start:0x0218c47c end:0x0218c498
+
+src/ov017/materielmenu/dama/MaterielMenuDamaRoot.cpp:
+    complete
+    .text start:0x0218a6f8 end:0x0218a93c
+    .data start:0x0218c498 end:0x0218c4b4
+
+src/ov017/materielmenu/dama/MaterielMenuDamaSelectChara.cpp:
+    complete
+    .text start:0x0218a93c end:0x0218ab10
+    .data start:0x0218c4b4 end:0x0218c4d0
+
+src/ov017/materielmenu/dama/MaterielMenuProficiency.cpp:
+    complete
+    .text start:0x0218ab10 end:0x0218acd8
+    .data start:0x0218c4d0 end:0x0218c4ec
+
+src/ov017/materielmenu/dama/MaterielMenuJobHelp.cpp:
+    complete
+    .text start:0x0218acd8 end:0x0218af20
+    .data start:0x0218c4ec end:0x0218c508
+
+src/ov017/materielmenu/dama/MaterielMenuJobHelpSelect.cpp:
+    complete
+    .text start:0x0218af20 end:0x0218af3c
+    .data start:0x0218c508 end:0x0218c56c
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaAddPlayer.cpp:
+    complete
+    .text start:0x0218af3c end:0x0218b278
+    .rodata start:0x0218c43c end:0x0218c44c
+    .data start:0x0218c56c end:0x0218c588
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaLeaveMessage.cpp:
+    complete
+    .text start:0x0218b278 end:0x0218b728
+    .data start:0x0218c588 end:0x0218c5a4
+    .bss start:0x0218c660 end:0x0218c664
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaLeavePlayer.cpp:
+    complete
+    .text start:0x0218b728 end:0x0218b8e8
+    .data start:0x0218c5a4 end:0x0218c5c0
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaRoot.cpp:
+    complete
+    .text start:0x0218b8e8 end:0x0218bc68
+    .data start:0x0218c5c0 end:0x0218c5dc
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaRootSelect.cpp:
+    complete
+    .text start:0x0218bc68 end:0x0218bc80
+    .data start:0x0218c5dc end:0x0218c610
+
+src/ov017/materielmenu/luida/MaterielMenuLuidaStatus.cpp:
+    complete
+    .text start:0x0218bc80 end:0x0218c064
+    .data start:0x0218c610 end:0x0218c62c
+
+src/ov017/materielmenu/inn/MaterielMenuInnRoot.cpp:
+    complete
+    .text start:0x0218c064 end:0x0218c43c
+    .data start:0x0218c62c end:0x0218c648

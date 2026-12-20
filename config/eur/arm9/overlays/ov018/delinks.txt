@@ -1,0 +1,79 @@
+    .text       start:0x02189fe0 end:0x0218c200 kind:code align:32
+    .ctor       start:0x0218c200 end:0x0218c200 kind:rodata align:4
+    .data       start:0x0218c220 end:0x0218c420 kind:data align:32
+    .bss        start:0x0218c420 end:0x0218c420 kind:bss align:32
+
+src/ov018/materielmenu/bank/MaterielMenu_BANK_DRAW.cpp:
+    complete
+    .text start:0x02189fe0 end:0x0218a30c
+    .data start:0x0218c220 end:0x0218c23c
+
+src/ov018/materielmenu/bank/MaterielMenu_BANK_PUTIN.cpp:
+    complete
+    .text start:0x0218a30c end:0x0218a698
+    .data start:0x0218c23c end:0x0218c258
+
+src/ov018/materielmenu/bank/MaterielMenu_BANK_MONEYSELECT.cpp:
+    complete
+    .text start:0x0218a698 end:0x0218a6b4
+    .data start:0x0218c258 end:0x0218c2a0
+
+src/ov018/materielmenu/bank/MaterielMenu_BANK_ROOT.cpp:
+    complete
+    .text start:0x0218a6b4 end:0x0218a908
+    .data start:0x0218c2a0 end:0x0218c2bc
+
+src/ov018/materielmenu/blacksmith/MaterielMenuBlackSmithRoot.cpp:
+    complete
+    .text start:0x0218ae8c end:0x0218af60
+    .data start:0x0218c2d8 end:0x0218c2f4
+
+src/ov018/materielmenu/blacksmith/MaterielMenuBlackSmithSelectChara.cpp:
+    complete
+    .text start:0x0218af60 end:0x0218b148
+    .data start:0x0218c2f4 end:0x0218c310
+
+src/ov018/materielmenu/blacksmith/MaterielMenuBlackSmithSelectItem.cpp:
+    complete
+    .text start:0x0218b148 end:0x0218b2fc
+    .data start:0x0218c310 end:0x0218c32c
+
+src/ov018/materielmenu/changegift/MaterielMenuChangeGiftEquipCheck.cpp:
+    complete
+    .text start:0x0218b2fc end:0x0218b77c
+    .data start:0x0218c32c end:0x0218c348
+
+src/ov018/materielmenu/changegift/MaterielMenuChangeGiftRoot.cpp:
+    complete
+    .text start:0x0218b77c end:0x0218b938
+    .data start:0x0218c348 end:0x0218c364
+
+src/ov018/materielmenu/changegift/MaterielMenuChangeGiftSelectChara.cpp:
+    complete
+    .text start:0x0218b938 end:0x0218ba64
+    .data start:0x0218c364 end:0x0218c380
+
+src/ov018/materielmenu/changegift/MaterielMenuChangeGiftSelectItem.cpp:
+    complete
+    .text start:0x0218ba64 end:0x0218bc38
+    .data start:0x0218c380 end:0x0218c39c
+
+src/ov018/materielmenu/salecoin/MaterielMenuSaleCoinBuy.cpp:
+    complete
+    .text start:0x0218bc38 end:0x0218be70
+    .data start:0x0218c39c end:0x0218c3b8
+
+src/ov018/materielmenu/salecoin/MaterielMenuSaleCoinRoot.cpp:
+    complete
+    .text start:0x0218be70 end:0x0218c1e8
+    .data start:0x0218c3b8 end:0x0218c3d4
+
+src/ov018/materielmenu/salecoin/MaterielMenuSaleCoinSelect.cpp:
+    complete
+    .text start:0x0218c1e8 end:0x0218c200
+    .data start:0x0218c3d4 end:0x0218c420
+
+src/ov018/materielmenu/blacksmith/MaterielMenuBlackSmithHone.cpp:
+    complete
+    .text start:0x0218a908 end:0x0218ae8c
+    .data start:0x0218c2bc end:0x0218c2d8

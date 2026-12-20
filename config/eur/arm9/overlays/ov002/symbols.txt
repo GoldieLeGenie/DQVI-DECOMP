@@ -1,0 +1,500 @@
+ov002_entry kind:function(thumb,size=0x2) addr:0x0212d1e0
+_ZN7curling16CurlingCollCheck12getSingletonEv kind:function(thumb,size=0x28) addr:0x0212d1e4
+_ZN7curling16CurlingCollCheckC1Ev kind:function(thumb,size=0x8c) addr:0x0212d20c
+_ZN7curling16CurlingCollCheck10initializeEv kind:function(thumb,size=0x20) addr:0x0212d298
+_ZN7curling16CurlingCollCheck9dataClearEv kind:function(thumb,size=0xec) addr:0x0212d2b8
+_ZN7curling16CurlingCollCheck13setKekkaiCollEiN3dss5Fix32E kind:function(thumb,size=0x72) addr:0x0212d3a4
+_ZN7curling16CurlingCollCheck11setWallCollEiN3dss5Fix32E kind:function(thumb,size=0x72) addr:0x0212d418
+_ZN7curling16CurlingCollCheck16setCommonObjCollEiN3dss5Fix32E kind:function(thumb,size=0x80) addr:0x0212d48c
+_ZN7curling16CurlingCollCheck12setCliffCollEiN3dss5Fix32E kind:function(thumb,size=0x72) addr:0x0212d50c
+_ZN7curling16CurlingCollCheck9collCheckEv kind:function(thumb,size=0x228) addr:0x0212d580
+_ZN7curling16CurlingCollCheck11setCollDataEi kind:function(thumb,size=0x1ba) addr:0x0212d7a8
+_ZN7curling16CurlingCollCheck18initializePinCheckEv kind:function(thumb,size=0x62) addr:0x0212d964
+_ZN7curling16CurlingCollCheck15setPinMormentumEii kind:function(thumb,size=0xb8) addr:0x0212d9c8
+_ZN7curling16CurlingCollCheck28setStoneToPinMormentumVectorEiN3dss5Fix32E kind:function(thumb,size=0xc8) addr:0x0212da80
+_ZN7curling17CurlingEntityData17setMomentumScalarEN3dss5Fix32E kind:function(thumb,size=0xc) addr:0x0212db48
+_ZN7curling16CurlingCollCheck26setPinToPinMormentumVectorEiiN3dss5Fix32ES2_ kind:function(thumb,size=0x106) addr:0x0212db54
+_ZN7curling16CurlingCollCheck11allPinCheckEv kind:function(thumb,size=0x202) addr:0x0212dc5c
+_ZN7curling16CurlingCollCheck10PinHitInfo5clearEv kind:function(thumb,size=0x14) addr:0x0212de60
+_ZN7curling16CurlingCollCheck8setFloorEi kind:function(thumb,size=0x30) addr:0x0212de74
+_ZN7curling16CurlingCollCheck8setStampEi kind:function(thumb,size=0x50) addr:0x0212dea4
+_ZN7curling16CurlingCollCheck7setFallEi kind:function(thumb,size=0x38) addr:0x0212def4
+_ZN7curling16CurlingCollCheck20setNoCheckStoneToPinEv kind:function(thumb,size=0x6) addr:0x0212df2c
+_ZN7curling11CurlingMainC1Ev kind:function(thumb,size=0x5c) addr:0x0212df34
+_ZN7curling11CurlingMainD1Ev kind:function(thumb,size=0x5e) addr:0x0212df90
+_ZN7curling11CurlingMain12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212dff0
+_ZN7curling11CurlingMain10initializeEv kind:function(thumb,size=0x138) addr:0x0212e02c
+_ZN7curling11CurlingMain9terminateEv kind:function(thumb,size=0x84) addr:0x0212e164
+_ZN7curling11CurlingMain7executeEv kind:function(thumb,size=0x32) addr:0x0212e1e8
+_ZN7curling11CurlingMain4drawEv kind:function(thumb,size=0x2c) addr:0x0212e21c
+_ZN7curling11CurlingMain9initStoneEv kind:function(thumb,size=0xac) addr:0x0212e248
+_ZN7curling11CurlingMain8initWallEv kind:function(thumb,size=0x5a) addr:0x0212e2f4
+_ZN7curling11CurlingMain9initCliffEv kind:function(thumb,size=0x5a) addr:0x0212e350
+_ZN7curling11CurlingMain11initMonsterEv kind:function(thumb,size=0x294) addr:0x0212e3ac
+_ZN7curling11CurlingMain8initItemEv kind:function(thumb,size=0xc0) addr:0x0212e640
+_ZN7curling11CurlingMain11initBarrierEv kind:function(thumb,size=0xf0) addr:0x0212e700
+_ZN7curling11CurlingMain14initAttachmentEv kind:function(thumb,size=0xdc) addr:0x0212e7f0
+_ZN7curling11CurlingMain12initParticleEv kind:function(thumb,size=0x104) addr:0x0212e8cc
+_ZN7curling11CurlingMain8initJumpEv kind:function(thumb,size=0x144) addr:0x0212e9d0
+_ZN7curling11CurlingMain16getStonePositionEv kind:function(thumb,size=0xc) addr:0x0212eb14
+_ZN7curling11CurlingMain16setStonePositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x14) addr:0x0212eb20
+_ZN7curling11CurlingMain14getStoneEntityEv kind:function(thumb,size=0x14) addr:0x0212eb34
+_ZN7curling11CurlingMain12setNextPhaseEv kind:function(thumb,size=0x194) addr:0x0212eb48
+_ZN7curling11CurlingMain16setNextMainPhaseEv kind:function(thumb,size=0x4c) addr:0x0212ecdc
+_ZN7curling13CurlingCameraC1Ev kind:function(thumb,size=0x20) addr:0x0212ed28
+_ZN7curling13CurlingCameraD1Ev kind:function(thumb,size=0x2) addr:0x0212ed48
+_ZN7curling13CurlingCamera12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212ed4c
+_ZN7curling13CurlingCamera10initializeEv kind:function(thumb,size=0x104) addr:0x0212ed88
+_ZN7curling13CurlingCamera9terminateEv kind:function(thumb,size=0x2) addr:0x0212ee8c
+_ZN7curling13CurlingCamera7executeEv kind:function(thumb,size=0x64) addr:0x0212ee90
+_ZN7curling13CurlingCamera4drawEv kind:function(thumb,size=0xf4) addr:0x0212eef4
+_ZN7curling13CurlingCamera13setLinearMoveERN3dss12Fix32Vector3ES3_i kind:function(thumb,size=0x48) addr:0x0212efe8
+_ZN7curling13CurlingCamera15abortLinearMoveEv kind:function(thumb,size=0x1a) addr:0x0212f030
+_ZN7curling13CurlingCamera13setCameraFastEb kind:function(thumb,size=0x18) addr:0x0212f04c
+_ZN7curling13CurlingCamera12setEndCameraEv kind:function(thumb,size=0x74) addr:0x0212f064
+_ZN7curling13CurlingCamera13resetMoveFlagEv kind:function(thumb,size=0xe) addr:0x0212f0d8
+_ZN7curling13CurlingCamera11isEndCameraEv kind:function(thumb,size=0x50) addr:0x0212f0e8
+_ZN7curling12CurlingStageC1Ev kind:function(thumb,size=0x12) addr:0x0212f138
+_ZN7curling12CurlingStageD1Ev kind:function(thumb,size=0x12) addr:0x0212f14c
+_ZN7curling12CurlingStage12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212f160
+_ZN7curling12CurlingStage10initializeEv kind:function(thumb,size=0x9c) addr:0x0212f19c
+_ZN7curling12CurlingStage9terminateEv kind:function(thumb,size=0x1c) addr:0x0212f238
+_ZN7curling12CurlingStage7executeEv kind:function(thumb,size=0xb0) addr:0x0212f254
+_ZN7curling12CurlingStage4drawEv kind:function(thumb,size=0x10) addr:0x0212f304
+_ZN7curling12CurlingStage11addEraseUidEi kind:function(thumb,size=0x26) addr:0x0212f314
+_ZN7curling12CurlingStage18addEraseBarrierUidEi kind:function(thumb,size=0x3a) addr:0x0212f33c
+_ZN7curling12CurlingStage12getMapUidPosEi kind:function(thumb,size=0x38) addr:0x0212f378
+_ZN7curling12CurlingStage15getUidPosForAllEi kind:function(thumb,size=0xdc) addr:0x0212f3b0
+_ZN7curling12CurlingStage11getCollPolyEiP9COLL_POLY kind:function(thumb,size=0x10) addr:0x0212f48c
+_ZN7curling12CurlingStage15getFloorPolyNumEv kind:function(thumb,size=0xc) addr:0x0212f49c
+_ZN7curling13CurlingSystemC1Ev kind:function(thumb,size=0x2) addr:0x0212f4a8
+_ZN7curling13CurlingSystemD1Ev kind:function(thumb,size=0x2) addr:0x0212f4ac
+_ZN7curling13CurlingSystem12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212f4b0
+_ZN7curling13CurlingSystem10initializeEv kind:function(thumb,size=0x5c) addr:0x0212f4ec
+_ZN7curling13CurlingSystem9terminateEv kind:function(thumb,size=0x54) addr:0x0212f548
+_ZN7curling13CurlingSystem7executeEv kind:function(thumb,size=0x40) addr:0x0212f59c
+_ZN7curling13CurlingSystem4drawEv kind:function(thumb,size=0x24) addr:0x0212f5dc
+_ZN7curling13CurlingSystem14setupLevelDataEv kind:function(thumb,size=0x18) addr:0x0212f600
+_ZN7curling13CurlingSystem14setDSSASettingEv kind:function(thumb,size=0x30) addr:0x0212f618
+_ZN7curling15CurlingBehaviorC2Ev kind:function(thumb,size=0xc) addr:0x0212f648
+_ZN7curling15CurlingBehaviorD2Ev kind:function(thumb,size=0x2) addr:0x0212f654
+_ZN7curling15CurlingBehavior5setupEiPNS_17CurlingEntityDataE kind:function(thumb,size=0x2) addr:0x0212f658
+_ZN7curling15CurlingBehavior5isEndEv kind:function(thumb,size=0x4) addr:0x0212f65c
+_ZN7curling15CurlingBehavior7cleanupEv kind:function(thumb,size=0x2) addr:0x0212f660
+_ZN7curling17CurlingItemActionC1Ev kind:function(thumb,size=0x14) addr:0x0212f664
+_ZN7curling17CurlingItemActionD1Ev kind:function(thumb,size=0xc) addr:0x0212f678
+_ZN7curling17CurlingItemAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x1d4) addr:0x0212f684
+_ZN7curling20CurlingMonsterActionC1Ev kind:function(thumb,size=0x14) addr:0x0212f858
+_ZN7curling20CurlingMonsterActionD1Ev kind:function(thumb,size=0xc) addr:0x0212f86c
+_ZN7curling20CurlingMonsterAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x2f4) addr:0x0212f878
+_ZN7curling20CurlingMonsterAction18bakudaniwaReactionEv kind:function(thumb,size=0x14) addr:0x0212fb6c
+_ZN7curling20CurlingMonsterAction18pinMonsterReactionEPNS_17CurlingEntityDataEN3dss5Fix32E kind:function(thumb,size=0x2c0) addr:0x0212fb80
+_ZN7curling20CurlingMonsterAction21attackMonsterReactionEN3dss5Fix32E kind:function(thumb,size=0x28) addr:0x0212fe40
+_ZN7curling20CurlingMonsterAction20magicMonsterReactionEii kind:function(thumb,size=0x1c) addr:0x0212fe68
+_ZN7curling18CurlingMonsterDrawC1Ev kind:function(thumb,size=0x14) addr:0x0212fe84
+_ZN7curling18CurlingMonsterDrawD1Ev kind:function(thumb,size=0xc) addr:0x0212fe98
+_ZN7curling18CurlingMonsterDraw4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0xf4) addr:0x0212fea4
+_ZN7curling15CurlingDssaDraw5isEndEv kind:function(thumb,size=0xc) addr:0x0212ff98
+_ZN7curling17CurlingWallActionC1Ev kind:function(thumb,size=0x14) addr:0x0212ffa4
+_ZN7curling17CurlingWallActionD1Ev kind:function(thumb,size=0xc) addr:0x0212ffb8
+_ZN7curling17CurlingWallAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x160) addr:0x0212ffc4
+_ZN7curling13CurlingEntityC1Ev kind:function(thumb,size=0x2) addr:0x02130124
+_ZN7curling13CurlingEntityD1Ev kind:function(thumb,size=0x2) addr:0x02130128
+_ZN7curling13CurlingEntity10initializeEv kind:function(thumb,size=0xc) addr:0x0213012c
+_ZN7curling13CurlingEntity4moveEv kind:function(thumb,size=0x1a) addr:0x02130138
+_ZN7curling13CurlingEntity8reactionEv kind:function(thumb,size=0x1a) addr:0x02130154
+_ZN7curling13CurlingEntity4drawEv kind:function(thumb,size=0x1a) addr:0x02130170
+_ZN7curling13CurlingEntity7cleanupEv kind:function(thumb,size=0x34) addr:0x0213018c
+_ZN7curling23CurlingEntityCollectionC1Ev kind:function(thumb,size=0x24) addr:0x021301c0
+_ZN7curling23CurlingEntityCollectionD1Ev kind:function(thumb,size=0x18) addr:0x021301e4
+_ZN7curling23CurlingEntityCollection10initializeEv kind:function(thumb,size=0x18) addr:0x021301fc
+_ZN7curling23CurlingEntityCollection9terminateEv kind:function(thumb,size=0x20) addr:0x02130214
+_ZN7curling23CurlingEntityCollection4moveEv kind:function(thumb,size=0x20) addr:0x02130234
+_ZN7curling23CurlingEntityCollection12initCollInfoEv kind:function(thumb,size=0x20) addr:0x02130254
+_ZN7curling23CurlingEntityCollection8reactionEv kind:function(thumb,size=0x20) addr:0x02130274
+_ZN7curling23CurlingEntityCollection4drawEv kind:function(thumb,size=0x20) addr:0x02130294
+_ZN7curling23CurlingEntityCollection12createEntityEv kind:function(thumb,size=0x16) addr:0x021302b4
+_ZN7curling16CurlingPhaseHoldC1Ev kind:function(thumb,size=0x14) addr:0x021302cc
+_ZN7curling16CurlingPhaseHoldD1Ev kind:function(thumb,size=0xc) addr:0x021302e0
+_ZN7curling16CurlingPhaseHold5setupEib kind:function(thumb,size=0x18) addr:0x021302ec
+_ZN7curling16CurlingPhaseHold7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x24) addr:0x02130304
+_ZN7curling16CurlingPhaseHold5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x6) addr:0x02130328
+_ZN7curling16CurlingPhaseBaseC2Ev kind:function(thumb,size=0xc) addr:0x02130330
+_ZN7curling16CurlingPhaseBaseD2Ev kind:function(thumb,size=0x2) addr:0x0213033c
+_ZN7curling16CurlingPhaseBase5setupEib kind:function(thumb,size=0x1c) addr:0x02130340
+_ZN7curling17CurlingPhaseBasicC1Ev kind:function(thumb,size=0x14) addr:0x0213035c
+_ZN7curling17CurlingPhaseBasicD1Ev kind:function(thumb,size=0xc) addr:0x02130370
+_ZN7curling17CurlingPhaseBasic5setupEib kind:function(thumb,size=0x1e) addr:0x0213037c
+_ZN7curling17CurlingPhaseBasic7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x104) addr:0x0213039c
+_ZN7curling17CurlingPhaseBasic5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x30) addr:0x021304a0
+_ZN7curling16CurlingPhaseJumpC1Ev kind:function(thumb,size=0x14) addr:0x021304d0
+_ZN7curling16CurlingPhaseJumpD1Ev kind:function(thumb,size=0xc) addr:0x021304e4
+_ZN7curling16CurlingPhaseJump5setupEib kind:function(thumb,size=0x26) addr:0x021304f0
+_ZN7curling16CurlingPhaseJump7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x78) addr:0x02130518
+_ZN7curling16CurlingPhaseJump5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x74) addr:0x02130590
+_ZN7curling17CurlingPhaseShootC1Ev kind:function(thumb,size=0x14) addr:0x02130604
+_ZN7curling17CurlingPhaseShootD1Ev kind:function(thumb,size=0xc) addr:0x02130618
+_ZN7curling17CurlingPhaseShoot7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x12) addr:0x02130624
+_ZN7curling17CurlingPhaseShoot5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x30) addr:0x02130638
+_ZN7curling16CurlingPhaseShowC1Ev kind:function(thumb,size=0x14) addr:0x02130668
+_ZN7curling16CurlingPhaseShowD1Ev kind:function(thumb,size=0xc) addr:0x0213067c
+_ZN7curling16CurlingPhaseShow5setupEib kind:function(thumb,size=0x88) addr:0x02130688
+_ZN7curling16CurlingPhaseShow7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x74) addr:0x02130710
+_ZN7curling16CurlingPhaseShow5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x2c) addr:0x02130784
+_ZN7curling16CurlingPhaseWaitC1Ev kind:function(thumb,size=0x14) addr:0x021307b0
+_ZN7curling16CurlingPhaseWaitD1Ev kind:function(thumb,size=0xc) addr:0x021307c4
+_ZN7curling16CurlingPhaseWait5setupEib kind:function(thumb,size=0xc) addr:0x021307d0
+_ZN7curling16CurlingPhaseWait7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x8) addr:0x021307dc
+_ZN7curling16CurlingPhaseWait5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0xe) addr:0x021307e4
+_ZN7curling18CurlingPhaseResultC1Ev kind:function(thumb,size=0x1c) addr:0x021307f4
+_ZN7curling18CurlingPhaseResultD1Ev kind:function(thumb,size=0xc) addr:0x02130810
+_ZN7curling18CurlingPhaseResult5setupEib kind:function(thumb,size=0x170) addr:0x0213081c
+_ZN7curling18CurlingPhaseResult7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x1b4) addr:0x0213098c
+_ZN7curling18CurlingPhaseResult5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x48) addr:0x02130b40
+_ZN7curling18CurlingPhaseResult11calcGameEndEv kind:function(thumb,size=0x90) addr:0x02130b88
+_ZN7curling12CurlingSlideC1Ev kind:function(thumb,size=0x1e) addr:0x02130c18
+_ZN7curling12CurlingSlide12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02130c38
+_ZN7curling12CurlingSlideD1Ev kind:function(thumb,size=0x14) addr:0x02130c74
+_ZN7curling12CurlingSlide10initializeEv kind:function(thumb,size=0x64) addr:0x02130c88
+_ZN7curling12CurlingSlide9terminateEv kind:function(thumb,size=0x8) addr:0x02130cec
+_ZN7curling12CurlingSlide7executeEv kind:function(thumb,size=0xd4) addr:0x02130cf4
+_ZN7curling12CurlingSlide4drawEv kind:function(thumb,size=0x8) addr:0x02130dc8
+_ZN7curling12CurlingSlide20updateStoneDirectionEv kind:function(thumb,size=0x78) addr:0x02130dd0
+_ZN7curling12CurlingSlide19updateStoneMomentumEv kind:function(thumb,size=0x60) addr:0x02130e48
+_ZN7curling12CurlingSlide23updateSlideVelocityRateEv kind:function(thumb,size=0x44) addr:0x02130ea8
+_ZN7curling12CurlingSlide10setDisplayEb kind:function(thumb,size=0x16) addr:0x02130eec
+_ZN7curling12CurlingSlide16getTouchPositionEv kind:function(thumb,size=0x38) addr:0x02130f04
+_ZN7curling12CurlingSlide17getLeftSlideWidthEi kind:function(thumb,size=0x24) addr:0x02130f3c
+_ZN7curling12CurlingSlide18getRightSlideWidthEi kind:function(thumb,size=0x24) addr:0x02130f60
+_ZN7curling16CurlingSlideDataC1Ev kind:function(thumb,size=0x2) addr:0x02130f84
+_ZN7curling16CurlingSlideDataD1Ev kind:function(thumb,size=0x2) addr:0x02130f88
+_ZN7curling16CurlingSlideData5setupEv kind:function(thumb,size=0x12) addr:0x02130f8c
+_ZN7curling16CurlingSlideData3addEii kind:function(thumb,size=0x3c) addr:0x02130fa0
+_ZN7curling16CurlingSlideData5clearEv kind:function(thumb,size=0x1e) addr:0x02130fdc
+_ZN7curling16CurlingSlideData16isOverCountFrameEv kind:function(thumb,size=0x14) addr:0x02130ffc
+_ZN7curling16CurlingSlideData12getLeftTotalEv kind:function(thumb,size=0x1e) addr:0x02131010
+_ZN7curling16CurlingSlideData13getRightTotalEv kind:function(thumb,size=0x22) addr:0x02131030
+_ZN7curling18CurlingSlideTargetC1Ev kind:function(thumb,size=0x16) addr:0x02131054
+_ZN7curling18CurlingSlideTargetD1Ev kind:function(thumb,size=0xe) addr:0x0213106c
+_ZN7curling18CurlingSlideTarget5setupEv kind:function(thumb,size=0x4c) addr:0x0213107c
+_ZN7curling18CurlingSlideTarget7cleanupEv kind:function(thumb,size=0xc) addr:0x021310c8
+_ZN7curling18CurlingSlideTarget14updatePositionEv kind:function(thumb,size=0xcc) addr:0x021310d4
+_ZN7curling18CurlingSlideTarget4drawEv kind:function(thumb,size=0x12) addr:0x021311a0
+_ZN7curling12CurlingShoot12getSingletonEv kind:function(thumb,size=0x3c) addr:0x021311b4
+_ZN7curling12CurlingShootD1Ev kind:function(thumb,size=0x2a) addr:0x021311f0
+_ZN7curling12CurlingShootC1Ev kind:function(thumb,size=0x21c) addr:0x0213121c
+_ZN7curling12CurlingShoot10initializeEv kind:function(thumb,size=0xc8) addr:0x02131438
+_ZN7curling12CurlingShoot9terminateEv kind:function(thumb,size=0xc) addr:0x02131500
+_ZN7curling12CurlingShoot7executeEv kind:function(thumb,size=0x21c) addr:0x0213150c
+_ZN7curling12CurlingShoot4drawEv kind:function(thumb,size=0xee) addr:0x02131728
+_ZN7curling12CurlingShoot19updateSlidePositionEv kind:function(thumb,size=0x256) addr:0x02131818
+_ZN3dq65level11CurlingItem5setupEv kind:function(thumb,size=0x54) addr:0x02131a70
+_ZN3dq65level14CurlingMonster5setupEv kind:function(thumb,size=0x54) addr:0x02131ac4
+_ZN3dq65level13CurlingCource5setupEv kind:function(thumb,size=0x54) addr:0x02131b18
+_ZN7curling17CurlingEffectBaseC2Ev kind:function(thumb,size=0x1c) addr:0x02131b6c
+_ZN7curling17CurlingEffectBaseD2Ev kind:function(thumb,size=0x2) addr:0x02131b88
+_ZN7curling17CurlingEffectBase5setupEi kind:function(thumb,size=0x8) addr:0x02131b8c
+_ZN7curling17CurlingEffectBase7cleanupEv kind:function(thumb,size=0x6) addr:0x02131b94
+_ZN7curling17CurlingEffectBase7executeEv kind:function(thumb,size=0x2) addr:0x02131b9c
+_ZN7curling17CurlingEffectBase11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0xc) addr:0x02131ba0
+_ZN7curling17CurlingEffectBase8isFinishEv kind:function(thumb,size=0xe) addr:0x02131bac
+_ZN7curling20CurlingEffectManagerC1Ev kind:function(thumb,size=0x16) addr:0x02131bbc
+_ZN7curling20CurlingEffectManagerD1Ev kind:function(thumb,size=0x18) addr:0x02131bd4
+_ZN7curling20CurlingEffectManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02131bec
+_ZN7curling20CurlingEffectManager10initializeEv kind:function(thumb,size=0x20) addr:0x02131c28
+_ZN7curling20CurlingEffectManager9terminateEv kind:function(thumb,size=0x38) addr:0x02131c48
+_ZN7curling20CurlingEffectManager5setupEiN3dss12Fix32Vector3Eb kind:function(thumb,size=0x84) addr:0x02131c80
+_ZN7curling20CurlingEffectManager7cleanupEi kind:function(thumb,size=0x38) addr:0x02131d04
+_ZN7curling20CurlingEffectManager4drawEv kind:function(thumb,size=0x74) addr:0x02131d3c
+_ZN7curling20CurlingEffectManager7executeEv kind:function(thumb,size=0x44) addr:0x02131db0
+_ZN7curling20CurlingEffectManager8isFinishEi kind:function(thumb,size=0x20) addr:0x02131df4
+_ZN7curling19CurlingEffectSpriteC1Ev kind:function(thumb,size=0x1c) addr:0x02131e14
+_ZN7curling19CurlingEffectSpriteD1Ev kind:function(thumb,size=0x14) addr:0x02131e30
+_ZN7curling19CurlingEffectSprite5setupEi kind:function(thumb,size=0x1c) addr:0x02131e44
+_ZN7curling19CurlingEffectSprite11setResourceEPv kind:function(thumb,size=0x1c) addr:0x02131e60
+_ZN7curling19CurlingEffectSprite7executeEv kind:function(thumb,size=0x2) addr:0x02131e7c
+_ZN7curling19CurlingEffectSprite4drawEv kind:function(thumb,size=0x68) addr:0x02131e80
+_ZN7curling19CurlingEffectSprite7cleanupEv kind:function(thumb,size=0x16) addr:0x02131ee8
+_ZN7curling19CurlingEffectSprite11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x1a) addr:0x02131f00
+_ZN7curling19CurlingEffectSprite8isFinishEv kind:function(thumb,size=0x16) addr:0x02131f1c
+_ZN7curling19CurlingEffectSprite7setLoopEb kind:function(thumb,size=0x6) addr:0x02131f34
+_ZN7curling20CurlingEffectStorageC1Ev kind:function(thumb,size=0x24) addr:0x02131f3c
+_ZN7curling20CurlingEffectStorageD1Ev kind:function(thumb,size=0x18) addr:0x02131f60
+_ZN7curling20CurlingEffectStorage10initializeEv kind:function(thumb,size=0x10) addr:0x02131f78
+_ZN7curling20CurlingEffectStorage9terminateEv kind:function(thumb,size=0x2) addr:0x02131f88
+_ZN7curling20CurlingEffectStorage12getContainerEi kind:function(thumb,size=0x22) addr:0x02131f8c
+_ZN7curling8LineDraw4drawEv kind:function(thumb,size=0xa8) addr:0x02131fb0
+_ZN7curling15CurlingLineDraw5setupEv kind:function(thumb,size=0x2a) addr:0x02132058
+_ZN7curling15CurlingLineDraw8setPointERN3dss12Fix32Vector3ES3_ kind:function(thumb,size=0xd8) addr:0x02132084
+_ZN7curling15CurlingLineDraw4drawEv kind:function(thumb,size=0xa) addr:0x0213215c
+_ZN7curling18CurlingCourseStateC1Ev kind:function(thumb,size=0x118) addr:0x02132168
+_ZN7curling18CurlingCourseStateD1Ev kind:function(thumb,size=0x2) addr:0x02132280
+_ZN7curling18CurlingCourseState5setupEi kind:function(thumb,size=0xd4) addr:0x02132284
+_ZN7curling18CurlingCourseState17initCourseSettingEv kind:function(thumb,size=0x2e0) addr:0x02132358
+_ZN7curling18CurlingCourseState13getCourseTypeEv kind:function(thumb,size=0x3c) addr:0x02132638
+_ZN7curling18CurlingCourseState16getNeedBustCountEv kind:function(thumb,size=0x34) addr:0x02132674
+_ZN7curling18CurlingCourseState8addScoreEi kind:function(thumb,size=0x10) addr:0x021326a8
+_ZN7curling18CurlingCourseState8setScoreEi kind:function(thumb,size=0x1c) addr:0x021326b8
+_ZN7curling18CurlingCourseState15calcCircleScoreERN3dss12Fix32Vector3E kind:function(thumb,size=0x58) addr:0x021326d4
+_ZN7curling18CurlingCourseState13calcJumpScoreERN3dss12Fix32Vector3E kind:function(thumb,size=0x1e) addr:0x0213272c
+_ZN7curling18CurlingCourseState20getHighScorePositionEi kind:function(thumb,size=0x26) addr:0x0213274c
+_ZN7curling18CurlingCourseState13isJumpSuccessERN3dss12Fix32Vector3E kind:function(thumb,size=0x10) addr:0x02132774
+_ZN7curling18CurlingCourseState12shuffleParamERNS0_11CourseParamEPi kind:function(thumb,size=0xb8) addr:0x02132784
+_ZN7curling18CurlingCourseState19getCourseParaFromIdEi kind:function(thumb,size=0x2e) addr:0x0213283c
+_ZN7curling18CurlingCourseState15isCameraEndMoveEv kind:function(thumb,size=0x3c) addr:0x0213286c
+_ZN7curling18CurlingCourseState17getStopCameraPosZEv kind:function(thumb,size=0x40) addr:0x021328a8
+_ZN7curling18CurlingCourseState21getStopCameraDistanceEv kind:function(thumb,size=0x40) addr:0x021328e8
+_ZN7curling18CurlingCourseState18getStopCameraFrameEv kind:function(thumb,size=0x34) addr:0x02132928
+_ZN7curling17CurlingEntityDataC2Ev kind:function(thumb,size=0x3c) addr:0x0213295c
+_ZN7curling17CurlingEntityDataC1Ev kind:function(thumb,size=0x3c) addr:0x02132998
+_ZN7curling17CurlingEntityDataD1Ev kind:function(thumb,size=0x2) addr:0x021329d4
+_ZN7curling17CurlingEntityDataD2Ev kind:function(thumb,size=0x2) addr:0x021329d8
+_ZN7curling17CurlingEntityData5setupEv kind:function(thumb,size=0x60) addr:0x021329dc
+_ZN7curling17CurlingEntityData7cleanupEv kind:function(thumb,size=0x6) addr:0x02132a3c
+_ZN7curling17CurlingEntityData11getVelocityEv kind:function(thumb,size=0x10) addr:0x02132a44
+_ZN7curling17CurlingEntityData8slowDownEv kind:function(thumb,size=0x22) addr:0x02132a54
+_ZN7curling17CurlingEntityData9slowDown2Ev kind:function(thumb,size=0x2c) addr:0x02132a78
+_ZN7curling17CurlingEntityData17setMomentumVectorERN3dss12Fix32Vector3E kind:function(thumb,size=0x12) addr:0x02132aa4
+_ZN7curling17CurlingEntityData17addMomentumScalarEN3dss5Fix32E kind:function(thumb,size=0x20) addr:0x02132ab8
+_ZN7curling17CurlingStoneStateC1Ev kind:function(thumb,size=0x5c) addr:0x02132ad8
+_ZN7curling17CurlingStoneStateD1Ev kind:function(thumb,size=0xc) addr:0x02132b34
+_ZN7curling17CurlingStoneState5setupEv kind:function(thumb,size=0xb0) addr:0x02132b40
+_ZN7curling17CurlingStoneState10strayCheckEv kind:function(thumb,size=0x54) addr:0x02132bf0
+_ZN7curling17CurlingStoneState13turnDirectionEi kind:function(thumb,size=0xa0) addr:0x02132c44
+_ZN7curling17CurlingStoneState16setFirstMomentumERN3dss12Fix32Vector3E kind:function(thumb,size=0x5c) addr:0x02132ce4
+_ZN7curling17CurlingStoneState17setMomentumScalarEN3dss5Fix32E kind:function(thumb,size=0x72) addr:0x02132d40
+_ZN7curling17CurlingStoneState12addMagicTypeEi kind:function(thumb,size=0x36) addr:0x02132db4
+_ZN7curling17CurlingStoneState10calcAttackEv kind:function(thumb,size=0x1a) addr:0x02132dec
+_ZN7curling17CurlingStoneState15calcEquipAttackEv kind:function(thumb,size=0x56) addr:0x02132e08
+_ZN7curling14CurlingStorageC1Ev kind:function(thumb,size=0x128) addr:0x02132e60
+_ZN7curling14CurlingStorageD1Ev kind:function(thumb,size=0x108) addr:0x02132f88
+_ZN7curling14CurlingStorage12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02133090
+_ZN7curling14CurlingStorage12getContainerEi kind:function(thumb,size=0x154) addr:0x021330cc
+_ZN7curling14CurlingStorage7getDataEi kind:function(thumb,size=0x38) addr:0x02133220
+_ZN7curling18CurlingPhaseAppearC1Ev kind:function(thumb,size=0x14) addr:0x02133258
+_ZN7curling18CurlingPhaseAppearD1Ev kind:function(thumb,size=0xc) addr:0x0213326c
+_ZN7curling18CurlingPhaseAppear5setupEib kind:function(thumb,size=0x4c) addr:0x02133278
+_ZN7curling18CurlingPhaseAppear7executeEPNS_23CurlingEntityCollectionE kind:function(thumb,size=0x1a) addr:0x021332c4
+_ZN7curling18CurlingPhaseAppear5isEndEPNS_13CurlingEntityE kind:function(thumb,size=0x10) addr:0x021332e0
+_ZN7curling18CurlingCliffActionC1Ev kind:function(thumb,size=0x14) addr:0x021332f0
+_ZN7curling18CurlingCliffActionD1Ev kind:function(thumb,size=0xc) addr:0x02133304
+_ZN7curling18CurlingCliffAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x68) addr:0x02133310
+_ZN7curling16CurlingSlingDraw5setupEv kind:function(thumb,size=0xac) addr:0x02133378
+_ZN7curling16CurlingSlingDraw7cleanupEv kind:function(thumb,size=0x16) addr:0x02133424
+_ZN7curling16CurlingSlingDraw4drawEv kind:function(thumb,size=0xc) addr:0x0213343c
+_ZN7curling16CurlingStoneDrawC1Ev kind:function(thumb,size=0x54) addr:0x02133448
+_ZN7curling16CurlingStoneDrawD1Ev kind:function(thumb,size=0x40) addr:0x0213349c
+_ZN7curling16CurlingStoneDraw5setupEiPNS_17CurlingEntityDataE kind:function(thumb,size=0x9c) addr:0x021334dc
+_ZN7curling16CurlingStoneDraw7cleanupEv kind:function(thumb,size=0x3c) addr:0x02133578
+_ZN7curling16CurlingStoneDraw4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x114) addr:0x021335b4
+_ZN7curling18CurlingEquipActionC1Ev kind:function(thumb,size=0x14) addr:0x021336c8
+_ZN7curling18CurlingEquipActionD1Ev kind:function(thumb,size=0xc) addr:0x021336dc
+_ZN7curling18CurlingEquipAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x2c) addr:0x021336e8
+_ZN7curling18CurlingMagicActionC1Ev kind:function(thumb,size=0x14) addr:0x02133714
+_ZN7curling18CurlingMagicActionD1Ev kind:function(thumb,size=0xc) addr:0x02133728
+_ZN7curling18CurlingMagicAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x34) addr:0x02133734
+_ZN7curling21CurlingAttachmentDrawC1Ev kind:function(thumb,size=0x14) addr:0x02133768
+_ZN7curling21CurlingAttachmentDrawD1Ev kind:function(thumb,size=0xc) addr:0x0213377c
+_ZN7curling21CurlingAttachmentDraw4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x4c) addr:0x02133788
+_ZN7curling16CurlingScoreDrawC1Ev kind:function(thumb,size=0x22) addr:0x021337d4
+_ZN7curling16CurlingScoreDrawD1Ev kind:function(thumb,size=0xc) addr:0x021337f8
+_ZN7curling16CurlingScoreDraw12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02133804
+_ZN7curling16CurlingScoreDraw5setupEv kind:function(thumb,size=0xa8) addr:0x02133840
+_ZN7curling16CurlingScoreDraw7cleanupEv kind:function(thumb,size=0x16) addr:0x021338e8
+_ZN7curling16CurlingScoreDraw4drawEv kind:function(thumb,size=0x22) addr:0x02133900
+_ZN7curling16CurlingScoreDraw13setBlinkStateEb kind:function(thumb,size=0x32) addr:0x02133924
+_ZN7curling16CurlingScoreDraw16updateScoreImageEv kind:function(thumb,size=0x148) addr:0x02133958
+_ZN7curling18CurlingStampActionC1Ev kind:function(thumb,size=0x14) addr:0x02133aa0
+_ZN7curling18CurlingStampActionD1Ev kind:function(thumb,size=0xc) addr:0x02133ab4
+_ZN7curling18CurlingStampAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x1c8) addr:0x02133ac0
+_ZN7curling20CurlingLandingActionC1Ev kind:function(thumb,size=0x14) addr:0x02133c88
+_ZN7curling20CurlingLandingActionD1Ev kind:function(thumb,size=0xc) addr:0x02133c9c
+_ZN7curling20CurlingLandingAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0xec) addr:0x02133ca8
+_ZN7curling18CurlingEraseActionC1Ev kind:function(thumb,size=0x14) addr:0x02133d94
+_ZN7curling18CurlingEraseActionD1Ev kind:function(thumb,size=0xc) addr:0x02133da8
+_ZN7curling18CurlingEraseAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x28) addr:0x02133db4
+_ZN7curling23CurlingAccelerateActionC1Ev kind:function(thumb,size=0x14) addr:0x02133ddc
+_ZN7curling23CurlingAccelerateActionD1Ev kind:function(thumb,size=0xc) addr:0x02133df0
+_ZN7curling23CurlingAccelerateAction4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x58) addr:0x02133dfc
+_ZN7curling16CurlingStoneMoveC1Ev kind:function(thumb,size=0x14) addr:0x02133e54
+_ZN7curling16CurlingStoneMoveD1Ev kind:function(thumb,size=0xc) addr:0x02133e68
+_ZN7curling16CurlingStoneMove4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x160) addr:0x02133e74
+_ZN7curling18CurlingDefaultMoveC1Ev kind:function(thumb,size=0x14) addr:0x02133fd4
+_ZN7curling18CurlingDefaultMoveD1Ev kind:function(thumb,size=0xc) addr:0x02133fe8
+_ZN7curling18CurlingDefaultMove4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x66) addr:0x02133ff4
+_ZN7curling18CurlingShuttleMoveC1Ev kind:function(thumb,size=0x14) addr:0x0213405c
+_ZN7curling18CurlingShuttleMoveD1Ev kind:function(thumb,size=0xc) addr:0x02134070
+_ZN7curling18CurlingShuttleMove4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x160) addr:0x0213407c
+_ZN7curling15CurlingDssaDrawC2Ev kind:function(thumb,size=0x50) addr:0x021341dc
+_ZN7curling15CurlingDssaDrawD2Ev kind:function(thumb,size=0x38) addr:0x0213422c
+_ZN7curling15CurlingDssaDraw5setupEiPNS_17CurlingEntityDataE kind:function(thumb,size=0xac) addr:0x02134264
+_ZN7curling15CurlingDssaDraw7cleanupEv kind:function(thumb,size=0x30) addr:0x02134310
+_ZN7curling15CurlingDssaDraw4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x64) addr:0x02134340
+_ZN7curling15CurlingDssaDraw4drawEPNS_17CurlingEntityDataE kind:function(thumb,size=0x5c) addr:0x021343a4
+_ZN20DSSAObjectWithCamera9setCameraEPN3dss6CameraE kind:function(arm,size=0x10) addr:0x02134400
+_ZN7curling15CurlingDssaDraw11isAvailableEv kind:function(thumb,size=0x18) addr:0x02134410
+_ZN3dq65level19CurlingRockLocation5setupEv kind:function(thumb,size=0x54) addr:0x02134428
+_ZN7curling21CurlingBakudaniwaDrawC1Ev kind:function(thumb,size=0x14) addr:0x0213447c
+_ZN7curling21CurlingBakudaniwaDrawD1Ev kind:function(thumb,size=0xc) addr:0x02134490
+_ZN7curling21CurlingBakudaniwaDraw4execEPNS_17CurlingEntityDataE kind:function(thumb,size=0x42) addr:0x0213449c
+_ZN3dq65level16CurlingPinMotion5setupEv kind:function(thumb,size=0x54) addr:0x021344e0
+CAMERA_DISTANCE kind:data(any) addr:0x02134538 local
+@564 kind:data(any) addr:0x0213453c local
+__sinit_CurlingMain.cpp kind:function(thumb,size=0x2c) addr:0x02134550 local
+__sinit_CurlingCamera.cpp kind:function(thumb,size=0x60) addr:0x0213457c local
+__sinit_CurlingSlide.cpp kind:function(thumb,size=0x14) addr:0x021345dc local
+__sinit_CurlingCourseState.cpp kind:function(thumb,size=0x20) addr:0x021345f0 local
+__sinit_CurlingStoneState.cpp kind:function(thumb,size=0x20) addr:0x02134610 local
+__sinit_CurlingSlingDraw.cpp kind:function(thumb,size=0x2d0) addr:0x02134630 local
+__sinit_CurlingAccelerateAction.cpp kind:function(thumb,size=0x10) addr:0x02134900 local
+.p__sinit_CurlingMain.cpp kind:data(word) addr:0x02134910 local
+.p__sinit_CurlingCamera.cpp kind:data(word) addr:0x02134914 local
+.p__sinit_CurlingSlide.cpp kind:data(word) addr:0x02134918 local
+.p__sinit_CurlingCourseState.cpp kind:data(word) addr:0x0213491c local
+.p__sinit_CurlingStoneState.cpp kind:data(word) addr:0x02134920 local
+.p__sinit_CurlingSlingDraw.cpp kind:data(word) addr:0x02134924 local
+.p__sinit_CurlingAccelerateAction.cpp kind:data(word) addr:0x02134928 local
+s_stoneRadius kind:data(any) addr:0x02134940 local
+s_walkSpeed kind:data(any) addr:0x02134944 local
+s_runSpeed kind:data(any) addr:0x02134948 local
+s_angleZ kind:data(any) addr:0x0213494c local
+s_moveBackF kind:data(any) addr:0x02134958 local
+s_moveBack kind:data(any) addr:0x0213495c local
+s_target kind:data(any) addr:0x02134960 local
+s_mapPath kind:data(any) addr:0x0213496c local
+@2116 kind:data(any) addr:0x02134970 local
+_ZTVN7curling15CurlingBehaviorE kind:data(any) addr:0x0213497c
+_ZTVN7curling17CurlingItemActionE kind:data(any) addr:0x02134994
+_ZTVN7curling20CurlingMonsterActionE kind:data(any) addr:0x021349ac
+s_maxVelocityRate kind:data(any) addr:0x02134a94 local
+_ZN7curling12CurlingSlide17MAX_VELOCITY_RATEE kind:data(any) addr:0x02134a98
+@2035 kind:data(any) addr:0x02134a9c local
+@1422 kind:data(any) addr:0x02134abc local
+@1424 kind:data(any) addr:0x02134ac0 local
+@1423 kind:data(any) addr:0x02134ac4 local
+_ZN3dq65level11CurlingItem9filename_E kind:data(any) addr:0x02134ac8
+@238 kind:data(any) addr:0x02134acc local
+_ZN3dq65level14CurlingMonster9filename_E kind:data(any) addr:0x02134af4
+@238 kind:data(any) addr:0x02134af8 local
+_ZN3dq65level13CurlingCource9filename_E kind:data(any) addr:0x02134b24
+@238 kind:data(any) addr:0x02134b28 local
+@1676 kind:data(any) addr:0x02134ba0 local
+@1674 kind:data(any) addr:0x02134ba4 local
+@1675 kind:data(any) addr:0x02134ba8 local
+@1502 kind:data(any) addr:0x02134c34 local
+@1500 kind:data(any) addr:0x02134c38 local
+@1501 kind:data(any) addr:0x02134c3c local
+@1540 kind:data(any) addr:0x02134c40 local
+@stringBase0 kind:data(any) addr:0x02134c78 local
+s_numberWidth kind:data(any) addr:0x02134cf0 local
+@1488 kind:data(any) addr:0x02134d18 local
+s_accelerate kind:data(any) addr:0x02134d84 local
+@stringBase0 kind:data(any) addr:0x02134e00 local
+_ZN3dq65level19CurlingRockLocation9filename_E kind:data(any) addr:0x02134e30
+@238 kind:data(any) addr:0x02134e34 local
+_ZN3dq65level16CurlingPinMotion9filename_E kind:data(any) addr:0x02134e7c
+@238 kind:data(any) addr:0x02134e80 local
+_ZGVm_singleton$2271 kind:bss addr:0x02134ec0 local
+m_singleton$2271 kind:bss addr:0x02134ec4 local
+_ZGVm_singleton$2710 kind:bss addr:0x0213515c local
+@2713 kind:bss addr:0x02135160 local
+m_singleton$2710 kind:bss addr:0x0213516c local
+s_distance kind:bss addr:0x0213547c local
+s_offset kind:bss addr:0x02135480 local
+@2350 kind:bss addr:0x02135490 local
+m_singleton$2347 kind:bss addr:0x0213549c local
+_ZGVm_singleton$2142 kind:bss addr:0x021355d8 local
+@2145 kind:bss addr:0x021355dc local
+m_singleton$2142 kind:bss addr:0x021355e8 local
+m_singleton$1807 kind:bss addr:0x021360a0 local
+@1810 kind:bss addr:0x021360a8 local
+_ZGVm_singleton$1719 kind:bss addr:0x021360b4 local
+@1722 kind:bss addr:0x021360b8 local
+m_singleton$1719 kind:bss addr:0x021360c4 local
+_ZGVm_singleton$1690 kind:bss addr:0x02136484 local
+@1693 kind:bss addr:0x02136488 local
+m_singleton$1690 kind:bss addr:0x02136494 local
+_ZN3dq65level11CurlingItem5addr_E kind:bss addr:0x0213668c
+_ZN3dq65level11CurlingItem11loadSwitch_E kind:bss addr:0x02136690
+_ZN3dq65level11CurlingItem7binary_E kind:bss addr:0x02136694
+_ZN3dq65level11CurlingItem10dataRegionE kind:bss addr:0x021366a8
+_ZN3dq65level14CurlingMonster5addr_E kind:bss addr:0x02136778
+_ZN3dq65level14CurlingMonster11loadSwitch_E kind:bss addr:0x0213677c
+_ZN3dq65level14CurlingMonster7binary_E kind:bss addr:0x02136780
+_ZN3dq65level14CurlingMonster10dataRegionE kind:bss addr:0x02136794
+_ZN3dq65level13CurlingCource5addr_E kind:bss addr:0x021368f4
+_ZN3dq65level13CurlingCource11loadSwitch_E kind:bss addr:0x021368f8
+_ZN3dq65level13CurlingCource7binary_E kind:bss addr:0x021368fc
+_ZN3dq65level13CurlingCource10dataRegionE kind:bss addr:0x02136910
+_ZN7curling20CurlingEffectManager14effectCounter_E kind:bss addr:0x02136bb0
+_ZGVm_singleton$2066 kind:bss addr:0x02136bb4 local
+@2069 kind:bss addr:0x02136bb8 local
+m_singleton$2066 kind:bss addr:0x02136bc4 local
+@558 kind:bss addr:0x021392bc local
+data_ov002_021392c8 kind:bss addr:0x021392c8
+data_ov002_02139458 kind:bss addr:0x02139458
+_ZGVm_singleton$1815 kind:bss addr:0x02139510 local
+@1818 kind:bss addr:0x02139514 local
+m_singleton$1815 kind:bss addr:0x02139520 local
+_ZGVm_singleton$1453 kind:bss addr:0x02158564 local
+@1456 kind:bss addr:0x02158568 local
+m_singleton$1453 kind:bss addr:0x02158574 local
+s_fallCount kind:bss addr:0x021586d0 local
+_ZN3dq65level19CurlingRockLocation5addr_E kind:bss addr:0x021586d4
+_ZN3dq65level19CurlingRockLocation11loadSwitch_E kind:bss addr:0x021586d8
+_ZN3dq65level19CurlingRockLocation7binary_E kind:bss addr:0x021586dc
+_ZN3dq65level19CurlingRockLocation10dataRegionE kind:bss addr:0x021586f0
+_ZN3dq65level16CurlingPinMotion5addr_E kind:bss addr:0x02158758
+_ZN3dq65level16CurlingPinMotion11loadSwitch_E kind:bss addr:0x0215875c
+_ZN3dq65level16CurlingPinMotion7binary_E kind:bss addr:0x02158760
+_ZN3dq65level16CurlingPinMotion10dataRegionE kind:bss addr:0x02158774
+s_fov kind:data(any) addr:0x0213494e local
+s_angleX kind:data(any) addr:0x02134950 local
+s_angleY kind:data(any) addr:0x02134952 local
+s_dirOffset kind:data(any) addr:0x02134954 local
+s_angle kind:bss addr:0x02135488 local
+_ZGVm_singleton$2347 kind:bss addr:0x02135484 local
+_ZTVN7curling18CurlingMonsterDrawE kind:data(any) addr:0x021349c4
+_ZTVN7curling17CurlingWallActionE kind:data(any) addr:0x021349dc
+_ZTVN7curling15CurlingDssaDrawE kind:data(any) addr:0x02134de8
+_ZTVN7curling18CurlingCliffActionE kind:data(any) addr:0x02134c1c
+_ZTVN7curling18CurlingEraseActionE kind:data(any) addr:0x02134d6c
+_ZTVN7curling23CurlingAccelerateActionE kind:data(any) addr:0x02134d88
+_ZTVN7curling18CurlingEquipActionE kind:data(any) addr:0x02134ca8
+_ZTVN7curling18CurlingMagicActionE kind:data(any) addr:0x02134cc0
+_ZTVN7curling21CurlingAttachmentDrawE kind:data(any) addr:0x02134cd8
+_ZTVN7curling18CurlingDefaultMoveE kind:data(any) addr:0x02134db8
+_ZTVN7curling18CurlingShuttleMoveE kind:data(any) addr:0x02134dd0
+_ZTVN7curling18CurlingStampActionE kind:data(any) addr:0x02134d3c
+_ZTVN7curling20CurlingLandingActionE kind:data(any) addr:0x02134d54
+_ZTVN7curling16CurlingStoneDrawE kind:data(any) addr:0x02134c60
+_ZTVN7curling16CurlingPhaseHoldE kind:data(any) addr:0x021349f4
+_ZTVN7curling16CurlingPhaseBaseE kind:data(any) addr:0x02134a08
+_ZTVN7curling17CurlingPhaseBasicE kind:data(any) addr:0x02134a1c
+_ZTVN7curling16CurlingPhaseJumpE kind:data(any) addr:0x02134a30
+_ZTVN7curling17CurlingPhaseShootE kind:data(any) addr:0x02134a44
+_ZTVN7curling16CurlingPhaseShowE kind:data(any) addr:0x02134a58
+_ZTVN7curling16CurlingPhaseWaitE kind:data(any) addr:0x02134a6c
+_ZTVN7curling18CurlingPhaseResultE kind:data(any) addr:0x02134a80
+_ZTVN7curling8LineDrawE kind:data(any) addr:0x02134bac
+_ZTVN7curling21CurlingBakudaniwaDrawE kind:data(any) addr:0x02134e64
+_ZTVN7curling17CurlingEffectBaseE kind:data(any) addr:0x02134b50
+data_ov002_02134b70 kind:data(any) addr:0x02134b70
+_ZTVN7curling19CurlingEffectSpriteE kind:data(any) addr:0x02134b78
+s_scale kind:bss addr:0x021584ec local
+s_polygonScale kind:bss addr:0x021584f0 local
+s_vertexRightBottom kind:bss addr:0x021584f4 local
+s_vertexLeftBottom kind:bss addr:0x021584fa local
+s_vertexRightTop kind:bss addr:0x02158500 local
+s_vertexLeftTop kind:bss addr:0x02158506 local
+s_texCoordLeftTop kind:bss addr:0x0215850c local
+s_texCoordRightTop kind:bss addr:0x02158514 local
+s_texCoordRightBottom kind:bss addr:0x0215851c local
+s_texCoordLeftBottom kind:bss addr:0x02158524 local
+s_vertex kind:bss addr:0x0215852c local
+s_texCoord kind:bss addr:0x02158544 local
+_ZTVN7curling17CurlingEntityDataE kind:data(any) addr:0x02134be8
+_ZTVN7curling17CurlingStoneStateE kind:data(any) addr:0x02134bf8
+@448 kind:bss addr:0x0213944c local
+_ZTVN7curling18CurlingPhaseAppearE kind:data(any) addr:0x02134c08
+_ZTVN7curling16CurlingStoneMoveE kind:data(any) addr:0x02134da0

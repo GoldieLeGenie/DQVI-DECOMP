@@ -1,0 +1,1114 @@
+ov000_entry kind:function(thumb,size=0x2) addr:0x0212d1e0
+_ZN3btl12BattleCameraC1Ev kind:function(thumb,size=0x3c) addr:0x0212d1e4
+_ZN3btl12BattleCameraD1Ev kind:function(thumb,size=0x1c) addr:0x0212d220
+_ZN3btl12BattleCamera12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212d23c
+_ZN3btl12BattleCamera10initializeEv kind:function(thumb,size=0x138) addr:0x0212d278
+_ZN3btl12BattleCamera9terminateEv kind:function(thumb,size=0x1c) addr:0x0212d3b0
+_ZN3btl12BattleCamera5resetEv kind:function(thumb,size=0x5c) addr:0x0212d3cc
+_ZN3btl12BattleCamera13executeForMapEv kind:function(thumb,size=0x15c) addr:0x0212d428
+_ZN3btl12BattleCamera4drawEv kind:function(thumb,size=0x2) addr:0x0212d584
+_ZN3btl12BattleCamera10initCameraEi kind:function(thumb,size=0x108) addr:0x0212d588
+_ZN3btl12BattleCamera18setCameraAnimationEttt kind:function(thumb,size=0x7c) addr:0x0212d690
+_ZN3btl12BattleCamera15setHomingTargetEiii kind:function(thumb,size=0x6e) addr:0x0212d70c
+_ZN3btl12BattleCamera9getCameraEv kind:function(thumb,size=0x2) addr:0x0212d77c
+__arraydtor$1708 kind:function(thumb,size=0x18) addr:0x0212d780 local
+_ZN3btl18BattleCameraHomingC1Ev kind:function(thumb,size=0x10) addr:0x0212d798
+_ZN3btl18BattleCameraHomingD1Ev kind:function(thumb,size=0x2) addr:0x0212d7a8
+_ZN3btl18BattleCameraHoming5setupEN3dss12Fix32Vector3Ei kind:function(thumb,size=0x80) addr:0x0212d7ac
+_ZN3btl18BattleCameraHoming16calcHomingTargetEv kind:function(thumb,size=0x2e) addr:0x0212d82c
+_ZN3btl18BattleCameraHoming16waitHomingTargetEv kind:function(thumb,size=0x1e) addr:0x0212d85c
+_ZN3btl18BattleCameraHoming19restoreHomingTargetEv kind:function(thumb,size=0x2c) addr:0x0212d87c
+_ZN3btl18BattleCameraHoming11calculationEv kind:function(thumb,size=0x2e) addr:0x0212d8a8
+_ZN3btl18BattleCameraHoming13setRotateTimeEi kind:function(thumb,size=0xa) addr:0x0212d8d8
+_ZN3btl18BattleCameraHoming11setWaitTimeEi kind:function(thumb,size=0x4) addr:0x0212d8e4
+_ZN3btl17BattleEffectGroupC1Ev kind:function(thumb,size=0x2e) addr:0x0212d8e8
+_ZN3btl17BattleEffectGroupD1Ev kind:function(thumb,size=0x16) addr:0x0212d918
+_ZN3btl17BattleEffectGroup4drawEv kind:function(thumb,size=0x3a) addr:0x0212d930
+_ZN3btl17BattleEffectGroup9extraDrawEv kind:function(thumb,size=0x3a) addr:0x0212d96c
+_ZN3btl17BattleEffectGroup5startEv kind:function(thumb,size=0x34) addr:0x0212d9a8
+_ZN3btl17BattleEffectGroup9addEffectEPN3cmn16CommonEffectDataEb kind:function(thumb,size=0x4c) addr:0x0212d9dc
+_ZN3btl17BattleEffectGroup7cleanupEb kind:function(thumb,size=0x30) addr:0x0212da28
+_ZN3btl17BattleEffectGroup8setScaleEN3dss5Fix32E kind:function(thumb,size=0x4a) addr:0x0212da58
+_ZN3btl17BattleEffectGroup14setDisplayTypeEii kind:function(thumb,size=0x86) addr:0x0212daa4
+_ZN3btl17BattleEffectGroup11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x2a) addr:0x0212db2c
+_ZN3btl17BattleEffectGroup8isEnableEv kind:function(thumb,size=0x12) addr:0x0212db58
+_ZN3btl17BattleEffectGroup5isEndEv kind:function(thumb,size=0x4a) addr:0x0212db6c
+_ZN3btl19BattleEffectManagerC1Ev kind:function(thumb,size=0x3c) addr:0x0212dbb8
+_ZN3btl19BattleEffectManagerD1Ev kind:function(thumb,size=0x34) addr:0x0212dbf4
+_ZN3btl19BattleEffectManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212dc28
+_ZN3btl19BattleEffectManager10initializeEv kind:function(thumb,size=0x50) addr:0x0212dc64
+_ZN3btl19BattleEffectManager9terminateEv kind:function(thumb,size=0x38) addr:0x0212dcb4
+_ZN3btl19BattleEffectManager7executeEv kind:function(thumb,size=0x34) addr:0x0212dcec
+_ZN3btl19BattleEffectManager9extraDrawEv kind:function(thumb,size=0x30) addr:0x0212dd20
+_ZN3btl19BattleEffectManager4drawEv kind:function(thumb,size=0x30) addr:0x0212dd50
+_ZN3btl19BattleEffectManager12setCameraPosEv kind:function(thumb,size=0x14) addr:0x0212dd80
+_ZN3btl19BattleEffectManager8isAllEndEv kind:function(thumb,size=0x14) addr:0x0212dd94
+_ZN3btl19BattleEffectManager17getWeaponEffectIDEPN6status12PlayerStatusE kind:function(thumb,size=0x1e) addr:0x0212dda8
+_ZN3btl19BattleEffectManager14getEffectParamEi kind:function(thumb,size=0x4c) addr:0x0212ddc8
+_ZN3btl19BattleEffectManager11setupEffectEi kind:function(thumb,size=0x68) addr:0x0212de14
+_ZN3btl19BattleEffectManager9isEndWaitEv kind:function(thumb,size=0x14) addr:0x0212de7c
+_ZN3btl16BattleEffectUnitC1Ev kind:function(thumb,size=0x1a) addr:0x0212df34
+_ZN3btl16BattleEffectUnitD1Ev kind:function(thumb,size=0x2) addr:0x0212df50
+_ZN3btl16BattleEffectUnit14setControlDataEPNS_19BattleEffectStorageEPN3cmn20CommonEffectResourceE kind:function(thumb,size=0xc) addr:0x0212df54
+_ZN3btl16BattleEffectUnit10initializeEv kind:function(thumb,size=0x3e) addr:0x0212df60
+_ZN3btl16BattleEffectUnit9terminateEv kind:function(thumb,size=0x2c) addr:0x0212dfa0
+_ZN3btl16BattleEffectUnit9setTargetERN6status14UseActionParamE kind:function(thumb,size=0x254) addr:0x0212dfcc
+_ZN3btl16BattleEffectUnit9setTargetEPN6status15CharacterStatusEi kind:function(thumb,size=0x10c) addr:0x0212e220
+_ZN3btl16BattleEffectUnit16setSpecialTargetEii kind:function(thumb,size=0x1e) addr:0x0212e32c
+_ZN3btl16BattleEffectUnit5setupEi kind:function(thumb,size=0x98) addr:0x0212e34c
+_ZN3btl16BattleEffectUnit7cleanupEv kind:function(thumb,size=0x20) addr:0x0212e3e4
+_ZN3btl16BattleEffectUnit17setEffectPositionEiii kind:function(thumb,size=0x29c) addr:0x0212e404
+_ZN3btl16BattleEffectUnit15shufflePositionEv kind:function(thumb,size=0x74) addr:0x0212e6a0
+_ZN3btl16BattleEffectUnit10isPossibleEv kind:function(thumb,size=0x8c) addr:0x0212e714
+_ZN3btl16BattleEffectUnit16setupEffectGroupEi kind:function(thumb,size=0x248) addr:0x0212e7a0
+_ZN3btl16BattleEffectUnit18cleanupEffectGroupEi kind:function(thumb,size=0xf0) addr:0x0212e9e8
+_ZN3btl16BattleEffectUnit4drawEv kind:function(thumb,size=0x3a) addr:0x0212ead8
+_ZN3btl16BattleEffectUnit9extraDrawEv kind:function(thumb,size=0x3a) addr:0x0212eb14
+_ZN3btl16BattleEffectUnit9waitStartEv kind:function(thumb,size=0x140) addr:0x0212eb50
+_ZN3btl16BattleEffectUnit7executeEv kind:function(thumb,size=0x25c) addr:0x0212ec90
+_ZN3btl16BattleEffectUnit11getHitFrameEv kind:function(thumb,size=0x30) addr:0x0212eeec
+_ZN3btl16BattleEffectUnit8isEnableEv kind:function(thumb,size=0xe) addr:0x0212ef1c
+_ZN3btl16BattleEffectUnit11setWaitTimeEi kind:function(thumb,size=0x10) addr:0x0212ef2c
+_ZN3btl11BattleStageC1Ev kind:function(thumb,size=0x38) addr:0x0212ef3c
+_ZN3btl11BattleStageD1Ev kind:function(thumb,size=0xc) addr:0x0212ef74
+_ZN3btl11BattleStage12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212ef80
+_ZN3btl11BattleStage10initializeEv kind:function(thumb,size=0x84) addr:0x0212efbc
+_ZN3btl11BattleStage9terminateEv kind:function(thumb,size=0x1a) addr:0x0212f040
+_ZN3btl11BattleStage7executeEv kind:function(thumb,size=0x94) addr:0x0212f05c
+_ZN3btl11BattleStage15setMapUidFadeInEi kind:function(thumb,size=0x10) addr:0x0212f0f0
+_ZN3btl11BattleStage8execFadeEv kind:function(thumb,size=0x90) addr:0x0212f100
+_ZN3btl11BattleStage6isFadeEv kind:function(thumb,size=0x18) addr:0x0212f190
+_ZN3btl11BattleStage10setRGBRateEN3dss5Fix32ES2_S2_ kind:function(thumb,size=0x10) addr:0x0212f1a8
+_ZN3btl17BattleSecondCheck16secondCheckFirstEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x198) addr:0x0212f1b8
+_ZN3btl17BattleSecondCheck15secondCheckLastEhPN6status15CharacterStatusES3_ kind:function(thumb,size=0x276) addr:0x0212f350
+_ZN3btl17BattleSecondCheck18secondCheckPercentEPNS_23BattleSelectTargetParamEiii kind:function(thumb,size=0xb6) addr:0x0212f5c8
+_ZN3btl17BattleSecondCheck17secondCheckTargetEPNS_23BattleSelectTargetParamEii kind:function(thumb,size=0x68) addr:0x0212f680
+_ZN3btl17BattleSecondCheck18personalCheckFirstEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x8) addr:0x0212f6e8
+_ZN3btl17BattleSecondCheck17personalCheckLastEPNS_23BattleSelectTargetParamEii kind:function(thumb,size=0x26) addr:0x0212f6f0
+_ZN3btl17BattleSecondCheck11myselfCheckEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x22) addr:0x0212f718
+_ZN3btl17BattleSecondCheck19getSecondCheckParamEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x0212f73c
+_ZN3btl17BattleSecondCheck9checkFreeEv kind:function(thumb,size=0x4) addr:0x0212f7a0
+_ZN3btl17BattleSecondCheck22personalCheckMahokantaEPN6status15CharacterStatusE kind:function(thumb,size=0x2c) addr:0x0212f7a4
+_ZN3btl17BattleSecondCheck13checkRarihomaEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f7d0
+_ZN3btl17BattleSecondCheck16checkSleepBreathEPN6status15CharacterStatusE kind:function(thumb,size=0x22) addr:0x0212f7ec
+_ZN3btl17BattleSecondCheck11checkSukaraEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f810
+_ZN3btl17BattleSecondCheck11checkManusaEPN6status15CharacterStatusE kind:function(thumb,size=0x2c) addr:0x0212f82c
+_ZN3btl17BattleSecondCheck12checkMahotonEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f858
+_ZN3btl17BattleSecondCheck13checkMahokiteEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f874
+_ZN3btl17BattleSecondCheck11checkKonranEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f890
+_ZN3btl17BattleSecondCheck15checkDeepPoisonEPN6status15CharacterStatusE kind:function(thumb,size=0x2c) addr:0x0212f8ac
+_ZN3btl17BattleSecondCheck11checkPoisonEPN6status15CharacterStatusE kind:function(thumb,size=0x22) addr:0x0212f8d8
+_ZN3btl17BattleSecondCheck9checkMahiEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f8fc
+_ZN3btl17BattleSecondCheck13checkParalyseEPN6status15CharacterStatusE kind:function(thumb,size=0x22) addr:0x0212f918
+_ZN3btl17BattleSecondCheck13checkMedapaniEPN6status15CharacterStatusE kind:function(thumb,size=0x14) addr:0x0212f93c
+_ZN3btl17BattleSecondCheck13checkMahotoraEPN6status15CharacterStatusE kind:function(thumb,size=0x16) addr:0x0212f950
+_ZN3btl17BattleSecondCheck18checkRukananForGodEPN6status15CharacterStatusE kind:function(thumb,size=0x24) addr:0x0212f968
+_ZN3btl17BattleSecondCheck20checkBaikirutoEnableEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212f98c
+_ZN3btl17BattleSecondCheck14checkBaikirutoEPN6status15CharacterStatusE kind:function(thumb,size=0x22) addr:0x0212f9a8
+_ZN3btl17BattleSecondCheck12checkMyHoimiEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x28) addr:0x0212f9cc
+_ZN3btl17BattleSecondCheck10checkHoimiEPN6status15CharacterStatusE kind:function(thumb,size=0x26) addr:0x0212f9f4
+_ZN3btl17BattleSecondCheck12checkZaorikuEPN6status15CharacterStatusE13CharacterType kind:function(thumb,size=0x5a) addr:0x0212fa1c
+_ZN3btl17BattleSecondCheck11checkOthersEPN6status15CharacterStatusES3_ kind:function(thumb,size=0xc) addr:0x0212fa78
+_ZN3btl17BattleSecondCheck10checkPath1EPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x0212fa84
+_ZN3btl17BattleSecondCheck11checkFubahaEPN6status15CharacterStatusE kind:function(thumb,size=0xdc) addr:0x0212faa0
+_ZN3btl17BattleSecondCheck10checkHadouEPN6status15CharacterStatusE kind:function(thumb,size=0x24) addr:0x0212fb7c
+_ZN3btl17BattleSecondCheck18checkMahotonForGodEPN6status15CharacterStatusE kind:function(thumb,size=0x3c) addr:0x0212fba0
+_ZN3btl17BattleSecondCheck15checkMahotonAllEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xcc) addr:0x0212fbdc
+_ZN3btl17BattleSecondCheck11checkRukaniEPN6status15CharacterStatusE kind:function(thumb,size=0x3c) addr:0x0212fca8
+_ZN3btl17BattleSecondCheck17checkRukaniForGodEPN6status15CharacterStatusE kind:function(thumb,size=0x2c) addr:0x0212fce4
+_ZN3btl17BattleSecondCheck11checkBukimiEPN6status15CharacterStatusE kind:function(thumb,size=0x20) addr:0x0212fd10
+_ZN3btl17BattleSecondCheck14checkMyTamekeiEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x1e) addr:0x0212fd30
+_ZN3btl17BattleSecondCheck15checkMyBehomaraEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x16) addr:0x0212fd50
+_ZN3btl17BattleSecondCheck13checkBehomaraEPN6status15CharacterStatusE kind:function(thumb,size=0x30) addr:0x0212fd68
+_ZN3btl17BattleSecondCheck13checkMyHalfHpEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x24) addr:0x0212fd98
+_ZN3btl17BattleSecondCheck13checkMyMpZeroEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x18) addr:0x0212fdbc
+_ZN3btl17BattleSecondCheck17checkMyFizzleZoneEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x1e) addr:0x0212fdd4
+_ZN3btl17BattleSecondCheck11checkEscapeEv kind:function(thumb,size=0x70) addr:0x0212fdf4
+_ZN3btl17BattleSecondCheck15checkBashaShimeEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x44) addr:0x0212fe64
+_ZN3btl17BattleSecondCheck23personalCheckNakamayobiEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x17c) addr:0x0212fea8
+_ZN3btl17BattleSecondCheck15checkGroupSleepEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x70) addr:0x02130024
+_ZN3btl17BattleSecondCheck15checkMahotonAnyEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xc8) addr:0x02130094
+_ZN3btl17BattleSecondCheck16checkNotCallBackEPN6status15CharacterStatusE kind:function(thumb,size=0x14) addr:0x0213015c
+_ZN3btl17BattleSecondCheck12checkMosyasuEPN6status15CharacterStatusE kind:function(thumb,size=0x32) addr:0x02130170
+_ZN3btl17BattleSecondCheck12checkOtakebiEPN6status15CharacterStatusE kind:function(thumb,size=0x32) addr:0x021301a4
+_ZN3btl17BattleSecondCheck14checkMikawashiEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x021301d8
+_ZN3btl17BattleSecondCheck16checkOikazeFirstEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x021301f4
+_ZN3btl17BattleSecondCheck14checkDefenceUpEPN6status15CharacterStatusE kind:function(thumb,size=0x26) addr:0x02130210
+_ZN3btl17BattleSecondCheck16checkMagicAttackEPN6status15CharacterStatusE kind:function(thumb,size=0x24) addr:0x02130238
+_ZN3btl17BattleSecondCheck16checkDanceAttackEPN6status15CharacterStatusE kind:function(thumb,size=0x74) addr:0x0213025c
+_ZN3btl17BattleSecondCheck16checkBehomaraAllEPN6status15CharacterStatusE kind:function(thumb,size=0x74) addr:0x021302d0
+_ZN3btl17BattleSecondCheck15checkFubahaFlagEPN6status15CharacterStatusE kind:function(thumb,size=0x74) addr:0x02130344
+_ZN3btl17BattleSecondCheck25checkStrawOneSelectTargetEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x021303b8
+_ZN3btl17BattleSecondCheck19checkStrawOneSelectEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x021303d4
+_ZN3btl17BattleSecondCheck14checkActiveAnyEPN6status15CharacterStatusE kind:function(thumb,size=0x70) addr:0x021303f0
+_ZN3btl17BattleSecondCheck12checkHearAnyEPN6status15CharacterStatusE kind:function(thumb,size=0x70) addr:0x02130460
+_ZN3btl17BattleSecondCheck15checkFollowWindEPN6status15CharacterStatusE kind:function(thumb,size=0x74) addr:0x021304d0
+_ZN3btl17BattleSecondCheck17checkMahiCallBackEPN6status15CharacterStatusE kind:function(thumb,size=0x2a) addr:0x02130544
+_ZN3btl17BattleSecondCheck11checkOikazeEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x02130570
+_ZN3btl17BattleSecondCheck11checkActiveEPN6status15CharacterStatusE kind:function(thumb,size=0x46) addr:0x0213058c
+_ZN3btl17BattleSecondCheck9checkHearEPN6status15CharacterStatusE kind:function(thumb,size=0x46) addr:0x021305d4
+_ZN3btl17BattleSecondCheck11checkShokanEv kind:function(thumb,size=0x12) addr:0x0213061c
+_ZN3btl17BattleSecondCheck14checkOdoriFujiEPN6status15CharacterStatusE kind:function(thumb,size=0x1a) addr:0x02130630
+_ZN3btl17BattleSecondCheck16checkManusaFirstEPN6status15CharacterStatusE kind:function(thumb,size=0x32) addr:0x0213064c
+_ZN3btl17BattleSecondCheck13checkMegazaruEPN6status15CharacterStatusE kind:function(thumb,size=0x64) addr:0x02130680
+_ZN3btl17BattleSecondCheck12checkOneOverEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x7c) addr:0x021306e4
+_ZN3btl17BattleSecondCheck15checkOtherFirstEii kind:function(thumb,size=0x1a) addr:0x02130760
+_ZN3btl17BattleSecondCheck14checkOtherOnlyEii kind:function(thumb,size=0x20) addr:0x0213077c
+_ZN3btl17BattleSecondCheck14everyCheckLastEPNS_23BattleSelectTargetParamEi kind:function(thumb,size=0x22) addr:0x0213079c
+_ZN3btl17BattleSecondCheck17everyCheckPercentEPNS_23BattleSelectTargetParamEii kind:function(thumb,size=0x14) addr:0x021307c0
+_ZN3btl17BattleSecondCheck20checkBehomaraPercentEii kind:function(thumb,size=0x22) addr:0x021307d4
+_ZN3btl17BattleSecondCheck18checkBreathPercentEii kind:function(thumb,size=0x22) addr:0x021307f8
+_ZN3btl17BattleSecondCheck18multipleCheckFirstEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x8) addr:0x0213081c
+_ZN3btl17BattleSecondCheck20multipleCheckPercentEPNS_23BattleSelectTargetParamEiii kind:function(thumb,size=0x8) addr:0x02130824
+_ZN3btl17BattleSecondCheck24checkMahokantakeiPercentEii kind:function(thumb,size=0x22) addr:0x0213082c
+_ZN3btl18BattleSelectTarget9setTargetEPN6status14UseActionParamENS_23BattleSelectTargetParam16CallTargetSelectE kind:function(thumb,size=0x5a) addr:0x02130850
+_ZN3btl18BattleSelectTarget12setTargetSetEPN6status14UseActionParamENS_23BattleSelectTargetParam16CallTargetSelectE kind:function(thumb,size=0x1f8) addr:0x021308ac
+_ZN3btl18BattleSelectTarget15setTargetPlayerEPNS_23BattleSelectTargetParamENS0_23CONTAIN_CALLBACKMONSTERE kind:function(thumb,size=0x74) addr:0x02130aa4
+_ZN3btl18BattleSelectTarget24setTargetPlayerWithDeathEPNS_23BattleSelectTargetParamENS0_23CONTAIN_CALLBACKMONSTERE kind:function(thumb,size=0x5c) addr:0x02130b18
+_ZN3btl18BattleSelectTarget18setTargetPlayerAllEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x6c) addr:0x02130b74
+_ZN3btl18BattleSelectTarget27setTargetPlayerAllWithDeathEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x5c) addr:0x02130be0
+_ZN3btl18BattleSelectTarget16setTargetMonsterEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x78) addr:0x02130c3c
+_ZN3btl18BattleSelectTarget25setTargetMonsterWithDeathEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x02130cb4
+_ZN3btl18BattleSelectTarget25setTargetPlayerAndMonsterEPNS_23BattleSelectTargetParamEii kind:function(thumb,size=0x18c) addr:0x02130d18
+_ZN3btl18BattleSelectTarget13setTargetBothEiPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xcc) addr:0x02130ea4
+_ZN3btl18BattleSelectTarget13setTargetNoneEPN6status15CharacterStatusEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x1e) addr:0x02130f70
+_ZN3btl18BattleSelectTarget15setTargetMyselfEPN6status15CharacterStatusEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x72) addr:0x02130f90
+_ZN3btl18BattleSelectTarget15setTargetFriendEPN6status15CharacterStatusEiPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xce) addr:0x02131004
+_ZN3btl18BattleSelectTarget17checkFriendTargetEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xe0) addr:0x021310d4
+_ZN3btl18BattleSelectTarget13setWeaponAreaEPN6status15CharacterStatusEi kind:function(thumb,size=0x54) addr:0x021311b4
+_ZN3btl18BattleSelectTarget14setTargetEnemyEPN6status15CharacterStatusEiPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x86) addr:0x02131208
+_ZN3btl18BattleSelectTarget12setTargetOneEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x22) addr:0x02131290
+_ZN3btl18BattleSelectTarget18checkTurnSelectOneEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x9c) addr:0x021312b4
+_ZN3btl18BattleSelectTarget20checkTurnSelectGroupEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xcc) addr:0x02131350
+_ZN3btl18BattleSelectTarget23checkActorDisableActionEi kind:function(thumb,size=0x24) addr:0x0213141c
+_ZN3btl18BattleSelectTarget18checkTurnSelectAllEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0xec) addr:0x02131440
+_ZN3btl18BattleSelectTarget18checkStadiumActionEi kind:function(thumb,size=0x40) addr:0x0213152c
+_ZN3btl18BattleSelectTarget17setPersonalTargetEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x280) addr:0x0213156c
+_ZN3btl18BattleSelectTarget14setTargetGroupEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x190) addr:0x021317ec
+_ZN3btl18BattleSelectTarget24setTargetAllWithCarriageEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x8) addr:0x0213197c
+_ZN3btl18BattleSelectTarget12setTargetAllEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x12c) addr:0x02131984
+_ZN3btl18BattleSelectTarget13setNextActionEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x88) addr:0x02131ab0
+_ZN3btl18BattleSelectTarget14setActorActionEPN6status14UseActionParamENS_23BattleSelectTargetParam16CallTargetSelectE kind:function(thumb,size=0xf0) addr:0x02131b38
+_ZN3btl18BattleSelectTarget15setTargetCoffinEPNS_23BattleSelectTargetParamEb kind:function(thumb,size=0xb4) addr:0x02131c28
+_ZN3btl18BattleSelectTarget14setTargetForceEPNS_23BattleSelectTargetParamEb kind:function(thumb,size=0x6c) addr:0x02131cdc
+_ZN3btl18BattleSelectTarget12reviveCoffinEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x50) addr:0x02131d48
+_ZN3btl18BattleSelectTarget15reviveAllCoffinEPNS_23BattleSelectTargetParamE kind:function(thumb,size=0x74) addr:0x02131d98
+_ZN3btl23BattleSelectTargetParamC1Ev kind:function(thumb,size=0xc) addr:0x02131e0c
+_ZN3btl23BattleSelectTargetParamD1Ev kind:function(thumb,size=0x2) addr:0x02131e18
+_ZN3btl23BattleSelectTargetParam5clearEv kind:function(thumb,size=0x44) addr:0x02131e1c
+_ZN3btl23BattleSelectTargetParam24setSourceCharacterStatusEiPN6status15CharacterStatusE kind:function(thumb,size=0x6) addr:0x02131e60
+_ZN3btl23BattleSelectTargetParam24getSourceCharacterStatusEi kind:function(thumb,size=0x6) addr:0x02131e68
+_ZN3btl23BattleSelectTargetParam14getSourceGroupEi kind:function(thumb,size=0x8) addr:0x02131e70
+_ZN3btl23BattleSelectTargetParam22getSourceCountForGroupEi kind:function(thumb,size=0x3c) addr:0x02131e78
+_ZN3btl23BattleSelectTargetParam32getSourceCharacterStatusForGroupEii kind:function(thumb,size=0x50) addr:0x02131eb4
+_ZN3btl23BattleSelectTargetParam26getSourceCountForGroupDeadEi kind:function(thumb,size=0x28) addr:0x02131f04
+_ZN3btl23BattleSelectTargetParam36getSourceCharacterStatusForGroupDeadEii kind:function(thumb,size=0x36) addr:0x02131f2c
+_ZN3btl23BattleSelectTargetParam20clearSourceCharacterEv kind:function(thumb,size=0x14) addr:0x02131f64
+_ZN3btl23BattleSelectTargetParam24setTargetCharacterStatusEiPN6status15CharacterStatusE kind:function(thumb,size=0x8) addr:0x02131f78
+_ZN3btl23BattleSelectTargetParam24getTargetCharacterStatusEi kind:function(thumb,size=0x8) addr:0x02131f80
+_ZN3btl22BattleTaskDemolition0010initializeEv kind:function(thumb,size=0x70) addr:0x02131f88
+_ZN3btl22BattleTaskDemolition005isEndEv kind:function(thumb,size=0x12) addr:0x02131ff8
+_ZN3btl20BattleTaskDemolition15initialize_userEv kind:function(thumb,size=0x10) addr:0x0213200c
+_ZN3btl20BattleTaskDemolition14terminate_userEv kind:function(thumb,size=0x8) addr:0x0213201c
+_ZN3btl20BattleTaskDemolitionD1Ev kind:function(thumb,size=0x14) addr:0x02132024
+_ZN3btl19BattleTaskEncount0010initializeEv kind:function(thumb,size=0x60) addr:0x02132038
+_ZN3btl19BattleTaskEncount005isEndEv kind:function(thumb,size=0x12) addr:0x02132098
+_ZN3btl17BattleTaskEncount15initialize_userEv kind:function(thumb,size=0x10) addr:0x021320ac
+_ZN3btl17BattleTaskEncount14terminate_userEv kind:function(thumb,size=0x2) addr:0x021320bc
+_ZN3btl17BattleTaskEncount5isEndEv kind:function(thumb,size=0x12) addr:0x021320c0
+_ZN3btl17BattleTaskEncountD1Ev kind:function(thumb,size=0x1c) addr:0x021320d4
+_ZThn140_N3btl17BattleTaskEncount5isEndEv kind:function(thumb,size=0x1c) addr:0x021320f0
+_ZN3btl18BattleTaskEscape0010initializeEv kind:function(thumb,size=0xcc) addr:0x0213210c
+_ZN3btl18BattleTaskEscape005isEndEv kind:function(thumb,size=0x12) addr:0x021321d8
+_ZN3btl16BattleTaskEscape15initialize_userEv kind:function(thumb,size=0x10) addr:0x021321ec
+_ZN3btl16BattleTaskEscape14terminate_userEv kind:function(thumb,size=0x2) addr:0x021321fc
+_ZN3btl16BattleTaskEscapeD1Ev kind:function(thumb,size=0x14) addr:0x02132200
+_ZN3btl16BattleTaskGetExp10initializeEv kind:function(thumb,size=0x50) addr:0x02132214
+_ZN3btl16BattleTaskGetExp5isEndEv kind:function(thumb,size=0x12) addr:0x02132264
+_ZN3btl13BattleTaskExp15initialize_userEv kind:function(thumb,size=0x1a) addr:0x02132278
+_ZN3btl13BattleTaskExp14terminate_userEv kind:function(thumb,size=0xc) addr:0x02132294
+_ZN3btl13BattleTaskExp5isEndEv kind:function(thumb,size=0x12) addr:0x021322a0
+_ZN3btl13BattleTaskExpD1Ev kind:function(thumb,size=0x1c) addr:0x021322b4
+_ZThn140_N3btl13BattleTaskExp5isEndEv kind:function(thumb,size=0x1c) addr:0x021322d0
+_ZN3btl21BattleExecFirstAttack10initializeEv kind:function(thumb,size=0x128) addr:0x021322ec
+_ZN3btl21BattleExecFirstAttack5isEndEv kind:function(thumb,size=0x1a) addr:0x02132414
+_ZN3btl21BattleTaskFirstAttack15initialize_userEv kind:function(thumb,size=0x10) addr:0x02132430
+_ZN3btl21BattleTaskFirstAttack14terminate_userEv kind:function(thumb,size=0x2) addr:0x02132440
+_ZN3btl21BattleTaskFirstAttack5isEndEv kind:function(thumb,size=0x12) addr:0x02132444
+_ZN3btl21BattleTaskFirstAttackD1Ev kind:function(thumb,size=0x1c) addr:0x02132458
+_ZThn140_N3btl21BattleTaskFirstAttack5isEndEv kind:function(thumb,size=0x1c) addr:0x02132474
+_ZN3btl16BattleTaskGold0010initializeEv kind:function(thumb,size=0x64) addr:0x02132490
+_ZN3btl16BattleTaskGold005isEndEv kind:function(thumb,size=0x12) addr:0x021324f4
+_ZN3btl16BattleTaskGold0110initializeEv kind:function(thumb,size=0x6c) addr:0x02132508
+_ZN3btl16BattleTaskGold015isEndEv kind:function(thumb,size=0x12) addr:0x02132574
+_ZN3btl14BattleTaskGold15initialize_userEv kind:function(thumb,size=0xd8) addr:0x02132588
+_ZN3btl14BattleTaskGold14terminate_userEv kind:function(thumb,size=0xc) addr:0x02132660
+_ZN3btl14BattleTaskGold5isEndEv kind:function(thumb,size=0x12) addr:0x0213266c
+_ZN3btl16BattleTaskGold01C1Ev kind:function(thumb,size=0x14) addr:0x02132680
+_ZN3btl16BattleTaskGold01D1Ev kind:function(thumb,size=0xc) addr:0x02132694
+_ZN3btl14BattleTaskGoldD1Ev kind:function(thumb,size=0x30) addr:0x021326a0
+_ZThn140_N3btl14BattleTaskGold5isEndEv kind:function(thumb,size=0x1c) addr:0x021326d0
+_ZN3btl16BattleExecItem0010initializeEv kind:function(thumb,size=0x58) addr:0x021326ec
+_ZN3btl16BattleExecItem005isEndEv kind:function(thumb,size=0x12) addr:0x02132744
+_ZN3btl16BattleExecItem0110initializeEv kind:function(thumb,size=0x38) addr:0x02132758
+_ZN3btl16BattleExecItem015isEndEv kind:function(thumb,size=0x12) addr:0x02132790
+_ZN3btl16BattleExecItem0210initializeEv kind:function(thumb,size=0x48) addr:0x021327a4
+_ZN3btl16BattleExecItem025isEndEv kind:function(thumb,size=0x12) addr:0x021327ec
+_ZN3btl16BattleExecItem0310initializeEv kind:function(thumb,size=0xe4) addr:0x02132800
+_ZN3btl16BattleExecItem035isEndEv kind:function(thumb,size=0x12) addr:0x021328e4
+_ZN3btl14BattleTaskItem15initialize_userEv kind:function(thumb,size=0x6c) addr:0x021328f8
+_ZN3btl14BattleTaskItem14terminate_userEv kind:function(thumb,size=0x2) addr:0x02132964
+_ZN3btl14BattleTaskItem5isEndEv kind:function(thumb,size=0x12) addr:0x02132968
+_ZThn140_N3btl14BattleTaskItem5isEndEv kind:function(thumb,size=0x1c) addr:0x0213297c
+_ZN3btl17BattleExecLevelup10initializeEv kind:function(thumb,size=0x3c) addr:0x02132998
+_ZN3btl17BattleExecLevelup5isEndEv kind:function(thumb,size=0x12) addr:0x021329d4
+_ZN3btl22BattleExecLevelupMaxHp10initializeEv kind:function(thumb,size=0x2c) addr:0x021329e8
+_ZN3btl22BattleExecLevelupMaxHp5isEndEv kind:function(thumb,size=0x12) addr:0x02132a14
+_ZN3btl22BattleExecLevelupMaxMp10initializeEv kind:function(thumb,size=0x2c) addr:0x02132a28
+_ZN3btl22BattleExecLevelupMaxMp5isEndEv kind:function(thumb,size=0x12) addr:0x02132a54
+_ZN3btl24BattleExecLevelupAbility10initializeEv kind:function(thumb,size=0x2c) addr:0x02132a68
+_ZN3btl24BattleExecLevelupAbility5isEndEv kind:function(thumb,size=0x12) addr:0x02132a94
+_ZN3btl23BattleExecLevelupStatus10initializeEv kind:function(thumb,size=0x7c) addr:0x02132aa8
+_ZN3btl23BattleExecLevelupStatus5isEndEv kind:function(thumb,size=0x12) addr:0x02132b24
+_ZN3btl22BattleExecLevelupSpell10initializeEv kind:function(thumb,size=0xc) addr:0x02132b38
+_ZN3btl22BattleExecLevelupSpell5isEndEv kind:function(thumb,size=0x20) addr:0x02132b44
+_ZN3btl22BattleExecLevelupSpell7executeEv kind:function(thumb,size=0xb0) addr:0x02132b64
+_ZN3btl20BattleExecLevelupBgm10initializeEv kind:function(thumb,size=0x18) addr:0x02132c14
+_ZN3btl20BattleExecLevelupBgm5isEndEv kind:function(thumb,size=0x12) addr:0x02132c2c
+_ZN3btl17BattleTaskLevelup15initialize_userEv kind:function(thumb,size=0x8) addr:0x02132c40
+_ZN3btl17BattleTaskLevelup14terminate_userEv kind:function(thumb,size=0x2) addr:0x02132c48
+_ZN3btl17BattleTaskLevelup17interruptResisterEi kind:function(thumb,size=0x2c) addr:0x02132c4c
+_ZN3btl17BattleTaskLevelup12setParameterEv kind:function(thumb,size=0x1bc) addr:0x02132c78
+_ZN3btl17BattleTaskLevelup5isEndEv kind:function(thumb,size=0x12) addr:0x02132e3c
+_ZN3btl20BattleTaskLevelupAll15initialize_userEv kind:function(thumb,size=0x9c) addr:0x02132e50
+_ZN3btl20BattleTaskLevelupAll14terminate_userEv kind:function(thumb,size=0x2) addr:0x02132eec
+_ZN3btl20BattleTaskLevelupAll5isEndEv kind:function(thumb,size=0x12) addr:0x02132ef0
+_ZN3btl17BattleTaskLevelupD1Ev kind:function(thumb,size=0x50) addr:0x02132f04
+_ZThn140_N3btl17BattleTaskLevelup5isEndEv kind:function(thumb,size=0x1c) addr:0x02132f54
+_ZThn140_N3btl20BattleTaskLevelupAll5isEndEv kind:function(thumb,size=0x1c) addr:0x02132f70
+_ZN3btl19BattleTaskReorder0010initializeEv kind:function(thumb,size=0x2c) addr:0x02132f8c
+_ZN3btl19BattleTaskReorder005isEndEv kind:function(thumb,size=0x12) addr:0x02132fb8
+_ZN3btl19BattleTaskReorder0110initializeEv kind:function(thumb,size=0x2c) addr:0x02132fcc
+_ZN3btl19BattleTaskReorder015isEndEv kind:function(thumb,size=0x12) addr:0x02132ff8
+_ZN3btl19BattleTaskReorder0210initializeEv kind:function(thumb,size=0x2c) addr:0x0213300c
+_ZN3btl19BattleTaskReorder025isEndEv kind:function(thumb,size=0x12) addr:0x02133038
+_ZN3btl19BattleTaskReorder0310initializeEv kind:function(thumb,size=0x2c) addr:0x0213304c
+_ZN3btl19BattleTaskReorder035isEndEv kind:function(thumb,size=0x12) addr:0x02133078
+_ZN3btl17BattleTaskReorder15initialize_userEv kind:function(thumb,size=0x1bc) addr:0x0213308c
+_ZN3btl17BattleTaskReorder14terminate_userEv kind:function(thumb,size=0x2) addr:0x02133248
+_ZN3btl17BattleTaskReorderD1Ev kind:function(thumb,size=0x2c) addr:0x0213324c
+_ZN3btl16BattleExecStatus10initializeEv kind:function(thumb,size=0x14) addr:0x02133278
+_ZN3btl16BattleExecStatus5isEndEv kind:function(thumb,size=0x24) addr:0x0213328c
+_ZN3btl16BattleExecStatus9setupLastEv kind:function(thumb,size=0x18) addr:0x021332b0
+_ZN3btl16BattleExecStatus6isNextEv kind:function(thumb,size=0x1ec) addr:0x021332c8
+_ZN3btl16BattleTaskStatus15initialize_userEv kind:function(thumb,size=0x1c) addr:0x021334b4
+_ZN3btl16BattleTaskStatus14terminate_userEv kind:function(thumb,size=0xc) addr:0x021334d0
+_ZN3btl16BattleTaskStatus5isEndEv kind:function(thumb,size=0x12) addr:0x021334dc
+_ZThn140_N3btl16BattleTaskStatus5isEndEv kind:function(thumb,size=0x1c) addr:0x021334f0
+_ZN3btl19BattleTaskVictory0010initializeEv kind:function(thumb,size=0x138) addr:0x0213350c
+_ZN3btl19BattleTaskVictory005isEndEv kind:function(thumb,size=0x12) addr:0x02133644
+_ZN3btl23BattleTaskDefeatMonster15initialize_userEv kind:function(thumb,size=0x1a) addr:0x02133658
+_ZN3btl23BattleTaskDefeatMonster14terminate_userEv kind:function(thumb,size=0x2) addr:0x02133674
+_ZN3btl23BattleTaskDefeatMonster5isEndEv kind:function(thumb,size=0x12) addr:0x02133678
+_ZThn140_N3btl23BattleTaskDefeatMonster5isEndEv kind:function(thumb,size=0x1c) addr:0x0213368c
+_ZN3btl10BattleRootC1Ev kind:function(thumb,size=0x6a8) addr:0x021336a8
+_ZN3btl26BattleRoundEndRecoveryTaskC1Ev kind:function(thumb,size=0x14) addr:0x02133d50
+_ZN3btl26BattleRoundEndRecoveryTaskD1Ev kind:function(thumb,size=0xc) addr:0x02133d64
+_ZN3btl26BattleTaskMonsterDisappearD1Ev kind:function(thumb,size=0x1c) addr:0x02133d70
+_ZN3btl23BattleTaskMonsterEscapeD1Ev kind:function(thumb,size=0x1c) addr:0x02133d8c
+_ZN3btl17BattleTaskLevelupC1Ev kind:function(thumb,size=0xb8) addr:0x02133da8
+_ZN3btl20BattleTaskJobLevelupC1Ev kind:function(thumb,size=0x50) addr:0x02133e60
+_ZN3btl20BattleTaskJobLevelupD1Ev kind:function(thumb,size=0x24) addr:0x02133eb0
+_ZN3btl16BattleTaskJobLv1C1Ev kind:function(thumb,size=0x3c) addr:0x02133ed4
+_ZN3btl16BattleTaskJobLv1D1Ev kind:function(thumb,size=0x1c) addr:0x02133f10
+_ZN3btl10BattleRootD1Ev kind:function(thumb,size=0x3f4) addr:0x02133f2c
+_ZN3btl10BattleRoot12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02134320
+_ZN3btl10BattleRoot10initializeEv kind:function(thumb,size=0x24) addr:0x0213435c
+_ZN3btl10BattleRoot9terminateEv kind:function(thumb,size=0x8) addr:0x02134380
+_ZN3btl10BattleRoot7executeEv kind:function(thumb,size=0x3c) addr:0x02134388
+_ZN3btl10BattleRoot4drawEv kind:function(thumb,size=0x2) addr:0x021343c4
+_ZN3btl10BattleRoot11setupBattleEv kind:function(thumb,size=0x164) addr:0x021343c8
+_ZN3btl10BattleRoot13cleanupBattleEv kind:function(thumb,size=0x90) addr:0x0213452c
+_ZN3btl10BattleRoot12setupMonsterEv kind:function(thumb,size=0x25c) addr:0x021345bc
+_ZN3dss5clampIjEET_S1_S1_S1_ kind:function(thumb,size=0x10) addr:0x02134818 local
+_ZN3dss3maxIjEET_S1_S1_ kind:function(thumb,size=0x8) addr:0x02134828 local
+_ZN3dss3minIjEET_S1_S1_ kind:function(thumb,size=0x8) addr:0x02134830 local
+_ZN3btl10BattleRoot14cleanupMonsterEv kind:function(thumb,size=0x6c) addr:0x02134838
+_ZN3btl10BattleRoot5storeEv kind:function(thumb,size=0xbc) addr:0x021348a4
+_ZN3btl10BattleRoot7restoreEv kind:function(thumb,size=0xbc) addr:0x02134960
+_ZN3btl10BattleRoot14setExecuteStopEi kind:function(thumb,size=0xc) addr:0x02134a1c
+_ZN3btl10BattleRoot10isRoundEndEv kind:function(thumb,size=0x38) addr:0x02134a28
+_ZN3btl10BattleRoot9isMenuEndEv kind:function(thumb,size=0x24) addr:0x02134a60
+_ZN3btl10BattleRoot16isEncountMenuEndEv kind:function(thumb,size=0x18) addr:0x02134a84
+_ZN3btl10BattleRoot13isBattleStartEv kind:function(thumb,size=0x18) addr:0x02134a9c
+_ZN3btl10BattleRoot12setBattleEndEv kind:function(thumb,size=0xc) addr:0x02134ab4
+_ZN3btl10BattleRoot9isUseItemEi kind:function(thumb,size=0x60) addr:0x02134ac0
+_ZN3btl11EncountTask10initializeEv kind:function(thumb,size=0x6) addr:0x02134b20
+_ZN3btl11EncountTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134b28
+_ZN3btl11EncountTask7executeEv kind:function(thumb,size=0x20) addr:0x02134b2c
+_ZN3btl16FirstReorderTask10initializeEv kind:function(thumb,size=0x2) addr:0x02134b4c
+_ZN3btl16FirstReorderTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134b50
+_ZN3btl16FirstReorderTask7executeEv kind:function(thumb,size=0x24) addr:0x02134b54
+_ZN3btl11CommandTask10initializeEv kind:function(thumb,size=0x34) addr:0x02134b78
+_ZN3btl11CommandTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134bac
+_ZN3btl11CommandTask7executeEv kind:function(thumb,size=0x6c) addr:0x02134bb0
+_ZN3btl9RoundTask10initializeEv kind:function(thumb,size=0x2c) addr:0x02134c1c
+_ZN3btl9RoundTask9terminateEv kind:function(thumb,size=0x8) addr:0x02134c48
+_ZN3btl9RoundTask7executeEv kind:function(thumb,size=0xc0) addr:0x02134c50
+_ZN3btl12RoundEndTask10initializeEv kind:function(thumb,size=0x2) addr:0x02134d10
+_ZN3btl12RoundEndTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134d14
+_ZN3btl12RoundEndTask7executeEv kind:function(thumb,size=0x78) addr:0x02134d18
+_ZN3btl9StartTask10initializeEv kind:function(thumb,size=0xc) addr:0x02134d90
+_ZN3btl9StartTask9terminateEv kind:function(thumb,size=0xc) addr:0x02134d9c
+_ZN3btl9StartTask7executeEv kind:function(thumb,size=0x30) addr:0x02134da8
+_ZN3btl13BattleEndTask10initializeEv kind:function(thumb,size=0x1c) addr:0x02134dd8
+_ZN3btl13BattleEndTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134df4
+_ZN3btl13BattleEndTask7executeEv kind:function(thumb,size=0x1c) addr:0x02134df8
+_ZN3btl8ExitTask10initializeEv kind:function(thumb,size=0xc) addr:0x02134e14
+_ZN3btl8ExitTask9terminateEv kind:function(thumb,size=0x60) addr:0x02134e20
+_ZN3btl8ExitTask7executeEv kind:function(thumb,size=0x10) addr:0x02134e80
+_ZN3btl12ExitWaitTask10initializeEv kind:function(thumb,size=0xe) addr:0x02134e90
+_ZN3btl12ExitWaitTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134ea0
+_ZN3btl12ExitWaitTask7executeEv kind:function(thumb,size=0x2) addr:0x02134ea4
+_ZN3btl16PartyReorderTask10initializeEv kind:function(thumb,size=0x2) addr:0x02134ea8
+_ZN3btl16PartyReorderTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134eac
+_ZN3btl16PartyReorderTask7executeEv kind:function(thumb,size=0x2c) addr:0x02134eb0
+_ZN3btl14DemolitionTask10initializeEv kind:function(thumb,size=0x8) addr:0x02134edc
+_ZN3btl14DemolitionTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134ee4
+_ZN3btl14DemolitionTask7executeEv kind:function(thumb,size=0x20) addr:0x02134ee8
+_ZN3btl15TimeReverseTask10initializeEv kind:function(thumb,size=0x60) addr:0x02134f08
+_ZN3btl15TimeReverseTask9terminateEv kind:function(thumb,size=0x10) addr:0x02134f68
+_ZN3btl15TimeReverseTask7executeEv kind:function(thumb,size=0x1c) addr:0x02134f78
+_ZN3btl18TimeReverseEndTask10initializeEv kind:function(thumb,size=0x2) addr:0x02134f94
+_ZN3btl18TimeReverseEndTask9terminateEv kind:function(thumb,size=0x4c) addr:0x02134f98
+_ZN3btl18TimeReverseEndTask7executeEv kind:function(thumb,size=0x10) addr:0x02134fe4
+_ZN3btl10EscapeTask10initializeEv kind:function(thumb,size=0x2) addr:0x02134ff4
+_ZN3btl10EscapeTask9terminateEv kind:function(thumb,size=0x2) addr:0x02134ff8
+_ZN3btl10EscapeTask7executeEv kind:function(thumb,size=0x38) addr:0x02134ffc
+_ZN3btl25BattleSelectSpecialTarget16setTargetSpecialEPN6status14UseActionParamE kind:function(thumb,size=0x28) addr:0x02135034
+_ZN3btl25BattleSelectSpecialTarget24setTargetSpecialToPlayerEPN6status14UseActionParamE kind:function(thumb,size=0x1ec) addr:0x0213505c
+_ZN3btl25BattleSelectSpecialTarget25setTargetSpecialToMonsterEPN6status14UseActionParamE kind:function(thumb,size=0x204) addr:0x02135248
+_ZN3btl25BattleSelectSpecialTarget34setTargetSpecialToMonsterNoAstoronEi kind:function(thumb,size=0x80) addr:0x0213544c
+_ZN3btl25BattleSelectSpecialTarget32setTargetSpecialToMonsterNoSleepEi kind:function(thumb,size=0x80) addr:0x021354cc
+_ZN3btl25BattleSelectSpecialTarget33setTargetSpecialToMonsterNoSpazz2Ei kind:function(thumb,size=0x80) addr:0x0213554c
+_ZN3btl25BattleSelectSpecialTarget37setTargetSpecialToMonsterNoConfusion2Ei kind:function(thumb,size=0x80) addr:0x021355cc
+_ZN3btl25BattleSelectSpecialTarget35setTargetSpecialToMonsterNearDeath2Ei kind:function(thumb,size=0xd8) addr:0x0213564c
+_ZN3btl25BattleSelectSpecialTarget31setTargetSpecialToMonsterHpMin2Ei kind:function(thumb,size=0x74) addr:0x02135724
+_ZN3btl25BattleSelectSpecialTarget24setTargetSpecialToParam2EPN6status14UseActionParamE kind:function(thumb,size=0x9c) addr:0x02135798
+_ZN3btl25BattleSelectSpecialTarget18setTargetCrossFireEPN6status14UseActionParamE kind:function(thumb,size=0x168) addr:0x02135834
+_ZN3btl22BattleExecJobLevelup0010initializeEv kind:function(thumb,size=0xb4) addr:0x0213599c
+_ZN3btl22BattleExecJobLevelup005isEndEv kind:function(thumb,size=0x12) addr:0x02135a50
+_ZN3btl22BattleExecJobLevelup0110initializeEv kind:function(thumb,size=0xc) addr:0x02135a64
+_ZN3btl22BattleExecJobLevelup015isEndEv kind:function(thumb,size=0x26) addr:0x02135a70
+_ZN3btl22BattleExecJobLevelup0110nextActionEv kind:function(thumb,size=0xb8) addr:0x02135a98
+_ZN3btl23BattleExecJobLevelup01b10initializeEv kind:function(thumb,size=0x6) addr:0x02135b50
+_ZN3btl23BattleExecJobLevelup01b5isEndEv kind:function(thumb,size=0x26) addr:0x02135b58
+_ZN3btl23BattleExecJobLevelup01b10nextActionEv kind:function(thumb,size=0xac) addr:0x02135b80
+_ZN3btl20BattleTaskJobLevelup15initialize_userEv kind:function(thumb,size=0x8) addr:0x02135c2c
+_ZN3btl20BattleTaskJobLevelup14terminate_userEv kind:function(thumb,size=0x2) addr:0x02135c34
+_ZN3btl20BattleTaskJobLevelup17interruptResisterEi kind:function(thumb,size=0x30) addr:0x02135c38
+_ZN3btl20BattleTaskJobLevelup5isEndEv kind:function(thumb,size=0x12) addr:0x02135c68
+_ZN3btl20BattleTaskJobLevelup12setParameterEv kind:function(thumb,size=0x100) addr:0x02135c7c
+_ZN3btl23BattleTaskJobLevelupAll15initialize_userEv kind:function(thumb,size=0x98) addr:0x02135d7c
+_ZN3btl23BattleTaskJobLevelupAll14terminate_userEv kind:function(thumb,size=0x2) addr:0x02135e14
+_ZN3btl23BattleTaskJobLevelupAll5isEndEv kind:function(thumb,size=0x12) addr:0x02135e18
+_ZN3btl16BattleTaskJobLv115initialize_userEv kind:function(thumb,size=0x74) addr:0x02135e2c
+_ZN3btl16BattleTaskJobLv114terminate_userEv kind:function(thumb,size=0x2) addr:0x02135ea0
+_ZN3btl16BattleTaskJobLv15isEndEv kind:function(thumb,size=0x12) addr:0x02135ea4
+_ZN3btl19BattleTaskJobLv1All15initialize_userEv kind:function(thumb,size=0x78) addr:0x02135eb8
+_ZN3btl19BattleTaskJobLv1All14terminate_userEv kind:function(thumb,size=0x2) addr:0x02135f30
+_ZN3btl19BattleTaskJobLv1All5isEndEv kind:function(thumb,size=0x12) addr:0x02135f34
+_ZThn140_N3btl20BattleTaskJobLevelup5isEndEv kind:function(thumb,size=0x1c) addr:0x02135f48
+_ZThn140_N3btl23BattleTaskJobLevelupAll5isEndEv kind:function(thumb,size=0x1c) addr:0x02135f64
+_ZThn140_N3btl16BattleTaskJobLv15isEndEv kind:function(thumb,size=0x1c) addr:0x02135f80
+_ZThn140_N3btl19BattleTaskJobLv1All5isEndEv kind:function(thumb,size=0x1c) addr:0x02135f9c
+_ZN3btl21AttackAutoActionParam11setupBeforeEv kind:function(thumb,size=0x10) addr:0x02135fb8
+_ZN3btl21AttackAutoActionParam15calcEffectValueEv kind:function(thumb,size=0x70) addr:0x02135fc8
+_ZN3btl21AttackAutoActionParam24calcEffectValueExceptionEv kind:function(thumb,size=0x5c0) addr:0x02136038
+_ZN3btl21AttackAutoActionParam26calcActionDefenceExceptionEv kind:function(thumb,size=0x44) addr:0x021365f8
+_ZN3btl21AttackAutoActionParam22calcCorrectEffectValueEv kind:function(thumb,size=0xe8) addr:0x0213663c
+_ZN3btl21AttackAutoActionParam15calcTargetCountEv kind:function(thumb,size=0xae) addr:0x02136724
+_ZN3btl21AttackAutoActionParam22calcSelectGroupPreviewEv kind:function(thumb,size=0x2) addr:0x021367d4
+_ZN3btl23RecoveryAutoActionParam11setupTargetEv kind:function(thumb,size=0x36) addr:0x021367d8
+_ZN3btl23RecoveryAutoActionParam15calcEffectValueEv kind:function(thumb,size=0x6c) addr:0x02136810
+_ZN3btl23RecoveryAutoActionParam24calcEffectValueExceptionEv kind:function(thumb,size=0x22c) addr:0x0213687c
+_ZN3btl23RecoveryAutoActionParam22calcCorrectEffectValueEv kind:function(thumb,size=0x228) addr:0x02136aa8
+_ZN3btl23RecoveryAutoActionParam15calcTargetCountEv kind:function(thumb,size=0x90) addr:0x02136cd0
+_ZN3btl23RecoveryAutoActionParam14isMemberHpDownEi kind:function(thumb,size=0x74) addr:0x02136d60
+_ZN3btl23RecoveryAutoActionParam13isMemberDeathEv kind:function(thumb,size=0x38) addr:0x02136dd4
+_ZN3btl23RecoveryAutoActionParam14getMemberSpazzEv kind:function(thumb,size=0x3e) addr:0x02136e0c
+_ZN3btl23RecoveryAutoActionParam14getMemberVenomEv kind:function(thumb,size=0x3e) addr:0x02136e4c
+_ZN3btl23RecoveryAutoActionParam14getMemberSleepEv kind:function(thumb,size=0x3e) addr:0x02136e8c
+_ZN3btl21AssistAutoActionParamC1Ev kind:function(thumb,size=0x1c) addr:0x02136ecc
+_ZN3btl10AutoActionC1Ev kind:function(thumb,size=0x88) addr:0x02136ee8
+_ZN3btl21AttackAutoActionParamC1Ev kind:function(thumb,size=0x14) addr:0x02136f70
+_ZN3btl21AttackAutoActionParamD1Ev kind:function(thumb,size=0xc) addr:0x02136f84
+_ZN3btl23RecoveryAutoActionParamC1Ev kind:function(thumb,size=0x14) addr:0x02136f90
+_ZN3btl23RecoveryAutoActionParamD1Ev kind:function(thumb,size=0xc) addr:0x02136fa4
+_ZN3btl21AssistAutoActionParamD1Ev kind:function(thumb,size=0xc) addr:0x02136fb0
+_ZN3btl10AutoActionD1Ev kind:function(thumb,size=0x60) addr:0x02136fbc
+_ZN3btl10AutoAction5clearEv kind:function(thumb,size=0x90) addr:0x0213701c
+_ZN3btl10AutoAction5setupEPN6status12PlayerStatusEii kind:function(thumb,size=0x1e0) addr:0x021370ac
+_ZN3btl10AutoAction6recordEi kind:function(thumb,size=0x94) addr:0x0213728c
+_ZN3btl10AutoAction12selectActionEv kind:function(thumb,size=0xb0) addr:0x02137320
+_ZN3btl10AutoAction15selectMaxActionEv kind:function(thumb,size=0x1c) addr:0x021373d0
+_ZN3btl10AutoAction15setRandomActionEv kind:function(thumb,size=0x188) addr:0x021373ec
+_ZN3btl10AutoAction15setSelectActionEv kind:function(thumb,size=0x2c) addr:0x02137574
+_ZN3btl10AutoAction3addEii kind:function(thumb,size=0x158) addr:0x021375a0
+_ZN3btl10AutoAction11validActionEi kind:function(thumb,size=0xf4) addr:0x021376f8
+_ZN3btl10AutoAction21selectMaxActionAttackEv kind:function(thumb,size=0x284) addr:0x021377ec
+_ZN3btl10AutoAction21selectMaxActionAssistEv kind:function(thumb,size=0x40) addr:0x02137a70
+_ZN3btl10AutoAction22selectMaxActionDefenceEv kind:function(thumb,size=0x40) addr:0x02137ab0
+_ZN3btl10AutoAction23selectMaxActionRecoveryEv kind:function(thumb,size=0x7c) addr:0x02137af0
+_ZN3btl10AutoAction21setSelectAttackActionEb kind:function(thumb,size=0x128) addr:0x02137b6c
+_ZN3btl10AutoAction26setForceSelectNormalAttackEv kind:function(thumb,size=0xbc) addr:0x02137c94
+_ZN3btl10AutoAction23setSelectRecoveryActionEv kind:function(thumb,size=0x22) addr:0x02137d50
+_ZN3btl10AutoAction21setSelectAssistActionEv kind:function(thumb,size=0x14) addr:0x02137d74
+_ZN3btl10AutoAction15setAssistActionEv kind:function(thumb,size=0x60) addr:0x02137d88
+_ZN3btl10AutoAction21setForceDefenceActionEv kind:function(thumb,size=0x5c) addr:0x02137de8
+_ZN3btl10AutoAction16setDefenceActionEv kind:function(thumb,size=0x54) addr:0x02137e44
+_ZN3btl10AutoAction17setRecoveryActionEv kind:function(thumb,size=0x9c) addr:0x02137e98
+_ZN3btl10AutoAction16setRebirthActionEv kind:function(thumb,size=0xd4) addr:0x02137f34
+_ZN3btl10AutoAction18setAntiSpazzActionEv kind:function(thumb,size=0x7c) addr:0x02138008
+_ZN3btl10AutoAction18setAntiVenomActionEv kind:function(thumb,size=0x7c) addr:0x02138084
+_ZN3btl10AutoAction18setAntiSleepActionEv kind:function(thumb,size=0x7c) addr:0x02138100
+_ZN3btl10AutoAction9setActionEiiiiPN6status15CharacterStatusE kind:function(thumb,size=0x128) addr:0x0213817c
+_ZN3btl10AutoAction14setDebugActionEv kind:function(thumb,size=0x64) addr:0x021382a4
+_ZN3btl10AutoAction21setDebugDefenceActionEv kind:function(thumb,size=0x1a) addr:0x02138308
+_ZN3btl10AutoAction21setDebugConfuseActionEv kind:function(thumb,size=0x14) addr:0x02138324
+_ZN3btl10AutoAction26setDebugNormalAttackActionEi kind:function(thumb,size=0xa8) addr:0x02138338
+_ZN3btl10AutoAction23setDebugParupunteActionEv kind:function(thumb,size=0x1a) addr:0x021383e0
+_ZN3btl10AutoAction24setDebugMoreMemoryActionEv kind:function(thumb,size=0x1a) addr:0x021383fc
+_ZN3btl15AutoActionParamC2Ev kind:function(thumb,size=0x20) addr:0x02138418
+_ZN3btl15AutoActionParamD2Ev kind:function(thumb,size=0x12) addr:0x02138438
+_ZN3btl15AutoActionParam5setupEiiPN6status15CharacterStatusENS0_11ENABLE_TYPEE kind:function(thumb,size=0xf4) addr:0x0213844c
+_ZN3btl15AutoActionParam5clearEv kind:function(thumb,size=0x70) addr:0x02138540
+_ZN3btl15AutoActionParam11setupBeforeEv kind:function(thumb,size=0x2) addr:0x021385b0
+_ZN3btl15AutoActionParam11setupTargetEv kind:function(thumb,size=0x3e) addr:0x021385b4
+_ZN3btl15AutoActionParam15calcEffectValueEv kind:function(thumb,size=0x70) addr:0x021385f4
+_ZN3btl15AutoActionParam24calcEffectValueExceptionEv kind:function(thumb,size=0x2) addr:0x02138664
+_ZN3btl15AutoActionParam17calcActionDefenceEv kind:function(thumb,size=0xe0) addr:0x02138668
+_ZN3btl15AutoActionParam26calcActionDefenceExceptionEv kind:function(thumb,size=0x2) addr:0x02138748
+_ZN3btl15AutoActionParam21calcTargetEffectValueEv kind:function(thumb,size=0x58) addr:0x0213874c
+_ZN3btl15AutoActionParam22calcCorrectEffectValueEv kind:function(thumb,size=0x3e) addr:0x021387a4
+_ZN3btl15AutoActionParam31calcCorrectEffectValueExceptionEv kind:function(thumb,size=0x22) addr:0x021387e4
+_ZN3btl15AutoActionParam14calcGroupValueEv kind:function(thumb,size=0x54) addr:0x02138808
+_ZN3btl15AutoActionParam12calcAllValueEv kind:function(thumb,size=0x2) addr:0x0213885c
+_ZN3btl15AutoActionParam15calcTargetCountEv kind:function(thumb,size=0xc0) addr:0x02138860
+_ZN3btl15AutoActionParam22calcSelectGroupPreviewEv kind:function(thumb,size=0x2) addr:0x02138920
+_ZN3btl15AutoActionParam15calcSelectGroupEv kind:function(thumb,size=0x5c) addr:0x02138924
+_ZN3btl15AutoActionParam15calcSelectIndexEv kind:function(thumb,size=0x42) addr:0x02138980
+_ZN3btl15AutoActionParam14getSelectValueEv kind:function(thumb,size=0x1a) addr:0x021389c4
+_ZN3btl15AutoActionParam31calcCorrectEffectValueMahokantaEv kind:function(thumb,size=0x208) addr:0x021389e0
+_ZN3btl15AutoActionParam32calcCorrectEffectValueFollowWindEv kind:function(thumb,size=0x178) addr:0x02138be8
+_ZN3btl15AutoActionParam27calcCorrectEffectValueSleepEv kind:function(thumb,size=0x170) addr:0x02138d60
+_ZN3btl15AutoActionParam27calcCorrectEffectValueSpazzEv kind:function(thumb,size=0x1b8) addr:0x02138ed0
+_ZN3btl15AutoActionParam28calcCorrectEffectValueMyselfEv kind:function(thumb,size=0x64) addr:0x02139088
+_ZN3btl15AutoActionParam16getPriorityValueEv kind:function(thumb,size=0xa8) addr:0x021390ec
+_ZN3btl15AutoActionParam14getDamageValueEv kind:function(thumb,size=0xc0) addr:0x02139194
+_ZN3btl15AutoActionParam20enableTargetMahotoneERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x34) addr:0x02139254
+_ZN3btl15AutoActionParam29enableTargetMahotoneForPlayerERNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x56) addr:0x02139288
+_ZN3btl15AutoActionParam27enableTargetMahotoneToEnemyERNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x50) addr:0x021392e0
+_ZN3btl15AutoActionParam18enableTargetFubahaERNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x56) addr:0x02139330
+_ZN3btl15AutoActionParam22enableTargetFollowWindERNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x56) addr:0x02139388
+_ZN3btl15AutoActionParam20enableTargetMahokiteEiRNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x5c) addr:0x021393e0
+_ZN3btl15AutoActionParam24enableTargetInstantDeathEiRNS_23BattleSelectTargetParamES2_ kind:function(thumb,size=0x5c) addr:0x0213943c
+_ZN3btl15AutoActionParam17enableTargetDanceERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x34) addr:0x02139498
+_ZN3btl15AutoActionParam17enableTargetMpUseERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x34) addr:0x021394cc
+_ZN3btl15AutoActionParam23enableTargetDefenceDownERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x38) addr:0x02139500
+_ZN3btl15AutoActionParam24enableMpZeroTargetEnableEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x42) addr:0x02139538
+_ZN3btl15AutoActionParam26enableNoMpZeroTargetEnableERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x52) addr:0x0213957c
+_ZN3btl15AutoActionParam29checkTargetHaveMahotoneActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x021395d0
+_ZN3btl15AutoActionParam36checkTargetHaveMahotoneToEnemyActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x8c) addr:0x02139634
+_ZN3btl15AutoActionParam27checkTargetHaveFubahaActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x021396c0
+_ZN3btl15AutoActionParam31checkTargetHaveFollowWindActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x02139724
+_ZN3btl15AutoActionParam29checkTargetHaveMahokiteActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x02139788
+_ZN3btl15AutoActionParam33checkTargetHaveInstantDeathActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x48) addr:0x021397ec
+_ZN3btl15AutoActionParam26checkTargetHaveDanceActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x02139834
+_ZN3btl15AutoActionParam20checkTargetHaveMpUseEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x78) addr:0x02139898
+_ZN3btl15AutoActionParam19disableTarget2CountEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x3e) addr:0x02139910
+_ZN3btl15AutoActionParam26disableTarget2CountInGroupEiiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x64) addr:0x02139950
+_ZN3btl15AutoActionParam25disableTargetCountTwoOverERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x18) addr:0x021399b4
+_ZN3btl15AutoActionParam26disableTargetCountTwoUnderERNS_23BattleSelectTargetParamE kind:function(thumb,size=0x18) addr:0x021399cc
+_ZN3btl15AutoActionParam22setAttackValuePriorityERNS_23BattleSelectTargetParamE kind:function(thumb,size=0xdc) addr:0x021399e4
+_ZN3btl15AutoActionParam19disableDoubleActionEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x7c) addr:0x02139ac0
+_ZN3btl15AutoActionParam14disableOnceUseEiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x3e) addr:0x02139b3c
+_ZN3btl15AutoActionParam21disableOnceUseInGroupEiiRNS_23BattleSelectTargetParamE kind:function(thumb,size=0x34) addr:0x02139b7c
+_ZN3btl15AutoActionParam18checkActionDefenceEi kind:function(thumb,size=0x16) addr:0x02139bb0
+_ZN3btl15AutoActionParam12setEnemyTypeEv kind:function(thumb,size=0x34) addr:0x02139bc8
+_ZN3btl15AutoActionParam12getEnemyTypeEv kind:function(thumb,size=0xc) addr:0x02139bfc
+_ZN3btl15AutoActionParam15checkHeavyEnemyEv kind:function(thumb,size=0x104) addr:0x02139c08
+_ZN3btl15AutoActionParam16setDisableActionEv kind:function(thumb,size=0xf4) addr:0x02139d0c
+_ZN3btl15AutoActionParam15isDisableActionEi kind:function(thumb,size=0x24) addr:0x02139e00
+_ZN3btl15AutoActionParam5printEv kind:function(thumb,size=0x2) addr:0x02139e24
+__arraydtor$1618 kind:function(thumb,size=0x18) addr:0x02139e28 local
+_ZN3btl21AssistAutoActionParam15calcEffectValueEv kind:function(thumb,size=0x1c) addr:0x02139e40
+_ZN3btl21AssistAutoActionParam22calcCorrectEffectValueEv kind:function(thumb,size=0x1e0) addr:0x02139e5c
+_ZN3btl21AssistAutoActionParam18checkBaseConditionEi kind:function(thumb,size=0x220) addr:0x0213a03c
+_ZN3btl21AssistAutoActionParam22calcSelectGroupPreviewEv kind:function(thumb,size=0x30) addr:0x0213a25c
+_ZN3btl11BattleActor5setupEPN6status15CharacterStatusE kind:function(thumb,size=0x50) addr:0x0213a28c
+_ZN3btl11BattleActor10initializeEv kind:function(thumb,size=0x4c) addr:0x0213a2dc
+_ZN3btl11BattleActor9terminateEv kind:function(thumb,size=0x16) addr:0x0213a328
+_ZN3btl11BattleActor7executeEv kind:function(thumb,size=0x1a) addr:0x0213a340
+_ZN3btl11BattleActor5isEndEv kind:function(thumb,size=0x8) addr:0x0213a35c
+_ZN3btl11BattleActor9isTurnEndEv kind:function(thumb,size=0xc) addr:0x0213a364
+_ZN3btl11BattleActor22setActionTargetOnRoundEv kind:function(thumb,size=0x98) addr:0x0213a370
+_ZN3btl11BattleActor21setActionTargetOnTurnEPN6status14UseActionParamE kind:function(thumb,size=0xc8) addr:0x0213a408
+_ZN3btl11BattleActor24setActionTargetOnSpecialEPN6status14UseActionParamE kind:function(thumb,size=0x4a) addr:0x0213a4d0
+_ZN3btl11BattleActor20setAsobiActionSelectEPN6status14UseActionParamE kind:function(thumb,size=0x5c) addr:0x0213a51c
+_ZN3btl11BattleActor19setAsobiActionIndexEPN6status14UseActionParamE kind:function(thumb,size=0x48) addr:0x0213a578
+_ZN3btl11BattleActor8selectAIEPN6status14UseActionParamEi kind:function(thumb,size=0x104) addr:0x0213a5c0
+_ZN3btl11BattleActor19selectSpecialActionEPN6status14UseActionParamE kind:function(thumb,size=0x58) addr:0x0213a6c4
+_ZN3btl11BattleActor17selectVenomActionEPN6status14UseActionParamE kind:function(thumb,size=0x54) addr:0x0213a71c
+_ZN3btl11BattleActor20selectRecoveryActionEPN6status14UseActionParamE kind:function(thumb,size=0x54) addr:0x0213a770
+_ZN3btl11BattleActor22selectSpiritSongActionEPN6status14UseActionParamE kind:function(thumb,size=0x54) addr:0x0213a7c4
+_ZN3btl11BattleActor15setMonsterLeaveEPN6status14UseActionParamE kind:function(thumb,size=0x38) addr:0x0213a818
+_ZN3btl17BattleActorEffect19setResultBothEffectERN6status14UseActionParamEi kind:function(thumb,size=0x15c) addr:0x0213a850
+_ZN3btl17BattleActorEffect13setExecEffectERN6status14UseActionParamE kind:function(thumb,size=0x1bc) addr:0x0213a9ac
+_ZN3btl17BattleActorEffect21checkCommonExecEffectERN6status14UseActionParamE kind:function(thumb,size=0xe0) addr:0x0213ab68
+_ZN3btl17BattleActorEffect15setPlayerEffectERN6status14UseActionParamE kind:function(thumb,size=0x360) addr:0x0213ac48
+_ZN3btl17BattleActorEffect21checkPlayerExecEffectERN6status14UseActionParamE kind:function(thumb,size=0x2e) addr:0x0213afa8
+_ZN3btl17BattleActorEffect14setEnemyEffectERN6status14UseActionParamE kind:function(thumb,size=0x1b8) addr:0x0213afd8
+_ZN3btl17BattleActorEffect20checkEnemyExecEffectERN6status14UseActionParamE kind:function(thumb,size=0x2e) addr:0x0213b190
+_ZN3btl17BattleActorEffect20setResultEnemyEffectERN6status14UseActionParamE kind:function(thumb,size=0xb8) addr:0x0213b1c0
+_ZN3btl17BattleActorEffect22checkEnemyResultEffectERN6status14UseActionParamE kind:function(thumb,size=0x2e) addr:0x0213b278
+_ZN3btl17BattleActorEffect15setResultEffectERN6status14UseActionParamEi kind:function(thumb,size=0x350) addr:0x0213b2a8
+_ZN3btl17BattleActorEffect17setMegazaruEffectERN6status14UseActionParamEb kind:function(thumb,size=0xcc) addr:0x0213b5f8
+_ZN3btl20BattleActorAnimation16setExecAnimationERN6status14UseActionParamE kind:function(thumb,size=0x1cc) addr:0x0213b6c4
+_ZN3btl20BattleActorAnimation18checkExecAnimationERN6status14UseActionParamE kind:function(thumb,size=0xb8) addr:0x0213b890
+_ZN3btl20BattleActorAnimation20checkNormalAnimationERN6status14UseActionParamE kind:function(thumb,size=0x16) addr:0x0213b948
+_ZN3btl20BattleActorAnimation18setResultAnimationERN6status14UseActionParamEi kind:function(thumb,size=0x90) addr:0x0213b960
+_ZN3btl20BattleActorAnimation14setDamangeDrawEPN6status15CharacterStatusE kind:function(thumb,size=0x80) addr:0x0213b9f0
+_ZN3btl20BattleActorAnimation20checkResultAnimationERN6status14UseActionParamEi kind:function(thumb,size=0x4c) addr:0x0213ba70
+_ZN3btl20BattleActorAnimation25setResultAnimationMonsterERN6status14UseActionParamEi kind:function(thumb,size=0x5b4) addr:0x0213babc
+_ZN3btl20BattleActorAnimation18setStrengthDefenceEPN6status14UseActionParamE kind:function(thumb,size=0x54) addr:0x0213c070
+_ZN3btl20BattleActorAnimation14setMosyasSetupEPN6status14UseActionParamE kind:function(thumb,size=0x50) addr:0x0213c0c4
+_ZN3btl20BattleActorAnimation15setMosyasChangeEPN6status15CharacterStatusE kind:function(thumb,size=0xb4) addr:0x0213c114
+_ZN3btl20BattleActorAnimation16setMosyasReverseEPN6status15CharacterStatusE kind:function(thumb,size=0x94) addr:0x0213c1c8
+_ZN3btl20BattleActorAnimation16setMonsterChangeEPN6status15CharacterStatusE kind:function(thumb,size=0x5c) addr:0x0213c25c
+_ZN3btl20BattleActorAnimation13setCallFriendEPN6status15CharacterStatusE kind:function(thumb,size=0x2c) addr:0x0213c2b8
+_ZN3btl20BattleActorAnimation16gattaiSlimeStartEPN6status15CharacterStatusEi kind:function(thumb,size=0xe0) addr:0x0213c2e4
+_ZN3btl20BattleActorAnimation11gattaiSlimeEPN6status15CharacterStatusEi kind:function(thumb,size=0x270) addr:0x0213c3c4
+_ZN3btl11BattleArrayC1Ev kind:function(thumb,size=0x2) addr:0x0213c634
+_ZN3btl11BattleArrayD1Ev kind:function(thumb,size=0x2) addr:0x0213c638
+_ZN3btl11BattleArray5clearEv kind:function(thumb,size=0x70) addr:0x0213c63c
+_ZN3btl11BattleArray5setupEPiS1_ kind:function(thumb,size=0x14c) addr:0x0213c6ac
+_ZN3btl11BattleArray5setupEv kind:function(thumb,size=0x280) addr:0x0213c7f8
+_ZN3btl11BattleArray20getCtrlMonsterGroundEi kind:function(thumb,size=0x1a) addr:0x0213ca78
+_ZN3btl11BattleArray17getCtrlMonsterAirEi kind:function(thumb,size=0x24) addr:0x0213ca94
+_ZN3btl11BattleArray24getMonsterPositionGroundEi kind:function(thumb,size=0x12) addr:0x0213cab8
+_ZN3btl11BattleArray21getMonsterPositionAirEi kind:function(thumb,size=0x14) addr:0x0213cacc
+_ZN3btl11BattleArray3addEiii kind:function(thumb,size=0x1ac) addr:0x0213cae0
+_ZN3btl11BattleArray19addReservedPositionEiiii kind:function(thumb,size=0x88) addr:0x0213cc8c
+_ZN3btl11BattleArray3delEi kind:function(thumb,size=0x44) addr:0x0213cd14
+_ZN3btl11BattleArray5isAddEi kind:function(thumb,size=0xa4) addr:0x0213cd58
+_ZN3btl11BattleArray21isAddReservedPositionEii kind:function(thumb,size=0x54) addr:0x0213cdfc
+_ZN3btl11BattleArray12changeCtrlIdEii kind:function(thumb,size=0x78) addr:0x0213ce50
+_ZN3btl11BattleArray19searchRightPositionEPci kind:function(thumb,size=0x62) addr:0x0213cec8
+_ZN3btl11BattleArray18searchLeftPositionEPci kind:function(thumb,size=0x48) addr:0x0213cf2c
+_ZN3btl11BattleArray20searchCenterPositionEPcii kind:function(thumb,size=0x5c) addr:0x0213cf74
+_ZN3btl11BattleArray14putCtrlInArrayEPciii kind:function(thumb,size=0x1c) addr:0x0213cfd0
+_ZN3btl13BattleMonsterC1Ev kind:function(thumb,size=0x40) addr:0x0213cfec
+_ZN3btl13BattleMonster5setupEii kind:function(thumb,size=0x84) addr:0x0213d02c
+_ZN3btl13BattleMonster7cleanupEv kind:function(thumb,size=0x5c) addr:0x0213d0b0
+_ZN3btl13BattleMonster11setPositionERKN3dss12Fix32Vector3E kind:function(thumb,size=0xa) addr:0x0213d10c
+_ZN3btl13BattleMonster4drawEv kind:function(thumb,size=0xf8) addr:0x0213d118
+_ZN3btl13BattleMonster14startAnimationEii kind:function(thumb,size=0x15c) addr:0x0213d210
+_ZN3btl13BattleMonster20startMosyasAnimationEii kind:function(thumb,size=0x78) addr:0x0213d36c
+_ZN3btl13BattleMonster18setCameraAnimationEi kind:function(thumb,size=0x3c) addr:0x0213d3e4
+_ZN3btl13BattleMonster14startAnimationEi kind:function(thumb,size=0x16) addr:0x0213d420
+_ZN3btl13BattleMonster22startAnimationWithLoopEii kind:function(thumb,size=0x8) addr:0x0213d438
+_ZN3btl13BattleMonster20startAnimationCommonEiiii kind:function(thumb,size=0x22) addr:0x0213d440
+_ZN3btl13BattleMonster24startDefenceEndAnimationEv kind:function(thumb,size=0x1c) addr:0x0213d464
+_ZN3btl13BattleMonster11isKingSlimeEv kind:function(thumb,size=0x1c) addr:0x0213d480
+_ZN3btl13BattleMonster11startGattaiEv kind:function(thumb,size=0x40) addr:0x0213d49c
+_ZN3btl13BattleMonster20disappearGattaiSlimeEv kind:function(thumb,size=0x18) addr:0x0213d4dc
+_ZN3btl13BattleMonster18isAppearKingSlime2Ev kind:function(thumb,size=0x2e) addr:0x0213d4f4
+_ZN3btl13BattleMonster14setPaletteAnimEi kind:function(thumb,size=0xec) addr:0x0213d524
+_ZN3btl13BattleMonster17setPaletteAstoronEi kind:function(thumb,size=0xdc) addr:0x0213d610
+_ZN3btl13BattleMonster13setTransOfEndEv kind:function(thumb,size=0xe) addr:0x0213d6ec
+_ZN3btl13BattleMonster21setNextAnimationIndexEi kind:function(thumb,size=0x6) addr:0x0213d6fc
+_ZN3btl13BattleMonster18setupBossAnimationEv kind:function(thumb,size=0x20) addr:0x0213d704
+_ZN3btl13BattleMonster13isBossMonsterEv kind:function(thumb,size=0x2c) addr:0x0213d724
+_ZN3btl13BattleMonster16setBossAnimationEi kind:function(thumb,size=0x44) addr:0x0213d750
+_ZN3btl13BattleMonster13setDefenceEndEb kind:function(thumb,size=0x20) addr:0x0213d794
+_ZN3btl13BattleMonster12isDefenceEndEv kind:function(thumb,size=0x18) addr:0x0213d7b4
+_Z11runCallbackPFvvE kind:function(thumb,size=0xc) addr:0x0213d7cc local
+_ZN3btl12BattleSystemC1Ev kind:function(thumb,size=0xc) addr:0x0213d7d8
+_ZN3btl12BattleSystemD1Ev kind:function(thumb,size=0x2) addr:0x0213d7e4
+_ZN3btl12BattleSystem12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0213d7e8
+_ZN3btl12BattleSystem10initializeEv kind:function(thumb,size=0x150) addr:0x0213d824
+_ZN3btl12BattleSystem9terminateEv kind:function(thumb,size=0x78) addr:0x0213d974
+_ZN3btl12BattleSystem7executeEv kind:function(thumb,size=0x3c) addr:0x0213d9ec
+_ZN3btl12BattleSystem4drawEv kind:function(thumb,size=0x64) addr:0x0213da28
+_Z15onProtectFailedv kind:function(thumb,size=0x14) addr:0x0213da8c local
+_ZN3btl17BattleMonsterMaskC1Ev kind:function(thumb,size=0x54) addr:0x0213daa0
+_ZN3btl17BattleMonsterMaskD1Ev kind:function(thumb,size=0x18) addr:0x0213daf4
+_ZN3btl17BattleMonsterMask12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0213db0c
+_ZN3btl17BattleMonsterMask10initializeEv kind:function(thumb,size=0xc4) addr:0x0213db48
+_ZN3btl17BattleMonsterMask5setupEv kind:function(thumb,size=0x40) addr:0x0213dc0c
+_ZN3btl17BattleMonsterMask9terminateEv kind:function(thumb,size=0x2c) addr:0x0213dc4c
+_ZN3btl17BattleMonsterMask7executeEv kind:function(thumb,size=0x2) addr:0x0213dc78
+_ZN3btl17BattleMonsterMask6selectEi kind:function(thumb,size=0x4) addr:0x0213dc7c
+_ZN3btl17BattleMonsterMask4drawEv kind:function(thumb,size=0x118) addr:0x0213dc80
+_ZN3btl17BattleMonsterMask13calcTargetPosEi kind:function(thumb,size=0x6c) addr:0x0213dd98
+_ZN3btl17BattleMonsterMask12getTargetPosEi kind:function(thumb,size=0xfc) addr:0x0213de04
+_ZN3btl17BattleMonsterMask19getMonsterTouchRectEi kind:function(thumb,size=0xa8) addr:0x0213df00
+_ZN3btl19getMonsterAnimIndexEttt kind:function(thumb,size=0xd0) addr:0x0213dfa8
+_ZN3btl19getMonsterAnimIndexEtt kind:function(thumb,size=0xdc) addr:0x0213e078
+_ZN3btl15BattleStartTask15initialize_userEv kind:function(thumb,size=0x62) addr:0x0213e154
+_ZN3btl15BattleStartTask14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e1b8
+_ZN3btl16BattleFinishTask15initialize_userEv kind:function(thumb,size=0x240) addr:0x0213e1bc
+_ZN3btl16BattleFinishTask14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e3fc
+_ZN3btl25BattleTaskMonsterEscape0010initializeEv kind:function(thumb,size=0x88) addr:0x0213e400
+_ZN3btl25BattleTaskMonsterEscape005isEndEv kind:function(thumb,size=0x12) addr:0x0213e488
+_ZN3btl23BattleTaskMonsterEscape15initialize_userEv kind:function(thumb,size=0x10) addr:0x0213e49c
+_ZN3btl23BattleTaskMonsterEscape14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e4ac
+_ZN3btl23BattleTaskMonsterEscape5isEndEv kind:function(thumb,size=0x12) addr:0x0213e4b0
+_ZThn140_N3btl23BattleTaskMonsterEscape5isEndEv kind:function(thumb,size=0x1c) addr:0x0213e4c4
+_ZN3btl28BattleTaskMonsterDisappear0010initializeEv kind:function(thumb,size=0xf4) addr:0x0213e4e0
+_ZN3btl28BattleTaskMonsterDisappear005isEndEv kind:function(thumb,size=0x12) addr:0x0213e5d4
+_ZN3btl26BattleTaskMonsterDisappear15initialize_userEv kind:function(thumb,size=0x1a) addr:0x0213e5e8
+_ZN3btl26BattleTaskMonsterDisappear14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e604
+_ZN3btl26BattleTaskMonsterDisappear5isEndEv kind:function(thumb,size=0x12) addr:0x0213e608
+_ZThn140_N3btl26BattleTaskMonsterDisappear5isEndEv kind:function(thumb,size=0x1c) addr:0x0213e61c
+_ZN3btl19BattleExecStealItem10initializeEv kind:function(thumb,size=0x70) addr:0x0213e638
+_ZN3btl19BattleExecStealItem5isEndEv kind:function(thumb,size=0x12) addr:0x0213e6a8
+_ZN3btl21BattleExecStealItem0110initializeEv kind:function(thumb,size=0xd0) addr:0x0213e6bc
+_ZN3btl21BattleExecStealItem015isEndEv kind:function(thumb,size=0x12) addr:0x0213e78c
+_ZN3btl19BattleTaskStealItem15initialize_userEv kind:function(thumb,size=0x66) addr:0x0213e7a0
+_ZN3btl19BattleTaskStealItem14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e808
+_ZN3btl19BattleTaskStealItem5isEndEv kind:function(thumb,size=0x12) addr:0x0213e80c
+_ZThn140_N3btl19BattleTaskStealItem5isEndEv kind:function(thumb,size=0x1c) addr:0x0213e820
+_ZN3btl26BattleRoundEndRecoveryTask10initializeEv kind:function(thumb,size=0x54) addr:0x0213e83c
+_ZN3btl26BattleRoundEndRecoveryTask5isEndEv kind:function(thumb,size=0x12) addr:0x0213e890
+_ZN3btl22BattleRoundEndRecovery15initialize_userEv kind:function(thumb,size=0x78) addr:0x0213e8a4
+_ZN3btl22BattleRoundEndRecovery14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213e91c
+_ZN3btl21BattleRoundEndAstoron10initializeEv kind:function(thumb,size=0xb4) addr:0x0213e920
+_ZN3btl21BattleRoundEndAstoron5isEndEv kind:function(thumb,size=0x12) addr:0x0213e9d4
+_ZN3btl21BattleRoundEndAstoron8isEnableEv kind:function(thumb,size=0x74) addr:0x0213e9e8
+_ZN3btl14BattleRoundEnd15initialize_userEv kind:function(thumb,size=0x2e) addr:0x0213ea5c
+_ZN3btl14BattleRoundEnd14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213ea8c
+_ZN3btl14BattleRoundEnd5isEndEv kind:function(thumb,size=0x12) addr:0x0213ea90
+_ZN3btl22BattleRoundEndRecovery5isEndEv kind:function(thumb,size=0x12) addr:0x0213eaa4
+_ZThn140_N3btl22BattleRoundEndRecovery5isEndEv kind:function(thumb,size=0x1c) addr:0x0213eab8
+_ZThn140_N3btl14BattleRoundEnd5isEndEv kind:function(thumb,size=0x1c) addr:0x0213ead4
+_ZN3btl18BattleRoundExecute15initialize_userEv kind:function(thumb,size=0xc2) addr:0x0213eaf0
+_ZN3btl18BattleRoundExecute14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213ebb4
+_ZN3btl18BattleRoundExecute10initializeEv kind:function(thumb,size=0x2) addr:0x0213ebb8
+_ZN3btl18BattleRoundExecute9terminateEv kind:function(thumb,size=0x2) addr:0x0213ebbc
+_ZN3btl18BattleRoundExecute16interruptTaskEndEv kind:function(thumb,size=0x128) addr:0x0213ebc0
+_ZN3btl18BattleRoundExecute9isTurnEndEv kind:function(thumb,size=0x20) addr:0x0213ece8
+_ZN3btl18BattleRoundExecute7executeEv kind:function(thumb,size=0x2) addr:0x0213ed08
+_ZN3btl18BattleRoundExecute5isEndEv kind:function(thumb,size=0x12) addr:0x0213ed0c
+_ZThn140_N3btl18BattleRoundExecute5isEndEv kind:function(thumb,size=0x1c) addr:0x0213ed20
+_ZThn140_N3btl18BattleRoundExecute7executeEv kind:function(thumb,size=0x1c) addr:0x0213ed3c
+_ZThn140_N3btl18BattleRoundExecute9terminateEv kind:function(thumb,size=0x1c) addr:0x0213ed58
+_ZThn140_N3btl18BattleRoundExecute10initializeEv kind:function(thumb,size=0x1c) addr:0x0213ed74
+_ZN3btl20BattleTaskCallFriend10initializeEv kind:function(thumb,size=0x180) addr:0x0213ed90
+_ZN3btl20BattleTaskCallFriend5isEndEv kind:function(thumb,size=0x8) addr:0x0213ef10
+_ZN3btl16BattleRoundStart15initialize_userEv kind:function(thumb,size=0x1a) addr:0x0213ef18
+_ZN3btl16BattleRoundStart14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213ef34
+_ZN3btl16BattleRoundStart5isEndEv kind:function(thumb,size=0x12) addr:0x0213ef38
+_ZThn140_N3btl16BattleRoundStart5isEndEv kind:function(thumb,size=0x1c) addr:0x0213ef4c
+_ZN3btl11BattleRound15initialize_userEv kind:function(thumb,size=0xd0) addr:0x0213ef68
+_ZN3btl11BattleRound14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213f038
+_ZN3btl11BattleRound9isTurnEndEv kind:function(thumb,size=0x1e) addr:0x0213f03c
+_ZN3btl17BattleTaskSleep0010initializeEv kind:function(thumb,size=0x7c) addr:0x0213f05c
+_ZN3btl17BattleTaskSleep005isEndEv kind:function(thumb,size=0x12) addr:0x0213f0d8
+_ZN3btl15BattleTaskSleep15initialize_userEv kind:function(thumb,size=0x80) addr:0x0213f0ec
+_ZN3btl15BattleTaskSleep14terminate_userEv kind:function(thumb,size=0x2) addr:0x0213f16c
+_ZN3btl15BattleTaskSleep5isEndEv kind:function(thumb,size=0x12) addr:0x0213f170
+_ZThn140_N3btl15BattleTaskSleep5isEndEv kind:function(thumb,size=0x1c) addr:0x0213f184
+_ZN3btl21BattleTransformEffectC1Ev kind:function(thumb,size=0x40) addr:0x0213f1a0
+_ZN3btl21BattleTransformEffectD1Ev kind:function(thumb,size=0x24) addr:0x0213f1e0
+_ZN3btl21BattleTransformEffect5setupEiii kind:function(thumb,size=0x17c) addr:0x0213f204
+_ZN3btl21BattleTransformEffect7executeEv kind:function(thumb,size=0xec) addr:0x0213f380
+_ZN3btl21BattleTransformEffect7cleanupEv kind:function(thumb,size=0x2a) addr:0x0213f46c
+_ZN3btl21BattleTransformEffect8loadNextEv kind:function(thumb,size=0xc4) addr:0x0213f498
+_ZN3btl21BattleTransformEffect5isEndEv kind:function(thumb,size=0x14) addr:0x0213f55c
+_Z8waitLoadv kind:function(thumb,size=0x2) addr:0x0213f570 local
+_ZN3btl24BattleTransformAnimationC1Ev kind:function(thumb,size=0x12) addr:0x0213f574
+_ZN3btl24BattleTransformAnimationD1Ev kind:function(thumb,size=0xe) addr:0x0213f588
+_ZN3btl24BattleTransformAnimation5setupEiiii kind:function(thumb,size=0x5c) addr:0x0213f598
+_ZN3btl24BattleTransformAnimation4drawEv kind:function(thumb,size=0x50) addr:0x0213f5f4
+_ZN3btl24BattleTransformAnimation7executeEv kind:function(thumb,size=0x2c4) addr:0x0213f644
+_ZN3btl24BattleTransformAnimation7cleanupEv kind:function(thumb,size=0x32) addr:0x0213f908
+_ZN3btl24BattleTransformAnimation5isEndEv kind:function(thumb,size=0xe) addr:0x0213f93c
+_ZN3btl18BattleMonsterDraw2C1Ev kind:function(thumb,size=0x38) addr:0x0213f94c
+_ZN3btl13BattleMonsterD1Ev kind:function(thumb,size=0x1c) addr:0x0213f984
+_ZN3btl18BattleMonsterDraw2D1Ev kind:function(thumb,size=0x28) addr:0x0213f9a0
+_ZN3btl18BattleMonsterDraw212getSingletonEv kind:function(thumb,size=0x3c) addr:0x0213f9c8
+_ZN3btl18BattleMonsterDraw25setupEv kind:function(thumb,size=0x98) addr:0x0213fa04
+_ZN3btl18BattleMonsterDraw27cleanupEv kind:function(thumb,size=0x1a) addr:0x0213fa9c
+_ZN3btl18BattleMonsterDraw216setupBattleArrayEii kind:function(thumb,size=0x108) addr:0x0213fab8
+_ZN3btl18BattleMonsterDraw25setupEiib kind:function(thumb,size=0xa8) addr:0x0213fbc0
+_ZN3btl18BattleMonsterDraw27cleanupEib kind:function(thumb,size=0x2c) addr:0x0213fc68
+_ZN3btl18BattleMonsterDraw214addBattleArrayEiii kind:function(thumb,size=0x158) addr:0x0213fc94
+_ZN3btl18BattleMonsterDraw214delBattleArrayEi kind:function(thumb,size=0x28) addr:0x0213fdec
+_ZN3btl18BattleMonsterDraw210setupArrayEPiS1_ kind:function(thumb,size=0x10) addr:0x0213fe14
+_ZN3btl18BattleMonsterDraw215getMonsterCountEv kind:function(thumb,size=0x38) addr:0x0213fe24
+_ZN3btl18BattleMonsterDraw24drawEv kind:function(thumb,size=0x38) addr:0x0213fe5c
+_ZN3btl18BattleMonsterDraw212isCallFriendEi kind:function(thumb,size=0x10) addr:0x0213fe94
+_ZN3btl18BattleMonsterDraw218isAppearKingSlime2Ev kind:function(thumb,size=0x28) addr:0x0213fea4
+_ZN3btl18BattleMonsterDraw222startAnimationWithLoopEiii kind:function(thumb,size=0x18) addr:0x0213fecc
+_ZN3btl18BattleMonsterDraw215changeArrayCtrlEii kind:function(thumb,size=0x10) addr:0x0213fee4
+_ZN3btl18BattleMonsterDraw224startDefenceEndAnimationEi kind:function(thumb,size=0x1c) addr:0x0213fef4
+_ZN3btl18BattleMonsterDraw224getMonsterPositionGroundEi kind:function(thumb,size=0x10) addr:0x0213ff10
+_ZN3btl22BattleActorSynchronize16startSynchronizeEii kind:function(thumb,size=0x6c) addr:0x0213ff20
+_ZN3btl22BattleActorSynchronize14setSynchronizeEi kind:function(thumb,size=0xec) addr:0x0213ff8c
+_ZN3btl22BattleTransformManagerC1Ev kind:function(thumb,size=0xc) addr:0x02140078
+_ZN3btl22BattleTransformManagerD1Ev kind:function(thumb,size=0xc) addr:0x02140084
+_ZN3btl22BattleTransformManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02140090
+_ZN3btl22BattleTransformManager10initializeEv kind:function(thumb,size=0x2) addr:0x021400cc
+_ZN3btl22BattleTransformManager9terminateEv kind:function(thumb,size=0x8) addr:0x021400d0
+_ZN3btl22BattleTransformManager7executeEv kind:function(thumb,size=0x20) addr:0x021400d8
+_ZN3btl22BattleTransformManager4drawEv kind:function(thumb,size=0xe) addr:0x021400f8
+_ZN3btl22BattleTransformManager5startEiiii kind:function(thumb,size=0x10) addr:0x02140108
+_ZN3btl22BattleTransformManager5isEndEv kind:function(thumb,size=0x12) addr:0x02140118
+_ZN3btl19BattleHoppingNumberC1Ev kind:function(thumb,size=0x2) addr:0x0214012c
+_ZN3btl19BattleHoppingNumberD1Ev kind:function(thumb,size=0x2) addr:0x02140130
+_ZN3btl19BattleHoppingNumber12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02140134
+_ZN3btl19BattleHoppingNumber10initializeEv kind:function(thumb,size=0x22) addr:0x02140170
+_ZN3btl19BattleHoppingNumber9setNumberEiii kind:function(thumb,size=0x6e) addr:0x02140194
+_ZN3btl19BattleHoppingNumber11getPositionEii kind:function(thumb,size=0x3c) addr:0x02140204
+_ZN3btl19BattleHoppingNumber9terminateEv kind:function(thumb,size=0x2) addr:0x02140240
+_ZN3btl19BattleHoppingNumber7executeEv kind:function(thumb,size=0x7a) addr:0x02140244
+_ZN3btl16BattleRoundSetup15initialize_userEv kind:function(thumb,size=0x2e) addr:0x021402c0
+_ZN3btl16BattleRoundSetup14terminate_userEv kind:function(thumb,size=0x16) addr:0x021402f0
+_ZN3btl16BattleRoundSetup10initializeEv kind:function(thumb,size=0x2) addr:0x02140308
+_ZN3btl16BattleRoundSetup9terminateEv kind:function(thumb,size=0x2) addr:0x0214030c
+_ZN3btl16BattleRoundSetup7executeEv kind:function(thumb,size=0x2) addr:0x02140310
+_ZN3btl16BattleRoundSetup5isEndEv kind:function(thumb,size=0x12) addr:0x02140314
+_ZThn140_N3btl16BattleRoundSetup5isEndEv kind:function(thumb,size=0x1c) addr:0x02140328
+_ZThn140_N3btl16BattleRoundSetup7executeEv kind:function(thumb,size=0x1c) addr:0x02140344
+_ZThn140_N3btl16BattleRoundSetup9terminateEv kind:function(thumb,size=0x1c) addr:0x02140360
+_ZThn140_N3btl16BattleRoundSetup10initializeEv kind:function(thumb,size=0x1c) addr:0x0214037c
+_ZN3dq65level9LevelData11setupBattleEv kind:function(thumb,size=0x18) addr:0x02140398
+_ZN3dq65level9LevelData13cleanupBattleEv kind:function(thumb,size=0x18) addr:0x021403b0
+_ZN3dq65level16LevelDataUtility15getAIParamIndexEi kind:function(thumb,size=0x4c) addr:0x021403c8
+_ZN3dq65level7AIParam5setupEv kind:function(thumb,size=0x54) addr:0x02140414
+_ZN3dq65level7AIParam7cleanupEv kind:function(thumb,size=0x2) addr:0x02140468
+_ZN3dq65level18MonsterSynchronize5setupEv kind:function(thumb,size=0x54) addr:0x0214046c
+_ZN3dq65level18MonsterSynchronize7cleanupEv kind:function(thumb,size=0x2) addr:0x021404c0
+_ZN3dq65level16MonsterTransform5setupEv kind:function(thumb,size=0x54) addr:0x021404c4
+_ZN3dq65level16MonsterTransform7cleanupEv kind:function(thumb,size=0x2) addr:0x02140518
+_Z22cmdGetBattleTransitionPv kind:function(thumb,size=0x60) addr:0x0214051c
+_Z19cmdBattleSystemLockPv kind:function(thumb,size=0x12) addr:0x0214057c
+_Z17cmdBattlePartyAddPv kind:function(thumb,size=0x14) addr:0x02140590
+_Z21cmdBattlePartyReorderPv kind:function(thumb,size=0x60) addr:0x021405a4
+_Z12cmdBattleEndPv kind:function(thumb,size=0x40) addr:0x02140604
+_Z18cmdIsBattleUseItemPv kind:function(thumb,size=0x10) addr:0x02140644
+_Z27cmdSetBattleNpcMonsterIndexPv kind:function(thumb,size=0x70) addr:0x02140654
+_Z24cmdSetBattleMonsterIndexPv kind:function(thumb,size=0x44) addr:0x021406c4
+_Z33cmdSetBattleMonsterAnimationIndexPv kind:function(thumb,size=0x50) addr:0x02140708
+_Z37cmdSetBattleMonsterLoopAnimationIndexPv kind:function(thumb,size=0x3c) addr:0x02140758
+_Z19cmdSetDisableEscapePv kind:function(thumb,size=0x24) addr:0x02140794
+_ZN13BattleMessage10initializeEPc kind:function(thumb,size=0x2a) addr:0x021407b8
+_ZN13BattleMessage7executeEv kind:function(thumb,size=0x2) addr:0x021407e4
+_ZN13BattleMessage5isEndEv kind:function(thumb,size=0x1c) addr:0x021407e8
+_ZN14BattleMessage210initializeEPc kind:function(thumb,size=0x36) addr:0x02140804
+_ZN14BattleMessage27executeEv kind:function(thumb,size=0x2) addr:0x0214083c
+_ZN14BattleMessage25isEndEv kind:function(thumb,size=0x1c) addr:0x02140840
+_Z15cmdBattleEffectPv kind:function(thumb,size=0x74) addr:0x0214085c
+_ZN15BattleTransform10initializeEPc kind:function(thumb,size=0x1c) addr:0x021408d0
+_ZN15BattleTransform7executeEv kind:function(thumb,size=0x2) addr:0x021408ec
+_ZN15BattleTransform5isEndEv kind:function(thumb,size=0x16) addr:0x021408f0
+_ZN19BattleMonsterAction10initializeEPc kind:function(thumb,size=0x2a4) addr:0x02140908
+_ZN19BattleMonsterAction7executeEv kind:function(thumb,size=0x8) addr:0x02140bac
+_ZN19BattleMonsterAction5isEndEv kind:function(thumb,size=0x10) addr:0x02140bb4
+_Z18cmdSetEventMessagePv kind:function(thumb,size=0x18) addr:0x02140bc4
+_Z14cmdIsBossDeathPv kind:function(thumb,size=0x1c) addr:0x02140bdc
+_Z18cmdBattleChangeBgmPv kind:function(thumb,size=0xc) addr:0x02140bf8
+_Z19cmdSetBattleHistoryPv kind:function(thumb,size=0x10) addr:0x02140c04
+_Z22cmdChangeBattleMonsterPv kind:function(thumb,size=0x4c) addr:0x02140c14
+_Z12cmdBattleWinv kind:function(thumb,size=0x1c) addr:0x02140c60
+_ZN19BattleMonsterAction9terminateEv kind:function(thumb,size=0x2) addr:0x02140c7c
+_ZN15BattleTransform9terminateEv kind:function(thumb,size=0x2) addr:0x02140c80
+_ZN13BattleMessageD1Ev kind:function(thumb,size=0x2) addr:0x02140c84
+_ZN14BattleMessage2D1Ev kind:function(thumb,size=0x2) addr:0x02140c88
+_ZN15BattleTransformD1Ev kind:function(thumb,size=0x2) addr:0x02140c8c
+_ZN19BattleMonsterActionD1Ev kind:function(thumb,size=0x2) addr:0x02140c90
+@2364 kind:data(any) addr:0x02140c94 local
+@1334 kind:data(any) addr:0x02140ca4 local
+@1337 kind:data(any) addr:0x02140cac local
+@1340 kind:data(any) addr:0x02140cb8 local
+@1343 kind:data(any) addr:0x02140cc8 local
+@3940 kind:data(any) addr:0x02140cdc local
+__sinit_BattleCamera.cpp kind:function(thumb,size=0x34) addr:0x02140cec local
+__sinit_AutoActionParam.cpp kind:function(thumb,size=0x48) addr:0x02141130 local
+__sinit_AssistAutoActionParam.cpp kind:function(thumb,size=0x38) addr:0x02141178 local
+__sinit_BattleActor.cpp kind:function(thumb,size=0x20) addr:0x021411b0 local
+__sinit_BattleMonsterMask.cpp kind:function(thumb,size=0x14) addr:0x021411d0 local
+__sinit_BattleTaskMonsterEscape.cpp kind:function(thumb,size=0x54) addr:0x021411e4 local
+__sinit_BattleTaskMonsterDisappear.cpp kind:function(thumb,size=0x54) addr:0x02141238 local
+__sinit_BattleMonsterDraw2.cpp kind:function(thumb,size=0x14) addr:0x0214128c local
+__sinit_ScriptBattleCommand.cpp kind:function(thumb,size=0xe8) addr:0x021412a0 local
+.p__sinit_BattleCamera.cpp kind:data(word) addr:0x02141388 local
+.p__sinit_AutoActionParam.cpp kind:data(word) addr:0x021413b4 local
+.p__sinit_AssistAutoActionParam.cpp kind:data(word) addr:0x021413b8 local
+.p__sinit_BattleActor.cpp kind:data(word) addr:0x021413bc local
+.p__sinit_BattleMonsterMask.cpp kind:data(word) addr:0x021413c0 local
+.p__sinit_BattleTaskMonsterEscape.cpp kind:data(word) addr:0x021413c4 local
+.p__sinit_BattleTaskMonsterDisappear.cpp kind:data(word) addr:0x021413c8 local
+.p__sinit_BattleMonsterDraw2.cpp kind:data(word) addr:0x021413cc local
+.p__sinit_ScriptBattleCommand.cpp kind:data(word) addr:0x021413d0 local
+@1944 kind:data(any) addr:0x021413e0 local
+@1954 kind:data(any) addr:0x021413ec local
+@3038 kind:data(any) addr:0x021413f8 local
+@3484 kind:data(any) addr:0x02141414 local
+btlMapPath kind:data(any) addr:0x02141430 local
+@2100 kind:data(any) addr:0x02141434 local
+@2106 kind:data(any) addr:0x02141440 local
+@2109 kind:data(any) addr:0x0214144c local
+_ZTVN3btl22BattleTaskDemolition00E kind:data(any) addr:0x02141458
+_ZTVN3btl19BattleTaskVictory00E kind:data(any) addr:0x02141868
+_ZTVN3btl23BattleTaskDefeatMonsterE kind:data(any) addr:0x02141880
+_ZTVN3btl16FirstReorderTaskE kind:data(any) addr:0x021418b4
+_ZTVN3btl12RoundEndTaskE kind:data(any) addr:0x021418cc
+_ZTVN3btl9StartTaskE kind:data(any) addr:0x021418e4
+_ZTVN3btl9RoundTaskE kind:data(any) addr:0x021418fc
+_ZTVN3btl8ExitTaskE kind:data(any) addr:0x02141914
+_ZTVN3btl12ExitWaitTaskE kind:data(any) addr:0x0214192c
+_ZTVN3btl16PartyReorderTaskE kind:data(any) addr:0x02141944
+_ZTVN3btl14DemolitionTaskE kind:data(any) addr:0x0214195c
+_ZTVN3btl15TimeReverseTaskE kind:data(any) addr:0x02141974
+_ZTVN3btl18TimeReverseEndTaskE kind:data(any) addr:0x0214198c
+_ZTVN3btl10EscapeTaskE kind:data(any) addr:0x021419a4
+_ZTVN3btl13BattleEndTaskE kind:data(any) addr:0x021419bc
+_ZTVN3btl11CommandTaskE kind:data(any) addr:0x021419d4
+_ZTVN3btl11EncountTaskE kind:data(any) addr:0x021419ec
+@3798 kind:data(any) addr:0x02141a04 local
+_ZTVN3btl23BattleExecJobLevelup01bE kind:data(any) addr:0x02141a0c
+_ZN3btl10AutoAction18attackActionRatio_E kind:data(any) addr:0x02141b84
+_ZN3btl15AutoActionParam20actionDefenceEnable_E kind:data(any) addr:0x02141b88
+@1901 kind:data(any) addr:0x02141c08 local
+s_animName kind:data(any) addr:0x02141c4c local
+@3338 kind:data(any) addr:0x02141cfc local
+@3339 kind:data(any) addr:0x02141d20 local
+@2444 kind:data(any) addr:0x02141d38 local
+@2695 kind:data(any) addr:0x02141d3c local
+@2696 kind:data(any) addr:0x02141d50 local
+_ZTVN3btl15BattleStartTaskE kind:data(any) addr:0x02141d64
+_ZTVN3btl16BattleFinishTaskE kind:data(any) addr:0x02141d7c
+_ZTVN3btl25BattleTaskMonsterEscape00E kind:data(any) addr:0x02141d94
+_ZTVN3btl23BattleTaskMonsterEscapeE kind:data(any) addr:0x02141dac
+_ZTVN3btl28BattleTaskMonsterDisappear00E kind:data(any) addr:0x02141de0
+_ZTVN3btl26BattleTaskMonsterDisappearE kind:data(any) addr:0x02141df8
+_ZTVN3btl21BattleExecStealItem01E kind:data(any) addr:0x02141e2c
+_ZTVN3btl19BattleExecStealItemE kind:data(any) addr:0x02141e44
+_ZTVN3btl19BattleTaskStealItemE kind:data(any) addr:0x02141e5c
+_ZTVN3btl26BattleRoundEndRecoveryTaskE kind:data(any) addr:0x02141e90
+_ZTVN3btl21BattleRoundEndAstoronE kind:data(any) addr:0x02141ea8
+_ZTVN3btl14BattleRoundEndE kind:data(any) addr:0x02141ec0
+_ZTVN3btl22BattleRoundEndRecoveryE kind:data(any) addr:0x02141ef4
+_ZTVN3btl18BattleRoundExecuteE kind:data(any) addr:0x02141f28
+_ZTVN3btl20BattleTaskCallFriendE kind:data(any) addr:0x02141f68
+_ZTVN3btl16BattleRoundStartE kind:data(any) addr:0x02141f80
+_ZTVN3btl11BattleRoundE kind:data(any) addr:0x02141fb4
+_ZTVN3btl17BattleTaskSleep00E kind:data(any) addr:0x02141fcc
+_ZTVN3btl15BattleTaskSleepE kind:data(any) addr:0x02141fe4
+@3253 kind:data(any) addr:0x02142018 local
+@3254 kind:data(any) addr:0x02142038 local
+@3289 kind:data(any) addr:0x02142058 local
+_ZN3btl18BattleMonsterDraw217airMonsterHeight_E kind:data(any) addr:0x0214207c
+@2475 kind:data(any) addr:0x02142080 local
+_ZN3btl18BattleMonsterDraw215addNoDrawParam_E kind:data(any) addr:0x02142084
+_ZTVN3btl16BattleRoundSetupE kind:data(any) addr:0x02142088
+_ZN3dq65level7AIParam9filename_E kind:data(any) addr:0x021420c8
+@235 kind:data(any) addr:0x021420cc local
+_ZN3dq65level18MonsterSynchronize9filename_E kind:data(any) addr:0x021420e8
+@214 kind:data(any) addr:0x021420ec local
+_ZN3dq65level16MonsterTransform9filename_E kind:data(any) addr:0x0214211c
+@214 kind:data(any) addr:0x02142120 local
+@670 kind:data(any) addr:0x0214214c local
+s_sleepHeadOffset2 kind:data(any) addr:0x02142150 local
+@668 kind:data(any) addr:0x02142154 local
+s_sleepHeight kind:data(any) addr:0x02142158 local
+s_sleepBodyOffset2 kind:data(any) addr:0x0214215c local
+@671 kind:data(any) addr:0x02142160 local
+@667 kind:data(any) addr:0x02142164 local
+s_sleepBodyOffset kind:data(any) addr:0x02142168 local
+@669 kind:data(any) addr:0x0214216c local
+s_sleepHeadOffset kind:data(any) addr:0x02142170 local
+s_sleepHeight2 kind:data(any) addr:0x02142174 local
+@672 kind:data(any) addr:0x02142178 local
+_ZGVm_singleton$1713 kind:bss addr:0x021421e0 local
+@1709 kind:bss addr:0x021421e4 local
+@1716 kind:bss addr:0x021421f0 local
+m_singleton$1713 kind:bss addr:0x021421fc local
+_ZN3btl26@unnamed@BattleCamera_cpp@10livecameraE kind:bss addr:0x02142334 local
+_ZGVbattleEffectManager$2347 kind:bss addr:0x02142eb4 local
+@2350 kind:bss addr:0x02142eb8 local
+battleEffectManager$2347 kind:bss addr:0x02142ec4 local
+_ZN3btl16BattleEffectUnit9resource_E kind:bss addr:0x02147014
+_ZN3btl16BattleEffectUnit8storage_E kind:bss addr:0x02147018
+_ZGVm_singleton$2119 kind:bss addr:0x0214701c local
+@2122 kind:bss addr:0x02147020 local
+m_singleton$2119 kind:bss addr:0x0214702c local
+_ZN3btl22g_BattleTaskDemolitionE kind:bss addr:0x021479a8
+_ZN3btl19g_BattleTaskEncountE kind:bss addr:0x02147a48
+_ZN3btl18g_BattleTaskEscapeE kind:bss addr:0x02147af0
+_ZN3btl15g_BattleTaskExpE kind:bss addr:0x02147b90
+_ZN3btl23g_BattleTaskFirstAttackE kind:bss addr:0x02147c40
+_ZN3btl16g_BattleTaskGoldE kind:bss addr:0x02147cec
+_ZN3btl19g_BattleTaskLevelupE kind:bss addr:0x02147dec
+_ZN3btl19g_BattleTaskReorderE kind:bss addr:0x02147f1c
+_ZN3btl12taskManager_E kind:bss addr:0x02147ff4
+_ZN3btl20playerDemolitionFlagE kind:bss addr:0x0214ac74 local
+_ZN3btl14timeReverseBgmE kind:bss addr:0x0214ac78 local
+_ZN3btl18BattleSelectTarget14specialTarget_E kind:bss addr:0x0214ac7c
+_ZN3btl18g_BattleTaskJobLv1E kind:bss addr:0x0214acb4
+_ZN3btl22g_BattleTaskJobLevelupE kind:bss addr:0x0214ad70
+_ZN3btl15AutoActionParam9bossFlag_E kind:bss addr:0x0214ae40
+_ZN3btl15AutoActionParam10turnCount_E kind:bss addr:0x0214ae44
+@1619 kind:bss addr:0x0214ae4c local
+_ZN3btl15AutoActionParam14disableAction_E kind:bss addr:0x0214ae58
+_ZN3btl15AutoActionParam11actionFlag_E kind:bss addr:0x0214ae74
+@1242 kind:bss addr:0x0214b0f4 local
+@1243 kind:bss addr:0x0214b100 local
+_ZN3btl21AssistAutoActionParam30playerBattleSelectTargetParam_E kind:bss addr:0x0214b10c
+_ZN3btl21AssistAutoActionParam31monsterBattleSelectTargetParam_E kind:bss addr:0x0214b1b8
+@1669 kind:bss addr:0x0214b268 local
+_ZN3btl10autoActionE kind:bss addr:0x0214b274
+_ZN3btl17BattleActorEffect5wait_E kind:bss addr:0x02159b5c
+_ZN3btl17BattleActorEffect5both_E kind:bss addr:0x02159b60
+s_bossAnimPath kind:bss addr:0x02159b64 local
+_ZGVm_singleton$3247 kind:bss addr:0x02159be4 local
+@3250 kind:bss addr:0x02159be8 local
+_ZN3btl15MonsterLinkListE kind:bss addr:0x02159bf4
+m_singleton$3247 kind:bss addr:0x0215a074 local
+_ZN3btl16MonsterAtTaiDataE kind:bss addr:0x0215a67c
+_ZN3btl5scaleE kind:bss addr:0x0215b89c local
+_ZGVbattleMonsterMask$2466 kind:bss addr:0x0215b8a0 local
+@2469 kind:bss addr:0x0215b8a4 local
+_ZN3btl17BattleMonsterMask15monsterRectTempE kind:bss addr:0x0215b8b0
+battleMonsterMask$2466 kind:bss addr:0x0215b8e0 local
+@1192 kind:bss addr:0x0215ba24 local
+_ZN3btl25g_BattleTaskMonsterEscapeE kind:bss addr:0x0215ba30
+@1192 kind:bss addr:0x0215bacc local
+_ZN3btl28g_BattleTaskMonsterDisappearE kind:bss addr:0x0215bad8
+defaultWidth kind:bss addr:0x0215bb7c local
+_ZGVm_singleton$2471 kind:bss addr:0x0215bb80 local
+@2474 kind:bss addr:0x0215bb84 local
+m_singleton$2471 kind:bss addr:0x0215bb90 local
+_ZGVm_singleton$30 kind:bss addr:0x021683a4 local
+@33 kind:bss addr:0x021683a8 local
+m_singleton$30 kind:bss addr:0x021683b4 local
+_ZGVm_singleton$466 kind:bss addr:0x021684f4 local
+@469 kind:bss addr:0x021684f8 local
+m_singleton$466 kind:bss addr:0x02168504 local
+_ZN3dq65level7AIParam5addr_E kind:bss addr:0x021686b4
+_ZN3dq65level7AIParam11loadSwitch_E kind:bss addr:0x021686b8
+_ZN3dq65level7AIParam7binary_E kind:bss addr:0x021686bc
+_ZN3dq65level7AIParam10container_E kind:bss addr:0x021686d0
+_ZN3dq65level18MonsterSynchronize5addr_E kind:bss addr:0x02169240
+_ZN3dq65level18MonsterSynchronize11loadSwitch_E kind:bss addr:0x02169244
+_ZN3dq65level18MonsterSynchronize7binary_E kind:bss addr:0x02169248
+_ZN3dq65level18MonsterSynchronize10container_E kind:bss addr:0x0216925c
+_ZN3dq65level16MonsterTransform5addr_E kind:bss addr:0x021693a0
+_ZN3dq65level16MonsterTransform11loadSwitch_E kind:bss addr:0x021693a4
+_ZN3dq65level16MonsterTransform7binary_E kind:bss addr:0x021693a8
+_ZN3dq65level16MonsterTransform10container_E kind:bss addr:0x021693bc
+g_BattleTransform kind:bss addr:0x0216940c
+g_BattleMessage2 kind:bss addr:0x02169410
+g_BattleMessage kind:bss addr:0x02169414
+@3905 kind:bss addr:0x02169418 local
+@3902 kind:bss addr:0x02169424 local
+g_BattleMonsterAction kind:bss addr:0x02169430
+@3903 kind:bss addr:0x0216943c local
+@3904 kind:bss addr:0x02169448 local
+_ZN3btl19BattleEffectStorageC1Ev kind:function(thumb,size=0x24) addr:0x0212de90
+_ZN3btl19BattleEffectStorageD1Ev kind:function(thumb,size=0x18) addr:0x0212deb4
+_ZN3btl19BattleEffectStorage10initializeEv kind:function(thumb,size=0xc) addr:0x0212decc
+_ZN3btl19BattleEffectStorage9terminateEv kind:function(thumb,size=0x2) addr:0x0212ded8
+_ZN3btl19BattleEffectStorage12getContainerEv kind:function(thumb,size=0x38) addr:0x0212dedc
+_ZN3btl19BattleEffectStorage16restoreContainerEv kind:function(thumb,size=0x10) addr:0x0212df14
+_ZN3btl19BattleEffectStorage17getContainerStockEv kind:function(thumb,size=0x10) addr:0x0212df24
+_ZTVN3btl11BattleActorE kind:data(any) addr:0x02141bf0
+_Z13getDiffStatusRN6status12PlayerStatusE kind:function(thumb,size=0x8) addr:0x02132e34 local
+__sinit_BattleTaskDemolition.cpp kind:function(thumb,size=0x40) addr:0x02140d20 local
+__sinit_BattleTaskEncount.cpp kind:function(thumb,size=0x54) addr:0x02140d60 local
+__sinit_BattleTaskEscape.cpp kind:function(thumb,size=0x40) addr:0x02140db4 local
+__sinit_BattleTaskExp.cpp kind:function(thumb,size=0x54) addr:0x02140df4 local
+__sinit_BattleTaskFirstAttack.cpp kind:function(thumb,size=0x54) addr:0x02140e48 local
+__sinit_BattleTaskGold.cpp kind:function(thumb,size=0x74) addr:0x02140e9c local
+__sinit_BattleTaskLevelup.cpp kind:function(thumb,size=0xd0) addr:0x02140f10 local
+__sinit_BattleTaskReorder.cpp kind:function(thumb,size=0x7c) addr:0x02140fe0 local
+__sinit_BattleRoot.cpp kind:function(thumb,size=0x20) addr:0x0214105c local
+__sinit_BattleTaskJobLevelup.cpp kind:function(thumb,size=0xb4) addr:0x0214107c local
+.p__sinit_BattleTaskDemolition.cpp kind:data(word) addr:0x0214138c local
+.p__sinit_BattleTaskEncount.cpp kind:data(word) addr:0x02141390 local
+.p__sinit_BattleTaskEscape.cpp kind:data(word) addr:0x02141394 local
+.p__sinit_BattleTaskExp.cpp kind:data(word) addr:0x02141398 local
+.p__sinit_BattleTaskFirstAttack.cpp kind:data(word) addr:0x0214139c local
+.p__sinit_BattleTaskGold.cpp kind:data(word) addr:0x021413a0 local
+.p__sinit_BattleTaskLevelup.cpp kind:data(word) addr:0x021413a4 local
+.p__sinit_BattleTaskReorder.cpp kind:data(word) addr:0x021413a8 local
+.p__sinit_BattleRoot.cpp kind:data(word) addr:0x021413ac local
+.p__sinit_BattleTaskJobLevelup.cpp kind:data(word) addr:0x021413b0 local
+@1085 kind:bss addr:0x0214799c local
+@1206 kind:bss addr:0x02147a3c local
+@1245 kind:bss addr:0x02147ae4 local
+@1666 kind:bss addr:0x02147b84 local
+@2667 kind:bss addr:0x02147c34 local
+@1745 kind:bss addr:0x02147ce0 local
+@1855 kind:bss addr:0x02147de0 local
+@1684 kind:bss addr:0x02147f10 local
+_ZGVm_singleton$3355 kind:bss addr:0x02147fd8 local
+@3189 kind:bss addr:0x02147fdc local
+@3358 kind:bss addr:0x02147fe8 local
+m_singleton$3355 kind:bss addr:0x02148068 local
+@1851 kind:bss addr:0x0214ac9c local
+@1852 kind:bss addr:0x0214aca8 local
+_ZTVN3btl20BattleTaskDemolitionE kind:data(any) addr:0x02141470
+_ZTVN3btl19BattleTaskEncount00E kind:data(any) addr:0x02141488
+_ZTVN3btl17BattleTaskEncountE kind:data(any) addr:0x021414a0
+_ZTVN3btl18BattleTaskEscape00E kind:data(any) addr:0x021414d4
+_ZTVN3btl16BattleTaskEscapeE kind:data(any) addr:0x021414ec
+_ZTVN3btl16BattleTaskGetExpE kind:data(any) addr:0x02141504
+_ZTVN3btl13BattleTaskExpE kind:data(any) addr:0x0214151c
+_ZTVN3btl21BattleExecFirstAttackE kind:data(any) addr:0x02141550
+_ZTVN3btl21BattleTaskFirstAttackE kind:data(any) addr:0x02141568
+_ZTVN3btl16BattleTaskGold00E kind:data(any) addr:0x0214159c
+_ZTVN3btl16BattleTaskGold01E kind:data(any) addr:0x021415b4
+_ZTVN3btl14BattleTaskGoldE kind:data(any) addr:0x021415cc
+_ZTVN3btl16BattleExecItem00E kind:data(any) addr:0x02141600
+_ZTVN3btl16BattleExecItem02E kind:data(any) addr:0x02141618
+_ZTVN3btl16BattleExecItem03E kind:data(any) addr:0x02141630
+_ZTVN3btl16BattleExecItem01E kind:data(any) addr:0x02141648
+_ZTVN3btl14BattleTaskItemE kind:data(any) addr:0x02141660
+_ZTVN3btl22BattleExecLevelupMaxMpE kind:data(any) addr:0x02141694
+_ZTVN3btl24BattleExecLevelupAbilityE kind:data(any) addr:0x021416ac
+_ZTVN3btl22BattleExecLevelupMaxHpE kind:data(any) addr:0x021416c4
+_ZTVN3btl22BattleExecLevelupSpellE kind:data(any) addr:0x021416dc
+_ZTVN3btl20BattleExecLevelupBgmE kind:data(any) addr:0x021416f4
+_ZTVN3btl23BattleExecLevelupStatusE kind:data(any) addr:0x0214170c
+_ZTVN3btl17BattleExecLevelupE kind:data(any) addr:0x02141724
+_ZTVN3btl20BattleTaskLevelupAllE kind:data(any) addr:0x0214173c
+_ZTVN3btl17BattleTaskLevelupE kind:data(any) addr:0x02141770
+_ZTVN3btl19BattleTaskReorder00E kind:data(any) addr:0x021417a4
+_ZTVN3btl19BattleTaskReorder03E kind:data(any) addr:0x021417bc
+_ZTVN3btl17BattleTaskReorderE kind:data(any) addr:0x021417d4
+_ZTVN3btl19BattleTaskReorder02E kind:data(any) addr:0x021417ec
+_ZTVN3btl19BattleTaskReorder01E kind:data(any) addr:0x02141804
+_ZTVN3btl16BattleExecStatusE kind:data(any) addr:0x0214181c
+_ZTVN3btl16BattleTaskStatusE kind:data(any) addr:0x02141834
+_ZTVN3btl22BattleExecJobLevelup01E kind:data(any) addr:0x02141a24
+_ZTVN3btl22BattleExecJobLevelup00E kind:data(any) addr:0x02141a3c
+_ZTVN3btl19BattleTaskJobLv1AllE kind:data(any) addr:0x02141a54
+_ZTVN3btl16BattleTaskJobLv1E kind:data(any) addr:0x02141a88
+_ZTVN3btl23BattleTaskJobLevelupAllE kind:data(any) addr:0x02141abc
+_ZTVN3btl20BattleTaskJobLevelupE kind:data(any) addr:0x02141af0
+_ZTVN3btl21AttackAutoActionParamE kind:data(any) addr:0x02141b24
+_ZTVN3btl23RecoveryAutoActionParamE kind:data(any) addr:0x02141b54
+_ZTVN3btl15AutoActionParamE kind:data(any) addr:0x02141b90
+_ZTVN3btl21AssistAutoActionParamE kind:data(any) addr:0x02141bc0
+data_ov000_0214b264 kind:bss addr:0x0214b264
+_ZN3btl15AutoActionParam12commandType_E kind:bss addr:0x0214ae48
+_ZTV14BattleMessage2 kind:data(any) addr:0x0214217c
+_ZTV19BattleMonsterAction kind:data(any) addr:0x02142194
+_ZTV15BattleTransform kind:data(any) addr:0x021421ac
+_ZTV13BattleMessage kind:data(any) addr:0x021421c4
+data_ov000_021421dc kind:data(any) addr:0x021421dc
+data_ov000_02169454 kind:bss addr:0x02169454

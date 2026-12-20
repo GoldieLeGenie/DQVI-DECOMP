@@ -1,0 +1,8 @@
+    .text       start:0x02177420 end:0x02177428 kind:code align:32
+    .ctor       start:0x02177428 end:0x02177428 kind:rodata align:4
+    .bss        start:0x02177440 end:0x02184040 kind:bss align:32
+
+src/ov012/ov012_entry.cpp:
+    complete
+    .text start:0x02177420 end:0x02177428
+    .bss start:0x02177440 end:0x02184040

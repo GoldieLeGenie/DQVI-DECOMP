@@ -1,0 +1,473 @@
+ov011_entry kind:function(thumb,size=0x2) addr:0x02177420
+_ZN25TownMenuItemSelectCommand9menuSetupEv kind:function(thumb,size=0x74) addr:0x02177424
+_ZN25TownMenuItemSelectCommand11menuExecuteEv kind:function(thumb,size=0x42) addr:0x02177498
+_ZN25TownMenuItemSelectCommand8menuDrawEv kind:function(thumb,size=0x30) addr:0x021774dc
+_ZN25TownMenuItemSelectCommand10menuUpdateEv kind:function(thumb,size=0x25c) addr:0x0217750c
+_ZN25TownMenuItemSelectCommand12judgeUseItemEv kind:function(thumb,size=0x148) addr:0x02177768
+_ZN25TownMenuItemSelectCommand14judgeEquipItemEv kind:function(thumb,size=0xac) addr:0x021778b0
+_ZN25TownMenuItemSelectCommand17setItemShowActionEv kind:function(thumb,size=0x188) addr:0x0217795c
+_ZN25TownMenuItemSelectCommand14judgeThrowItemEv kind:function(thumb,size=0x78) addr:0x02177ae4
+_ZN25TownMenuItemSelectCommand15getCommandCountEv kind:function(thumb,size=0x1e) addr:0x02177b5c
+_ZN25TownMenuItemSelectCommand14closeMenuCheckEv kind:function(thumb,size=0x40) addr:0x02177b7c
+_ZN28TownMenuItemSelectCommandUse9menuSetupEv kind:function(thumb,size=0x4a) addr:0x02177bbc
+_ZN28TownMenuItemSelectCommandUse8menuDrawEv kind:function(thumb,size=0xe) addr:0x02177c08
+_ZN28TownMenuItemSelectCommandUse10menuUpdateEv kind:function(thumb,size=0xa8) addr:0x02177c18
+_ZN28TownMenuItemSelectCommandUse15useItemNoTargetEv kind:function(thumb,size=0xd4) addr:0x02177cc0
+_ZN28TownMenuItemSelectCommandUse14closeMenuCheckEv kind:function(thumb,size=0x40) addr:0x02177d94
+_ZN28TownMenuItemSelectCommandUse10resultItemEv kind:function(thumb,size=0x58) addr:0x02177dd4
+_ZN28TownMenuItemSelectCommandUse11menuExecuteEv kind:function(thumb,size=0x2) addr:0x02177e2c
+_ZN25TownMenu_ITEM_CHECKTARGET9menuSetupEv kind:function(thumb,size=0x5a) addr:0x02177e30
+_ZN25TownMenu_ITEM_CHECKTARGET8menuDrawEv kind:function(thumb,size=0xe) addr:0x02177e8c
+_ZN25TownMenu_ITEM_CHECKTARGET10menuUpdateEv kind:function(thumb,size=0x2d4) addr:0x02177e9c
+_ZN25TownMenu_ITEM_CHECKTARGET13checkGiveFlagEv kind:function(thumb,size=0x52) addr:0x02178170
+_ZN25TownMenu_ITEM_CHECKTARGET10changeItemEj kind:function(thumb,size=0xc0) addr:0x021781c4
+_ZN25TownMenu_ITEM_CHECKTARGET13setTargetItemEv kind:function(thumb,size=0x5e) addr:0x02178284
+_ZN25TownMenu_ITEM_CHECKTARGET14closeMenuCheckEv kind:function(thumb,size=0x48) addr:0x021782e4
+_ZN25TownMenu_ITEM_CHECKTARGET11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217832c
+_ZN24TownMenu_ITEM_EQUIPCHECK9menuSetupEv kind:function(thumb,size=0x60) addr:0x02178330
+_ZN24TownMenu_ITEM_EQUIPCHECK8menuDrawEv kind:function(thumb,size=0xe) addr:0x02178390
+_ZN24TownMenu_ITEM_EQUIPCHECK10menuUpdateEv kind:function(thumb,size=0xcc) addr:0x021783a0
+_ZN24TownMenu_ITEM_EQUIPCHECK9equipItemEv kind:function(thumb,size=0xec) addr:0x0217846c
+_ZN24TownMenu_ITEM_EQUIPCHECK12openItemRootEv kind:function(thumb,size=0x54) addr:0x02178558
+_ZN24TownMenu_ITEM_EQUIPCHECK11menuExecuteEv kind:function(thumb,size=0x2) addr:0x021785ac
+_ZN29TownMenuItemSelectTargetChara9menuSetupEv kind:function(thumb,size=0x38) addr:0x021785b0
+_ZN29TownMenuItemSelectTargetChara11menuExecuteEv kind:function(thumb,size=0x2c) addr:0x021785e8
+_ZN29TownMenuItemSelectTargetChara8menuDrawEv kind:function(thumb,size=0x28) addr:0x02178614
+_ZN29TownMenuItemSelectTargetChara10menuUpdateEv kind:function(thumb,size=0xd8) addr:0x0217863c
+_ZN28TownMenuItemSelectTargetItem9menuSetupEv kind:function(thumb,size=0x4a) addr:0x02178714
+_ZN28TownMenuItemSelectTargetItem11menuExecuteEv kind:function(thumb,size=0x4c) addr:0x02178760
+_ZN28TownMenuItemSelectTargetItem8menuDrawEv kind:function(thumb,size=0x28) addr:0x021787ac
+_ZN28TownMenuItemSelectTargetItem10menuUpdateEv kind:function(thumb,size=0xac) addr:0x021787d4
+_ZN28TownMenuItemSelectTargetItem19isEmptySlotSelectedEi kind:function(thumb,size=0x32) addr:0x02178880
+_ZN17TownMenu_ITEM_USE9menuSetupEv kind:function(thumb,size=0xc0) addr:0x021788b4
+_ZN17TownMenu_ITEM_USE11menuExecuteEv kind:function(thumb,size=0x20) addr:0x02178974
+_ZN17TownMenu_ITEM_USE8menuDrawEv kind:function(thumb,size=0x3c) addr:0x02178994
+_ZN17TownMenu_ITEM_USE10menuUpdateEv kind:function(thumb,size=0x168) addr:0x021789d0
+_ZN17TownMenu_ITEM_USE14setActiveCharaEv kind:function(thumb,size=0x64) addr:0x02178b38
+_ZN17TownMenu_ITEM_USE7itemUseEv kind:function(thumb,size=0xfc) addr:0x02178b9c
+_ZN16TownMenuItemMove9menuSetupEv kind:function(thumb,size=0xa4) addr:0x02178c98
+_ZN16TownMenuItemMove11menuExecuteEv kind:function(thumb,size=0x20) addr:0x02178d3c
+_ZN16TownMenuItemMove8menuDrawEv kind:function(thumb,size=0x34) addr:0x02178d5c
+_ZN16TownMenuItemMove10menuUpdateEv kind:function(thumb,size=0x12c) addr:0x02178d90
+_ZN16TownMenuItemMove8execRuraEv kind:function(thumb,size=0x150) addr:0x02178ebc
+_ZN23TownMenuItemCharaSelect9menuSetupEv kind:function(thumb,size=0x52) addr:0x0217900c
+_ZN23TownMenuItemCharaSelect11menuExecuteEv kind:function(thumb,size=0x2c) addr:0x02179060
+_ZN23TownMenuItemCharaSelect8menuDrawEv kind:function(thumb,size=0x28) addr:0x0217908c
+_ZN23TownMenuItemCharaSelect10menuUpdateEv kind:function(thumb,size=0x154) addr:0x021790b4
+_ZN23TownMenuItemCharaSelect25selectFirstUnequippedItemEv kind:function(thumb,size=0x5e) addr:0x02179208
+_ZN23TownMenuItemSelectChara9menuSetupEv kind:function(thumb,size=0x7a) addr:0x02179268
+_ZN23TownMenuItemSelectChara11menuExecuteEv kind:function(thumb,size=0x20) addr:0x021792e4
+_ZN23TownMenuItemSelectChara8menuDrawEv kind:function(thumb,size=0x24) addr:0x02179304
+_ZN23TownMenuItemSelectChara10menuUpdateEv kind:function(thumb,size=0xf0) addr:0x02179328
+_ZN19TownMenu_MAGIC_MOVE9menuSetupEv kind:function(thumb,size=0x90) addr:0x02179418
+_ZN19TownMenu_MAGIC_MOVE11menuExecuteEv kind:function(thumb,size=0x20) addr:0x021794a8
+_ZN19TownMenu_MAGIC_MOVE8menuDrawEv kind:function(thumb,size=0x34) addr:0x021794c8
+_ZN19TownMenu_MAGIC_MOVE10menuUpdateEv kind:function(thumb,size=0x12c) addr:0x021794fc
+_ZN19TownMenu_MAGIC_MOVE8moveTownEv kind:function(thumb,size=0x16c) addr:0x02179628
+_ZN27TownMenu_MAGIC_CASTERSELECT9menuSetupEv kind:function(thumb,size=0x3a) addr:0x02179794
+_ZN27TownMenu_MAGIC_CASTERSELECT11menuExecuteEv kind:function(thumb,size=0x2c) addr:0x021797d0
+_ZN27TownMenu_MAGIC_CASTERSELECT8menuDrawEv kind:function(thumb,size=0x28) addr:0x021797fc
+_ZN27TownMenu_MAGIC_CASTERSELECT10menuUpdateEv kind:function(thumb,size=0x150) addr:0x02179824
+_ZN19TownMenu_MAGIC_ROOT9menuSetupEv kind:function(thumb,size=0x36) addr:0x02179974
+_ZN19TownMenu_MAGIC_ROOT11menuExecuteEv kind:function(thumb,size=0x38) addr:0x021799ac
+_ZN19TownMenu_MAGIC_ROOT8menuDrawEv kind:function(thumb,size=0x28) addr:0x021799e4
+_ZN19TownMenu_MAGIC_ROOT10menuUpdateEv kind:function(thumb,size=0x100) addr:0x02179a0c
+_ZN19TownMenu_MAGIC_ROOT8useMagicEv kind:function(thumb,size=0x80) addr:0x02179b0c
+_ZN19TownMenu_MAGIC_ROOT12useMoveMagicEv kind:function(thumb,size=0x38) addr:0x02179b8c
+_ZN19TownMenu_MAGIC_ROOT16useMagicNoTargetEv kind:function(thumb,size=0xec) addr:0x02179bc4
+_ZN19TownMenu_MAGIC_ROOT11resultMagicEv kind:function(thumb,size=0x140) addr:0x02179cb0
+_ZN25TownMenu_MAGIC_CHARSELECT9menuSetupEv kind:function(thumb,size=0x66) addr:0x02179df0
+_ZN25TownMenu_MAGIC_CHARSELECT11menuExecuteEv kind:function(thumb,size=0x20) addr:0x02179e58
+_ZN25TownMenu_MAGIC_CHARSELECT8menuDrawEv kind:function(thumb,size=0x34) addr:0x02179e78
+_ZN25TownMenu_MAGIC_CHARSELECT10menuUpdateEv kind:function(thumb,size=0x110) addr:0x02179eac
+_ZN25TownMenu_MAGIC_CHARSELECT8useMagicEv kind:function(thumb,size=0x54) addr:0x02179fbc
+_ZN25TownMenu_MAGIC_CHARSELECT13resultRebirthEv kind:function(thumb,size=0x1e) addr:0x0217a010
+_ZN23TownMenu_OPERATION_ROOT9menuSetupEv kind:function(thumb,size=0x34) addr:0x0217a030
+_ZN23TownMenu_OPERATION_ROOT11menuExecuteEv kind:function(thumb,size=0x40) addr:0x0217a064
+_ZN23TownMenu_OPERATION_ROOT8menuDrawEv kind:function(thumb,size=0x28) addr:0x0217a0a4
+_ZN23TownMenu_OPERATION_ROOT10menuUpdateEv kind:function(thumb,size=0x1a0) addr:0x0217a0cc
+_ZN23TownMenu_OPERATION_ROOT10boxUpArrayEv kind:function(thumb,size=0x44) addr:0x0217a26c
+_ZN23TownMenu_OPERATION_ROOT12checkTacticsEv kind:function(thumb,size=0x6c) addr:0x0217a2b0
+_ZN24TownMenu_OPERATION_EQUIP9menuSetupEv kind:function(thumb,size=0x2a) addr:0x0217a31c
+_ZN24TownMenu_OPERATION_EQUIP11menuExecuteEv kind:function(thumb,size=0x2e) addr:0x0217a348
+_ZN24TownMenu_OPERATION_EQUIP8menuDrawEv kind:function(thumb,size=0x28) addr:0x0217a378
+_ZN24TownMenu_OPERATION_EQUIP10menuUpdateEv kind:function(thumb,size=0x68) addr:0x0217a3a0
+_ZN28TownMenu_OPERATION_EQUIPITEM9menuSetupEv kind:function(thumb,size=0x84) addr:0x0217a408
+_ZN28TownMenu_OPERATION_EQUIPITEM11menuExecuteEv kind:function(thumb,size=0x2a) addr:0x0217a48c
+_ZN28TownMenu_OPERATION_EQUIPITEM8menuDrawEv kind:function(thumb,size=0x4c) addr:0x0217a4b8
+_ZN28TownMenu_OPERATION_EQUIPITEM10menuUpdateEv kind:function(thumb,size=0x2f0) addr:0x0217a504
+_ZN28TownMenu_OPERATION_EQUIPITEM15setItemTypeListEv kind:function(thumb,size=0xbc) addr:0x0217a7f4
+_ZN28TownMenu_OPERATION_EQUIPITEM8setEquipEv kind:function(thumb,size=0xb4) addr:0x0217a8b0
+_ZN26TownMenu_OPERATION_SETTING9menuSetupEv kind:function(thumb,size=0x5a) addr:0x0217a964
+_ZN26TownMenu_OPERATION_SETTING11menuExecuteEv kind:function(thumb,size=0x32) addr:0x0217a9c0
+_ZN26TownMenu_OPERATION_SETTING8menuDrawEv kind:function(thumb,size=0x2e) addr:0x0217a9f4
+_ZN26TownMenu_OPERATION_SETTING10menuUpdateEv kind:function(thumb,size=0xfc) addr:0x0217aa24
+_ZN26TownMenu_OPERATION_SETTING16loadOptionValuesEv kind:function(thumb,size=0x2c) addr:0x0217ab20
+_ZN26TownMenu_OPERATION_SETTING17updateSettingItemEPN4menu8MenuItemEi kind:function(thumb,size=0xdc) addr:0x0217ab4c
+_ZN26TownMenu_OPERATION_SETTING18drawSettingCursorsEv kind:function(thumb,size=0x60) addr:0x0217ac28
+_ZN30TownMenu_OPERATION_SHIFT_PARTY9menuSetupEv kind:function(thumb,size=0x38) addr:0x0217ac88
+_ZN30TownMenu_OPERATION_SHIFT_PARTY11menuExecuteEv kind:function(thumb,size=0x3a) addr:0x0217acc0
+_ZN30TownMenu_OPERATION_SHIFT_PARTY8menuDrawEv kind:function(thumb,size=0x38) addr:0x0217acfc
+_ZN30TownMenu_OPERATION_SHIFT_PARTY10menuUpdateEv kind:function(thumb,size=0x128) addr:0x0217ad34
+_ZN30TownMenu_OPERATION_SHIFT_PARTY14initializeListEv kind:function(thumb,size=0xae) addr:0x0217ae5c
+_ZN30TownMenu_OPERATION_SHIFT_PARTY12selectMemberEv kind:function(thumb,size=0x122) addr:0x0217af0c
+_ZN30TownMenu_OPERATION_SHIFT_PARTY11chengeCharaEv kind:function(thumb,size=0xa8) addr:0x0217b030
+_ZN30TownMenu_OPERATION_SHIFT_PARTY11setRestListEv kind:function(thumb,size=0xa2) addr:0x0217b0d8
+_ZN27TownMenu_OPERATION_SORTITEM9menuSetupEv kind:function(thumb,size=0x82) addr:0x0217b17c
+_ZN27TownMenu_OPERATION_SORTITEM11menuExecuteEv kind:function(thumb,size=0x3e) addr:0x0217b200
+_ZN27TownMenu_OPERATION_SORTITEM8menuDrawEv kind:function(thumb,size=0x34) addr:0x0217b240
+_ZN27TownMenu_OPERATION_SORTITEM10menuUpdateEv kind:function(thumb,size=0x170) addr:0x0217b274
+_ZN27TownMenu_OPERATION_SORTITEM9boxUpSackEv kind:function(thumb,size=0x3c) addr:0x0217b3e4
+_ZN27TownMenu_OPERATION_SORTITEM9boxUpItemEv kind:function(thumb,size=0x5c) addr:0x0217b420
+_ZN26TownMenu_OPERATION_TACTICS9menuSetupEv kind:function(thumb,size=0x94) addr:0x0217b47c
+_ZN26TownMenu_OPERATION_TACTICS11menuExecuteEv kind:function(thumb,size=0x48) addr:0x0217b510
+_ZN26TownMenu_OPERATION_TACTICS8menuDrawEv kind:function(thumb,size=0x3e) addr:0x0217b558
+_ZN26TownMenu_OPERATION_TACTICS10menuUpdateEv kind:function(thumb,size=0x128) addr:0x0217b598
+_ZN26TownMenu_OPERATION_TACTICS17loadActiveTacticsEv kind:function(thumb,size=0x2e) addr:0x0217b6c0
+_ZN26TownMenu_OPERATION_TACTICS12applyTacticsEv kind:function(thumb,size=0x74) addr:0x0217b6f0
+_ZN24TownMenu_OPERATION_ABORT9menuSetupEv kind:function(thumb,size=0x6c) addr:0x0217b764
+_ZN24TownMenu_OPERATION_ABORT10menuUpdateEv kind:function(thumb,size=0x9c) addr:0x0217b7d0
+_ZN24TownMenu_OPERATION_ABORT6cancelEv kind:function(thumb,size=0x28) addr:0x0217b86c
+_ZN24TownMenu_OPERATION_ABORT8menuDrawEv kind:function(thumb,size=0x2) addr:0x0217b894
+_ZN24TownMenu_OPERATION_ABORT11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217b898
+_ZN4menu12TownShopMenuC1Ev kind:function(thumb,size=0x14) addr:0x0217b89c
+_ZN4menu12TownShopMenuD1Ev kind:function(thumb,size=0x2) addr:0x0217b8b0
+_ZN4menu12TownShopMenu9menuSetupEv kind:function(thumb,size=0xc) addr:0x0217b8b4
+_ZN4menu12TownShopMenu11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217b8c0
+_ZN4menu12TownShopMenu8menuDrawEv kind:function(thumb,size=0x12) addr:0x0217b8c4
+_ZN4menu12TownShopMenu10menuUpdateEv kind:function(thumb,size=0x2) addr:0x0217b8d8
+_ZN4menu12TownShopMenu7setPageEi kind:function(thumb,size=0x184) addr:0x0217b8dc
+_ZN4menu12TownShopMenu8nextPageEv kind:function(thumb,size=0x16) addr:0x0217ba60
+_ZN15TownMenu_STATUS9menuSetupEv kind:function(thumb,size=0x64) addr:0x0217ba78
+_ZN15TownMenu_STATUS11menuExecuteEv kind:function(thumb,size=0x18) addr:0x0217badc
+_ZN15TownMenu_STATUS8menuDrawEv kind:function(thumb,size=0x6a) addr:0x0217baf4
+_ZN15TownMenu_STATUS10menuUpdateEv kind:function(thumb,size=0x2b0) addr:0x0217bb60
+_Z17townMenuOperationPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217be10
+_Z18townMenuIcon32GridPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217be2c
+_Z17townMenuBgmVolumePN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217be48
+_Z20townMenuEffectVolumePN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217be64
+_Z19townMenuBattleSpeedPN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217be80
+_Z12townMenuRootPN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217be9c
+_Z19townMenuItemCommandPN4menu8MenuItemEii kind:function(thumb,size=0x5c) addr:0x0217beb8
+_Z23townMenuItemSelectCharaPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217bf14
+_Z27townMenuItemSelectHalfCharaPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217bf30
+_Z23townMenuTacticsSelectTCPN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217bf4c
+_Z23townMenuPageTargetCharaPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217bf68
+_Z20townMenuTacticsBoxUpPN4menu8MenuItemEi kind:function(thumb,size=0x1c) addr:0x0217bf84
+_Z19townMenuRemoveEquipPN4menu8MenuItemE kind:function(thumb,size=0x14) addr:0x0217bfa0
+_Z19townMenuSelectMagicPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217bfb4
+_Z19townMenuStatusCharaPN4menu8MenuItemEii kind:function(thumb,size=0x1c) addr:0x0217bfd0
+_ZN19TownMenu_MAGIC_ROOTD1Ev kind:function(thumb,size=0x2) addr:0x0217bfec
+_ZN25TownMenu_MAGIC_CHARSELECTD1Ev kind:function(thumb,size=0x2) addr:0x0217bff0
+_ZN19TownMenu_MAGIC_MOVED1Ev kind:function(thumb,size=0x2) addr:0x0217bff4
+_ZN28TownMenuItemSelectCommandUseD1Ev kind:function(thumb,size=0x2) addr:0x0217bff8
+_ZN17TownMenu_ITEM_USED1Ev kind:function(thumb,size=0x2) addr:0x0217bffc
+_ZN16TownMenuItemMoveD1Ev kind:function(thumb,size=0x2) addr:0x0217c000
+_Z15getRootMenuKindi kind:function(thumb,size=0x34) addr:0x0217c004
+_Z15getRootMenuNamei kind:function(thumb,size=0x50) addr:0x0217c038
+_Z22getItemCommandNameListPii kind:function(thumb,size=0x9c) addr:0x0217c088
+_Z16getOperationNamei kind:function(thumb,size=0x64) addr:0x0217c124
+_Z16getEquipTypeNamei kind:function(thumb,size=0x40) addr:0x0217c188
+_Z24drawRootMenuTitleButtonsii kind:function(thumb,size=0xe4) addr:0x0217c1c8
+_Z18drawItemListWindowiii kind:function(thumb,size=0x1b8) addr:0x0217c2ac
+_Z14drawItemNameAtiii kind:function(thumb,size=0x44) addr:0x0217c464
+_Z19drawItemHelpMessageiii kind:function(thumb,size=0x6c) addr:0x0217c4a8
+_Z18drawItemTypeWindowi kind:function(thumb,size=0x44) addr:0x0217c514
+_Z19drawItemCommandListv kind:function(thumb,size=0x9c) addr:0x0217c558
+_Z20drawCharaSelectIconsii kind:function(thumb,size=0x170) addr:0x0217c5f4
+_Z25drawTargetCharaStatusPagei kind:function(thumb,size=0x174) addr:0x0217c764
+_Z23drawItemTargetEquipInfoi kind:function(thumb,size=0x230) addr:0x0217c8d8
+_Z15drawMagicMpCostii kind:function(thumb,size=0x54) addr:0x0217cb08
+_Z18drawCharaSpellListi kind:function(thumb,size=0x94) addr:0x0217cb5c
+_Z21drawSpellSelectWindowv kind:function(thumb,size=0x110) addr:0x0217cbf0
+_Z16drawWarpTownListi kind:function(thumb,size=0xc0) addr:0x0217cd00
+_Z21drawOperationCommandsv kind:function(thumb,size=0x74) addr:0x0217cdc0
+_Z19drawSortItemOptionsv kind:function(thumb,size=0x50) addr:0x0217ce34
+_Z18drawCharaListIconsPci kind:function(thumb,size=0x162) addr:0x0217ce84
+_Z15drawTacticsListPc kind:function(thumb,size=0x8c) addr:0x0217cfe8
+_Z18drawTacticsChoicesv kind:function(thumb,size=0x54) addr:0x0217d074
+_Z22drawShiftPartyIconListPcS_i kind:function(thumb,size=0xc8) addr:0x0217d0c8
+_Z21drawOperationSubTitlei kind:function(thumb,size=0x3c) addr:0x0217d190
+_Z18drawActiveItemInfov kind:function(thumb,size=0x1b8) addr:0x0217d1cc
+_Z20drawEquipScreenTitlev kind:function(thumb,size=0x1c) addr:0x0217d384
+_Z17drawSettingLabelsv kind:function(thumb,size=0xc8) addr:0x0217d3a0
+_Z19drawShiftPartyLabelv kind:function(thumb,size=0x34) addr:0x0217d468
+_Z21drawEquipStatusChangei kind:function(thumb,size=0x2c4) addr:0x0217d49c
+_Z22drawEquipCandidateListPsii kind:function(thumb,size=0xa8) addr:0x0217d760
+_Z20drawStatusCharaIconsv kind:function(thumb,size=0xfc) addr:0x0217d808
+_Z20drawMoneyAndPlayTimev kind:function(thumb,size=0x118) addr:0x0217d904
+_Z20drawPartyHpMpSummaryv kind:function(thumb,size=0x170) addr:0x0217da1c
+_Z29drawPartyAttackDefenceSummaryv kind:function(thumb,size=0x200) addr:0x0217db8c
+_Z17drawTownShopGoodsi kind:function(thumb,size=0xfc) addr:0x0217dd8c
+_Z20drawItemEquippedMarki kind:function(thumb,size=0x44) addr:0x0217de88
+_Z15drawPageCounteriiii kind:function(thumb,size=0x4c) addr:0x0217decc
+_Z21drawPageCounterArrowsiii kind:function(thumb,size=0x40) addr:0x0217df18
+_Z23drawCarriageOrderNumberiiii kind:function(thumb,size=0x44) addr:0x0217df58
+_Z21drawTownCommandCursorii kind:function(thumb,size=0x14) addr:0x0217df9c
+_Z21drawCharaSelectPrompti kind:function(thumb,size=0xc0) addr:0x0217dfb0
+_Z16drawBottomPrompti kind:function(thumb,size=0x4c) addr:0x0217e070
+_Z18drawRootMenuScreeni kind:function(thumb,size=0x22) addr:0x0217e0bc
+_Z25drawItemCharaSelectScreeni kind:function(thumb,size=0x3e) addr:0x0217e0e0
+_Z20drawItemSelectScreenii kind:function(thumb,size=0x90) addr:0x0217e120
+_Z21drawItemCommandScreeni kind:function(thumb,size=0x50) addr:0x0217e1b0
+_Z23drawItemUseTargetScreeniii kind:function(thumb,size=0x3a) addr:0x0217e200
+_Z25drawItemTargetCharaScreeni kind:function(thumb,size=0x54) addr:0x0217e23c
+_Z24drawItemTargetItemScreeni kind:function(thumb,size=0x72) addr:0x0217e290
+_Z18drawItemMoveScreenii kind:function(thumb,size=0x22) addr:0x0217e304
+_Z27drawMagicCasterSelectScreeni kind:function(thumb,size=0x4e) addr:0x0217e328
+_Z26drawMagicSpellSelectScreeni kind:function(thumb,size=0x22) addr:0x0217e378
+_Z24drawWarpTownSelectScreenii kind:function(thumb,size=0x5e) addr:0x0217e39c
+_Z27drawMagicTargetSelectScreenii kind:function(thumb,size=0x5c) addr:0x0217e3fc
+_Z18drawStatusMainPagev kind:function(thumb,size=0x28) addr:0x0217e458
+_Z20drawStatusSecondPagev kind:function(thumb,size=0x2a) addr:0x0217e480
+_Z19drawStatusSpellPagei kind:function(thumb,size=0x38) addr:0x0217e4ac
+_Z28drawStatusPartySummaryScreenii kind:function(thumb,size=0x18) addr:0x0217e4e4
+_Z21drawStatusMoneyScreenv kind:function(thumb,size=0x10) addr:0x0217e4fc
+_Z23drawOperationRootScreeni kind:function(thumb,size=0x18) addr:0x0217e50c
+_Z18drawSortItemScreenPcii kind:function(thumb,size=0x70) addr:0x0217e524
+_Z17drawTacticsScreenPc kind:function(thumb,size=0x34) addr:0x0217e594
+_Z23drawTacticsSelectScreenPci kind:function(thumb,size=0x70) addr:0x0217e5c8
+_Z20drawShiftPartyScreenPcS_ii kind:function(thumb,size=0x66) addr:0x0217e638
+_Z17drawSettingScreenv kind:function(thumb,size=0x20) addr:0x0217e6a0
+_Z26drawEquipCharaSelectScreeni kind:function(thumb,size=0x28) addr:0x0217e6c0
+_Z15drawEquipScreenPsii kind:function(thumb,size=0x68) addr:0x0217e6e8
+_Z18drawItemMenuHeaderii kind:function(thumb,size=0x4a) addr:0x0217e750
+_Z19drawMagicMenuHeaderi kind:function(thumb,size=0x18) addr:0x0217e79c
+_Z20drawStatusMenuHeaderi kind:function(thumb,size=0x1c) addr:0x0217e7b4
+_Z19drawEquipMenuHeaderi kind:function(thumb,size=0x1e) addr:0x0217e7d0
+_ZN16CommonMenu_Dummy9menuSetupEv kind:function(thumb,size=0x6) addr:0x0217e7f0
+_ZN16CommonMenu_Dummy11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217e7f8
+_ZN16CommonMenu_Dummy8menuDrawEv kind:function(thumb,size=0x50) addr:0x0217e7fc
+_ZN16CommonMenu_Dummy10menuUpdateEv kind:function(thumb,size=0x2) addr:0x0217e84c
+_ZN16CommonMenu_Dummy10setMapInfoEi kind:function(thumb,size=0x1a) addr:0x0217e850
+_ZN19TownMenu_PARTY_TALK9menuSetupEv kind:function(thumb,size=0x280) addr:0x0217e86c
+_ZN19TownMenu_PARTY_TALK10menuUpdateEv kind:function(thumb,size=0x13c) addr:0x0217eaec
+_ZN19TownMenu_PARTY_TALK8menuDrawEv kind:function(thumb,size=0x2) addr:0x0217ec28
+_ZN19TownMenu_PARTY_TALK11menuExecuteEv kind:function(thumb,size=0x2) addr:0x0217ec2c
+_ZN4menu21TownMenuPlayerControlC1Ev kind:function(thumb,size=0x12) addr:0x0217ec30
+_ZN4menu21TownMenuPlayerControlD1Ev kind:function(thumb,size=0xc) addr:0x0217ec44
+_ZN4menu21TownMenuPlayerControl12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0217ec50
+_ZN4menu21TownMenuPlayerControl10initializeEv kind:function(thumb,size=0x34) addr:0x0217ec8c
+_ZN4menu21TownMenuPlayerControl23getActiveItemIndexToAllEv kind:function(thumb,size=0x38) addr:0x0217ecc0
+_ZN4menu21TownMenuPlayerControl23getTargetItemIndexToAllEv kind:function(thumb,size=0x38) addr:0x0217ecf8
+_ZN4menu21TownMenuPlayerControl16setActiveCommandEh kind:function(thumb,size=0x8a) addr:0x0217ed30
+_ZN4menu21TownMenuPlayerControl16getActiveCommandEv kind:function(thumb,size=0x82) addr:0x0217edbc
+_ZN4menu21TownMenuPlayerControl17getDrawCharaCountENS_9TOWN_MENUE kind:function(thumb,size=0x16) addr:0x0217ee40
+_ZN4menu21TownMenuPlayerControl30setPlayerActiveItemByChangeMaxEv kind:function(thumb,size=0x4c) addr:0x0217ee58
+_ZN4menu21TownMenuPlayerControl30setFukuroActiveItemByChangeMaxEv kind:function(thumb,size=0x56) addr:0x0217eea4
+_ZN4menu21TownMenuPlayerControl30setPlayerTargetItemByChangeMaxEv kind:function(thumb,size=0x4c) addr:0x0217eefc
+_ZN4menu21TownMenuPlayerControl30setFukuroTargetItemByChangeMaxEv kind:function(thumb,size=0x56) addr:0x0217ef48
+_ZN13TownMenu_ROOT9menuSetupEv kind:function(thumb,size=0x30) addr:0x0217efa0
+_ZN13TownMenu_ROOT11menuExecuteEv kind:function(thumb,size=0x10) addr:0x0217efd0
+_ZN13TownMenu_ROOT8menuDrawEv kind:function(thumb,size=0x24) addr:0x0217efe0
+_ZN13TownMenu_ROOT10menuUpdateEv kind:function(thumb,size=0x88) addr:0x0217f004
+_ZN13TownMenu_ROOT14executeCommandEv kind:function(thumb,size=0x178) addr:0x0217f08c
+_ZN13TownMenu_ROOT13openMagicMenuEv kind:function(thumb,size=0x70) addr:0x0217f204
+@1478 kind:data(any) addr:0x0217f274 local
+@89 kind:data(any) addr:0x0217f28c local
+@2964 kind:data(any) addr:0x0217f41c local
+__sinit_TownMenuInstances.cpp kind:function(thumb,size=0x438) addr:0x0217f430 local
+.p__sinit_TownMenuInstances.cpp kind:data(word) addr:0x0217f868 local
+_ZTV25TownMenuItemSelectCommand kind:data(any) addr:0x0217f880
+_ZTV25TownMenu_ITEM_CHECKTARGET kind:data(any) addr:0x0217f8b8
+_ZTV24TownMenu_ITEM_EQUIPCHECK kind:data(any) addr:0x0217f8d4
+_ZTV29TownMenuItemSelectTargetChara kind:data(any) addr:0x0217f8f0
+_ZTV28TownMenuItemSelectTargetItem kind:data(any) addr:0x0217f90c
+_ZTV17TownMenu_ITEM_USE kind:data(any) addr:0x0217f928
+_ZTV16TownMenuItemMove kind:data(any) addr:0x0217f944
+_ZTV23TownMenuItemCharaSelect kind:data(any) addr:0x0217f960
+_ZTV23TownMenuItemSelectChara kind:data(any) addr:0x0217f97c
+_ZTV19TownMenu_MAGIC_MOVE kind:data(any) addr:0x0217f998
+_ZTV27TownMenu_MAGIC_CASTERSELECT kind:data(any) addr:0x0217f9b4
+_ZTV19TownMenu_MAGIC_ROOT kind:data(any) addr:0x0217f9d0
+_ZTV25TownMenu_MAGIC_CHARSELECT kind:data(any) addr:0x0217f9ec
+_ZTV23TownMenu_OPERATION_ROOT kind:data(any) addr:0x0217fa08
+_ZTV24TownMenu_OPERATION_EQUIP kind:data(any) addr:0x0217fa24
+_ZTV28TownMenu_OPERATION_EQUIPITEM kind:data(any) addr:0x0217fa40
+g_TownMenuSettingParts kind:data(any) addr:0x0217fa78
+_ZTV30TownMenu_OPERATION_SHIFT_PARTY kind:data(any) addr:0x0217fac0
+_ZTV27TownMenu_OPERATION_SORTITEM kind:data(any) addr:0x0217fadc
+_ZTV26TownMenu_OPERATION_TACTICS kind:data(any) addr:0x0217faf8
+_ZTV24TownMenu_OPERATION_ABORT kind:data(any) addr:0x0217fb14
+_ZTVN4menu12TownShopMenuE kind:data(any) addr:0x0217fb30
+_ZTV15TownMenu_STATUS kind:data(any) addr:0x0217fb4c
+s_removeEquip kind:data(any) addr:0x0217fb68 local
+s_tacticsBoxUp kind:data(any) addr:0x0217fb7c local
+s_itemCommandNone kind:data(any) addr:0x0217fb9a local
+s_pageTargetChara kind:data(any) addr:0x0217fbcc local
+s_battleSpeed kind:data(any) addr:0x0217fbfe local
+s_selectHalfChara kind:data(any) addr:0x0217fc3a local
+s_effectVolume kind:data(any) addr:0x0217fc76 local
+s_itemCommandOnlyEquip kind:data(any) addr:0x0217fcb2 local
+s_itemCommandOnlyShow kind:data(any) addr:0x0217fcee local
+s_bgmVolume kind:data(any) addr:0x0217fd2a local
+s_statusChara kind:data(any) addr:0x0217fd66 local
+s_rootIcon kind:data(any) addr:0x0217fda4 local
+s_itemCommandAll kind:data(any) addr:0x0217fdec local
+s_tactics kind:data(any) addr:0x0217fe34 local
+s_operation kind:data(any) addr:0x0217fe7c local
+s_selectMagic kind:data(any) addr:0x0217fed8 local
+s_icon32Grid kind:data(any) addr:0x0217ff34 local
+s_selectChara kind:data(any) addr:0x0217ffa4 local
+s_parts kind:data(any) addr:0x02180e08 local
+@331 kind:data(any) addr:0x02180e40 local
+_ZTV13TownMenu_ROOT kind:data(any) addr:0x02180e64
+@539 kind:bss addr:0x02180e80 local
+gTownMenu_MapInfo kind:bss addr:0x02180ed4
+gTownMenu_OPERATION_ABORT kind:bss addr:0x02180ef4
+gTownShopMenu kind:bss addr:0x02180f14
+gTownMenu_ITEM_EQUIPCHECK kind:bss addr:0x02180f34
+gTownMenu_PARTY_TALK kind:bss addr:0x02180f5c
+gTownMenu_ITEM_CHECKTARGET kind:bss addr:0x02180f88
+gTownMenu_MAGIC_CASTERSELECT kind:bss addr:0x02180fb8
+gTownMenuItemSelectTargetItem kind:bss addr:0x02181044
+gTownMenu_ROOT kind:bss addr:0x021810d0
+gTownMenu_OPERATION_EQUIP kind:bss addr:0x0218115c
+gTownMenuItemSelectChara kind:bss addr:0x021811e8
+gTownMenuItemSelectTargetChara kind:bss addr:0x02181278
+gTownMenu_STATUS kind:bss addr:0x02181308
+gTownMenuItemCharaSelect kind:bss addr:0x02181398
+gTownMenu_OPERATION_ROOT kind:bss addr:0x0218142c
+gTownMenu_OPERATION_SORTITEM kind:bss addr:0x021814c0
+gTownMenuItemSelectCommand kind:bss addr:0x02181558
+gTownMenu_OPERATION_SHIFT_PARTY kind:bss addr:0x021815f0
+gTownMenu_OPERATION_TACTICS kind:bss addr:0x0218169c
+gTownMenu_OPERATION_EQUIPITEM kind:bss addr:0x0218179c
+gTownMenu_OPERATION_SETTING kind:bss addr:0x021818b8
+gTownMenuItemSelectCommandUse kind:bss addr:0x02181a10
+gTownMenu_MAGIC_ROOT kind:bss addr:0x02182094
+gTownMenu_MAGIC_CHARSELECT kind:bss addr:0x02182788
+gTownMenu_ITEM_USE kind:bss addr:0x02182e7c
+gTownMenu_MAGIC_MOVE kind:bss addr:0x0218357c
+gTownMenuItemMove kind:bss addr:0x02183cbc
+_ZGVplayerControl$1220 kind:bss addr:0x021843fc local
+@1223 kind:bss addr:0x02184400 local
+playerControl$1220 kind:bss addr:0x0218440c local
+data_ov011_02184430 kind:bss addr:0x02184430
+_ZTV16CommonMenu_Dummy kind:data(any) addr:0x02180dec
+_ZTV26TownMenu_OPERATION_SETTING kind:data(any) addr:0x0217fa5c
+_ZTV28TownMenuItemSelectCommandUse kind:data(any) addr:0x0217f89c
+_ZTV19TownMenu_PARTY_TALK kind:data(any) addr:0x02180e48
+@1892 kind:data(any) addr:0x0217f2a4 local
+@2703 kind:data(any) addr:0x0217f2ac local
+@2585 kind:data(any) addr:0x0217f2b4 local
+@2561 kind:data(any) addr:0x0217f2bc local
+@2255 kind:data(any) addr:0x0217f2c4 local
+@2726 kind:data(any) addr:0x0217f2cc local
+@2617 kind:data(any) addr:0x0217f2d4 local
+@2600 kind:data(any) addr:0x0217f2e0 local
+@2102 kind:data(any) addr:0x0217f2ec local
+@2719 kind:data(any) addr:0x0217f2f8 local
+@2142 kind:data(any) addr:0x0217f304 local
+@2177 kind:data(any) addr:0x0217f314 local
+@2682 kind:data(any) addr:0x0217f324 local
+@2546 kind:data(any) addr:0x0217f338 local
+@2671 kind:data(any) addr:0x0217f34c local
+@2420 kind:data(any) addr:0x0217f360 local
+@2008 kind:data(any) addr:0x0217f378 local
+@2092 kind:data(any) addr:0x0217f390 local
+@2541 kind:data(any) addr:0x0217f3b8 local
+@2558 kind:data(any) addr:0x0217f3e8 local
+s_str_02180014 kind:data(any) addr:0x02180014 local
+s_str_02180018 kind:data(any) addr:0x02180018
+s_str_0218001c kind:data(any) addr:0x0218001c
+s_str_02180020 kind:data(any) addr:0x02180020 local
+s_str_02180024 kind:data(any) addr:0x02180024
+s_str_02180028 kind:data(any) addr:0x02180028
+s_str_0218002c kind:data(any) addr:0x0218002c local
+s_str_02180030 kind:data(any) addr:0x02180030 local
+s_str_02180034 kind:data(any) addr:0x02180034 local
+s_str_02180038 kind:data(any) addr:0x02180038 local
+s_str_0218003c kind:data(any) addr:0x0218003c local
+s_str_02180040 kind:data(any) addr:0x02180040 local
+@2702 kind:data(any) addr:0x02180044 local
+@2681 kind:data(any) addr:0x0218004c local
+@2718 kind:data(any) addr:0x02180054 local
+@2141 kind:data(any) addr:0x0218005c local
+@2539 kind:data(any) addr:0x02180064 local
+@2540 kind:data(any) addr:0x0218006c local
+@2670 kind:data(any) addr:0x02180074 local
+@2725 kind:data(any) addr:0x0218007c local
+@2091 kind:data(any) addr:0x02180084 local
+@2176 kind:data(any) addr:0x0218008c local
+@2090 kind:data(any) addr:0x02180094 local
+s_titles_0218009c kind:data(any) addr:0x0218009c local
+s_parts_021800ac kind:data(any) addr:0x021800ac
+s_parts_021800c8 kind:data(any) addr:0x021800c8 local
+s_parts_021800e4 kind:data(any) addr:0x021800e4
+s_parts_02180100 kind:data(any) addr:0x02180100
+s_parts_0218011c kind:data(any) addr:0x0218011c local
+s_parts_02180138 kind:data(any) addr:0x02180138 local
+s_parts_02180154 kind:data(any) addr:0x02180154 local
+s_parts_02180170 kind:data(any) addr:0x02180170 local
+s_parts_0218018c kind:data(any) addr:0x0218018c
+s_parts_021801a8 kind:data(any) addr:0x021801a8 local
+s_parts_021801c4 kind:data(any) addr:0x021801c4 local
+s_parts_021801e0 kind:data(any) addr:0x021801e0 local
+s_parts_021801fc kind:data(any) addr:0x021801fc
+s_parts_02180218 kind:data(any) addr:0x02180218
+s_parts_02180234 kind:data(any) addr:0x02180234
+s_parts_02180250 kind:data(any) addr:0x02180250 local
+s_parts_0218026c kind:data(any) addr:0x0218026c local
+s_parts_02180288 kind:data(any) addr:0x02180288 local
+s_parts_021802a4 kind:data(any) addr:0x021802a4
+s_parts_021802c0 kind:data(any) addr:0x021802c0 local
+s_parts_021802dc kind:data(any) addr:0x021802dc
+s_parts_021802f8 kind:data(any) addr:0x021802f8
+s_parts_02180314 kind:data(any) addr:0x02180314 local
+s_parts_02180330 kind:data(any) addr:0x02180330 local
+s_parts_0218034c kind:data(any) addr:0x0218034c local
+s_parts_02180368 kind:data(any) addr:0x02180368 local
+s_parts_02180384 kind:data(any) addr:0x02180384 local
+s_parts_021803a0 kind:data(any) addr:0x021803a0 local
+s_parts_021803bc kind:data(any) addr:0x021803bc
+s_parts_021803d8 kind:data(any) addr:0x021803d8 local
+s_parts_021803f4 kind:data(any) addr:0x021803f4 local
+s_parts_02180410 kind:data(any) addr:0x02180410 local
+s_parts_0218042c kind:data(any) addr:0x0218042c
+s_parts_02180448 kind:data(any) addr:0x02180448
+s_parts_02180464 kind:data(any) addr:0x02180464
+s_parts_02180480 kind:data(any) addr:0x02180480
+s_parts_0218049c kind:data(any) addr:0x0218049c
+s_parts_021804c6 kind:data(any) addr:0x021804c6
+s_parts_021804f0 kind:data(any) addr:0x021804f0
+s_parts_0218051a kind:data(any) addr:0x0218051a local
+s_parts_02180544 kind:data(any) addr:0x02180544 local
+s_parts_0218056e kind:data(any) addr:0x0218056e local
+s_parts_02180598 kind:data(any) addr:0x02180598
+s_parts_021805c2 kind:data(any) addr:0x021805c2 local
+s_parts_021805ec kind:data(any) addr:0x021805ec local
+s_parts_02180616 kind:data(any) addr:0x02180616 local
+s_parts_02180640 kind:data(any) addr:0x02180640 local
+s_parts_0218066a kind:data(any) addr:0x0218066a local
+s_parts_02180694 kind:data(any) addr:0x02180694
+s_parts_021806be kind:data(any) addr:0x021806be local
+s_parts_021806e8 kind:data(any) addr:0x021806e8
+s_parts_02180712 kind:data(any) addr:0x02180712 local
+s_parts_0218074a kind:data(any) addr:0x0218074a local
+s_parts_02180782 kind:data(any) addr:0x02180782 local
+s_parts_021807ba kind:data(any) addr:0x021807ba local
+s_parts_021807f2 kind:data(any) addr:0x021807f2 local
+s_parts_0218082a kind:data(any) addr:0x0218082a
+s_parts_02180864 kind:data(any) addr:0x02180864
+s_parts_021808ac kind:data(any) addr:0x021808ac local
+s_parts_021808f4 kind:data(any) addr:0x021808f4 local
+s_parts_0218093c kind:data(any) addr:0x0218093c local
+s_parts_02180984 kind:data(any) addr:0x02180984 local
+s_parts_021809cc kind:data(any) addr:0x021809cc
+s_parts_02180a20 kind:data(any) addr:0x02180a20 local
+s_parts_02180a74 kind:data(any) addr:0x02180a74 local
+s_parts_02180ac8 kind:data(any) addr:0x02180ac8 local
+s_parts_02180b1c kind:data(any) addr:0x02180b1c local
+s_parts_02180b80 kind:data(any) addr:0x02180b80
+s_parts_02180c28 kind:data(any) addr:0x02180c28 local
+s_parts_02180ce0 kind:data(any) addr:0x02180ce0 local
+@3178 kind:data(any) addr:0x02180da4 local
+@3179 kind:data(any) addr:0x02180dac local
+@3418 kind:data(any) addr:0x02180db4 local
+@3419 kind:data(any) addr:0x02180dbc local
+@3479 kind:data(any) addr:0x02180dc4 local
+@3480 kind:data(any) addr:0x02180dcc local
+@3481 kind:data(any) addr:0x02180dd4 local
+@3482 kind:data(any) addr:0x02180ddc local
+@3483 kind:data(any) addr:0x02180de4 local

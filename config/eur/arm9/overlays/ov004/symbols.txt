@@ -1,0 +1,1152 @@
+_ZN3fld19FieldCommandEncount6isExecEv kind:function(thumb,size=0x48) addr:0x0212d1e0
+_ZN3fld19FieldCommandEncount5isEndEv kind:function(thumb,size=0x4) addr:0x0212d228
+_ZN3fld19FieldCommandEncount4execEv kind:function(thumb,size=0x40) addr:0x0212d22c
+_ZN3fld24FieldCommandScreenEffect6isExecEv kind:function(thumb,size=0x14) addr:0x0212d26c
+_ZN3fld24FieldCommandScreenEffect5isEndEv kind:function(thumb,size=0x20) addr:0x0212d280
+_ZN3fld24FieldCommandScreenEffect4execEv kind:function(thumb,size=0x8) addr:0x0212d2a0
+_ZN3fld17FieldCommandEvent6isExecEv kind:function(thumb,size=0x14) addr:0x0212d2a8
+_ZN3fld17FieldCommandEvent4execEv kind:function(thumb,size=0x8) addr:0x0212d2bc
+_ZN3fld17FieldCommandEvent5isEndEv kind:function(thumb,size=0x4) addr:0x0212d2c4
+_ZN3fld24FieldCommandMaterielMenu6isExecEv kind:function(thumb,size=0x1c) addr:0x0212d2c8
+_ZN3fld24FieldCommandMaterielMenu4execEv kind:function(thumb,size=0x8) addr:0x0212d2e4
+_ZN3fld24FieldCommandMaterielMenu5isEndEv kind:function(thumb,size=0xc) addr:0x0212d2ec
+_ZN3fld16FieldCommandMenu6isExecEv kind:function(thumb,size=0x4c) addr:0x0212d2f8
+_ZN3fld16FieldCommandMenu4execEv kind:function(thumb,size=0x8) addr:0x0212d344
+_ZN3fld16FieldCommandMenu5isEndEv kind:function(thumb,size=0xc) addr:0x0212d34c
+_ZN3fld19FieldCommandMessage6isExecEv kind:function(thumb,size=0x28) addr:0x0212d358
+_ZN3fld19FieldCommandMessage4execEv kind:function(thumb,size=0x8) addr:0x0212d380
+_ZN3fld19FieldCommandMessage5isEndEv kind:function(thumb,size=0xc) addr:0x0212d388
+_ZN3fld18FieldCommandNormal6isExecEv kind:function(thumb,size=0x1c) addr:0x0212d394
+_ZN3fld18FieldCommandNormal4execEv kind:function(thumb,size=0x8) addr:0x0212d3b0
+_ZN3fld18FieldCommandNormal5isEndEv kind:function(thumb,size=0x4) addr:0x0212d3b8
+_ZN3fld22FieldCommandPartChange6isExecEv kind:function(thumb,size=0xc) addr:0x0212d3bc
+_ZN3fld22FieldCommandPartChange4execEv kind:function(thumb,size=0x8) addr:0x0212d3c8
+_ZN3fld22FieldCommandPartChange5isEndEv kind:function(thumb,size=0x4) addr:0x0212d3d0
+_ZN3fld21FieldCommandPartyTalk6isExecEv kind:function(thumb,size=0x40) addr:0x0212d3d4
+_ZN3fld21FieldCommandPartyTalk4execEv kind:function(thumb,size=0x8) addr:0x0212d414
+_ZN3fld21FieldCommandPartyTalk5isEndEv kind:function(thumb,size=0x4) addr:0x0212d41c
+_ZN3fld18FieldCommandPlayer6isExecEv kind:function(thumb,size=0x3c) addr:0x0212d420
+_ZN3fld18FieldCommandPlayer4execEv kind:function(thumb,size=0x8) addr:0x0212d45c
+_ZN3fld18FieldCommandPlayer5isEndEv kind:function(thumb,size=0x4) addr:0x0212d464
+_ZN3fld24FieldCommandButtonSearch6isExecEv kind:function(thumb,size=0x5c) addr:0x0212d468
+_ZN3fld24FieldCommandButtonSearch5isEndEv kind:function(thumb,size=0x4) addr:0x0212d4c4
+_ZN3fld24FieldCommandButtonSearch4execEv kind:function(thumb,size=0x14) addr:0x0212d4c8
+_ZN3fld22FieldCommandMenuSearch6isExecEv kind:function(thumb,size=0xc8) addr:0x0212d4dc
+_ZN3fld22FieldCommandMenuSearch5isEndEv kind:function(thumb,size=0x4) addr:0x0212d5a4
+_ZN3fld22FieldCommandMenuSearch4execEv kind:function(thumb,size=0x14) addr:0x0212d5a8
+_ZN3fld21FieldCommandWalkCount6isExecEv kind:function(thumb,size=0x11c) addr:0x0212d5bc
+_ZN3fld21FieldCommandWalkCount5isEndEv kind:function(thumb,size=0x4) addr:0x0212d6d8
+_ZN3fld21FieldCommandWalkCount4execEv kind:function(thumb,size=0x8) addr:0x0212d6dc
+_ZN3fld19FieldCommandAreaMap6isExecEv kind:function(thumb,size=0x5c) addr:0x0212d6e4
+_ZN3fld19FieldCommandAreaMap5isEndEv kind:function(thumb,size=0x68) addr:0x0212d740
+_ZN3fld19FieldCommandAreaMap4execEv kind:function(thumb,size=0x8) addr:0x0212d7a8
+_ZN3fld19FieldCommandVehicle6isExecEv kind:function(thumb,size=0x94) addr:0x0212d7b0
+_ZN3fld19FieldCommandVehicle5isEndEv kind:function(thumb,size=0x4) addr:0x0212d844
+_ZN3fld19FieldCommandVehicle4execEv kind:function(thumb,size=0x8) addr:0x0212d848
+_ZN3fld19FieldCommandVehicle10keyActionAEv kind:function(thumb,size=0x9c) addr:0x0212d850
+_ZN3fld19FieldCommandVehicle10keyActionBEv kind:function(thumb,size=0x1c) addr:0x0212d8ec
+_ZN3fld19FieldCommandVehicle10keyActionXEv kind:function(thumb,size=0x44) addr:0x0212d908
+_ZN3fld19FieldCommandVehicle13getOffVehicleEv kind:function(thumb,size=0x30) addr:0x0212d94c
+_Z11runCallbackPFvvE kind:function(thumb,size=0xc) addr:0x0212d97c local
+_ZN3fld16FieldSystemStageC1Ev kind:function(thumb,size=0x14) addr:0x0212d988
+_ZN3fld16FieldSystemStageD1Ev kind:function(thumb,size=0xc) addr:0x0212d99c
+_ZN3fld16FieldSystemStage10initializeEv kind:function(thumb,size=0xa8) addr:0x0212d9a8
+_ZN3fld16FieldSystemStage9terminateEv kind:function(thumb,size=0x1c) addr:0x0212da50
+_ZN3fld16FieldSystemStage7executeEv kind:function(thumb,size=0xc) addr:0x0212da6c
+_ZN3fld16FieldSystemStage4drawEv kind:function(thumb,size=0x14) addr:0x0212da78
+_Z15onProtectFailedv kind:function(thumb,size=0x10) addr:0x0212da8c local
+_ZN3fld23FieldSystemScreenEffectC1Ev kind:function(thumb,size=0x14) addr:0x0212da9c
+_ZN3fld23FieldSystemScreenEffectD1Ev kind:function(thumb,size=0xc) addr:0x0212dab0
+_ZN3fld23FieldSystemScreenEffect10initializeEv kind:function(thumb,size=0x10) addr:0x0212dabc
+_ZN3fld23FieldSystemScreenEffect9terminateEv kind:function(thumb,size=0x10) addr:0x0212dacc
+_ZN3fld23FieldSystemScreenEffect7executeEv kind:function(thumb,size=0x10) addr:0x0212dadc
+_ZN3fld23FieldSystemScreenEffect4drawEv kind:function(thumb,size=0x44) addr:0x0212daec
+_ZN3fld15FieldSystemMenuC1Ev kind:function(thumb,size=0x14) addr:0x0212db30
+_ZN3fld15FieldSystemMenuD1Ev kind:function(thumb,size=0xc) addr:0x0212db44
+_ZN3fld15FieldSystemMenu10initializeEv kind:function(thumb,size=0x2) addr:0x0212db50
+_ZN3fld15FieldSystemMenu9terminateEv kind:function(thumb,size=0xc) addr:0x0212db54
+_ZN3fld15FieldSystemMenu7executeEv kind:function(thumb,size=0x10) addr:0x0212db60
+_ZN3fld15FieldSystemMenu4drawEv kind:function(thumb,size=0xc) addr:0x0212db70
+_ZN3fld18FieldSystemMessage10initializeEv kind:function(thumb,size=0x2) addr:0x0212db7c
+_ZN3fld18FieldSystemMessage9terminateEv kind:function(thumb,size=0x2) addr:0x0212db80
+_ZN3fld18FieldSystemMessage7executeEv kind:function(thumb,size=0x10) addr:0x0212db84
+_ZN3fld18FieldSystemMessage4drawEv kind:function(thumb,size=0x2) addr:0x0212db94
+_ZN3fld17FieldSystemPlayerC1Ev kind:function(thumb,size=0x14) addr:0x0212db98
+_ZN3fld17FieldSystemPlayerD1Ev kind:function(thumb,size=0xc) addr:0x0212dbac
+_ZN3fld17FieldSystemPlayer10initializeEv kind:function(thumb,size=0x14) addr:0x0212dbb8
+_ZN3fld17FieldSystemPlayer9terminateEv kind:function(thumb,size=0x14) addr:0x0212dbcc
+_ZN3fld17FieldSystemPlayer7executeEv kind:function(thumb,size=0x18) addr:0x0212dbe0
+_ZN3fld17FieldSystemPlayer4drawEv kind:function(thumb,size=0xc) addr:0x0212dbf8
+_ZN3fld18FieldSystemEncountC1Ev kind:function(thumb,size=0x14) addr:0x0212dc04
+_ZN3fld18FieldSystemEncountD1Ev kind:function(thumb,size=0xc) addr:0x0212dc18
+_ZN3fld18FieldSystemEncount10initializeEv kind:function(thumb,size=0x28) addr:0x0212dc24
+_ZN3fld18FieldSystemEncount9terminateEv kind:function(thumb,size=0x2) addr:0x0212dc4c
+_ZN3fld18FieldSystemEncount7executeEv kind:function(thumb,size=0x190) addr:0x0212dc50
+_Z7isRangeiii kind:function(thumb,size=0x10) addr:0x0212dde0 local
+_ZN3fld18FieldSystemEncount4drawEv kind:function(thumb,size=0x2) addr:0x0212ddf0
+_ZN3fld17FieldSystemScriptC1Ev kind:function(thumb,size=0x14) addr:0x0212ddf4
+_ZN3fld17FieldSystemScriptD1Ev kind:function(thumb,size=0xc) addr:0x0212de08
+_ZN3fld17FieldSystemScript10initializeEv kind:function(thumb,size=0x78) addr:0x0212de14
+_ZN3fld17FieldSystemScript9terminateEv kind:function(thumb,size=0xc) addr:0x0212de8c
+_ZN3fld17FieldSystemScript7executeEv kind:function(thumb,size=0x12) addr:0x0212de98
+_ZN3fld17FieldSystemScript4drawEv kind:function(thumb,size=0x2) addr:0x0212deac
+_ZN3fld17FieldSystemScript11isEventLockEv kind:function(thumb,size=0xe) addr:0x0212deb0
+_ZN3fld17FieldSystemScript12setEventLockEb kind:function(thumb,size=0x12) addr:0x0212dec0
+_ZN3fld18FieldSystemCommandC1Ev kind:function(thumb,size=0x194) addr:0x0212ded4
+_ZN3fld18FieldSystemCommandD1Ev kind:function(thumb,size=0xdc) addr:0x0212e068
+_ZN3fld18FieldSystemCommand10initializeEv kind:function(thumb,size=0x180) addr:0x0212e144
+_ZN3fld18FieldSystemCommand9terminateEv kind:function(thumb,size=0x2) addr:0x0212e2c4
+_ZN3fld18FieldSystemCommand7executeEv kind:function(thumb,size=0xc) addr:0x0212e2c8
+_ZN3fld18FieldSystemCommand4drawEv kind:function(thumb,size=0x2) addr:0x0212e2d4
+_ZN3fld19FieldSystemWorldMapC1Ev kind:function(thumb,size=0x1c) addr:0x0212e2d8
+_ZN3fld19FieldSystemWorldMapD1Ev kind:function(thumb,size=0x14) addr:0x0212e2f4
+_ZN3fld19FieldSystemWorldMap10initializeEv kind:function(thumb,size=0x12) addr:0x0212e308
+_ZN3fld19FieldSystemWorldMap9terminateEv kind:function(thumb,size=0xc) addr:0x0212e31c
+_ZN3fld19FieldSystemWorldMap7executeEv kind:function(thumb,size=0xc) addr:0x0212e328
+_ZN3fld19FieldSystemWorldMap4drawEv kind:function(thumb,size=0xc) addr:0x0212e334
+_ZN3fld19FieldSystemWorldMap11openAreaMapEv kind:function(thumb,size=0xc) addr:0x0212e340
+_ZN3fld19FieldSystemWorldMap12closeAreaMapEv kind:function(thumb,size=0xc) addr:0x0212e34c
+_ZN3fld19FieldSystemWorldMap13isAreaMapOpenEv kind:function(thumb,size=0xc) addr:0x0212e358
+_ZN3fld19FieldSystemWorldMap14isAreaMapCloseEv kind:function(thumb,size=0xc) addr:0x0212e364
+_ZN3fld18FieldSystemVehicle10initializeEv kind:function(thumb,size=0xc) addr:0x0212e370
+_ZN3fld18FieldSystemVehicle9terminateEv kind:function(thumb,size=0xc) addr:0x0212e37c
+_ZN3fld18FieldSystemVehicle7executeEv kind:function(thumb,size=0xc) addr:0x0212e388
+_ZN3fld18FieldSystemVehicle4drawEv kind:function(thumb,size=0x2) addr:0x0212e394
+_ZN3fld20FieldSystemCharacter10initializeEv kind:function(thumb,size=0x18) addr:0x0212e398
+_ZN3fld20FieldSystemCharacter9terminateEv kind:function(thumb,size=0xc) addr:0x0212e3b0
+_ZN3fld20FieldSystemCharacter7executeEv kind:function(thumb,size=0xc) addr:0x0212e3bc
+_ZN3fld20FieldSystemCharacter4drawEv kind:function(thumb,size=0xc) addr:0x0212e3c8
+_ZN3fld17FieldSystemEffectC1Ev kind:function(thumb,size=0x14) addr:0x0212e3d4
+_ZN3fld17FieldSystemEffectD1Ev kind:function(thumb,size=0xc) addr:0x0212e3e8
+_ZN3fld17FieldSystemEffect10initializeEv kind:function(thumb,size=0xc) addr:0x0212e3f4
+_ZN3fld17FieldSystemEffect9terminateEv kind:function(thumb,size=0xc) addr:0x0212e400
+_ZN3fld17FieldSystemEffect7executeEv kind:function(thumb,size=0xc) addr:0x0212e40c
+_ZN3fld17FieldSystemEffect4drawEv kind:function(thumb,size=0xc) addr:0x0212e418
+_ZN3fld11FieldSystemC1Ev kind:function(thumb,size=0xc8) addr:0x0212e424
+_ZN3fld11FieldSystem12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212e4ec
+_ZN3fld11FieldSystemD1Ev kind:function(thumb,size=0xa0) addr:0x0212e528
+_ZN3fld11FieldSystem10initializeEv kind:function(thumb,size=0x1dc) addr:0x0212e5c8
+_ZN3fld11FieldSystem9terminateEv kind:function(thumb,size=0x108) addr:0x0212e7a4
+_ZN3fld11FieldSystem7executeEv kind:function(thumb,size=0x64) addr:0x0212e8ac
+_ZN3fld11FieldSystem4drawEv kind:function(thumb,size=0x24) addr:0x0212e910
+_ZN3fld11FieldSystem12setLookAtPosEN3dss12Fix32Vector3E kind:function(thumb,size=0x3e) addr:0x0212e934
+_ZN3fld11FieldSystem16getFloorBgmIndexEv kind:function(thumb,size=0x6c) addr:0x0212e974
+_ZN3fld18FieldCharacterBaseC2Ev kind:function(thumb,size=0x50) addr:0x0212e9e0
+_ZN3fld18FieldCharacterBaseD2Ev kind:function(thumb,size=0x2) addr:0x0212ea30
+_ZN3fld18FieldCharacterBase5setupERNS_15FIELD_CHARACTERE kind:function(thumb,size=0x84) addr:0x0212ea34
+_ZN3fld18FieldCharacterBase11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0xc) addr:0x0212eab8
+_ZN3fld18FieldCharacterBase6setDirEi kind:function(thumb,size=0x4) addr:0x0212eac4
+_ZN3fld18FieldCharacterBase7executeEv kind:function(thumb,size=0x12) addr:0x0212eac8
+_ZN3fld18FieldCharacterBase13setSimpleMoveERN3dss12Fix32Vector3Ei kind:function(thumb,size=0x24) addr:0x0212eadc
+_ZN3fld18FieldCharacterBase10simpleMoveEv kind:function(thumb,size=0xae) addr:0x0212eb00
+_ZN3fld18FieldCharacterBase15isSimpleMoveEndEv kind:function(thumb,size=0xe) addr:0x0212ebb0
+_ZN3fld18FieldCharacterBase9setFadeInEi kind:function(thumb,size=0x2) addr:0x0212ebc0
+_ZN3fld18FieldCharacterBase8setAlphaEh kind:function(thumb,size=0x2) addr:0x0212ebc4
+_ZN3fld18FieldCharacterBase9setShadowEb kind:function(thumb,size=0x2) addr:0x0212ebc8
+_ZN3fld18FieldCharacterBase8setDepthEi kind:function(thumb,size=0x2) addr:0x0212ebcc
+_ZN3fld18FieldCharacterBase10setFadeOutEi kind:function(thumb,size=0x2) addr:0x0212ebd0
+_ZN3fld18FieldCharacterBase9isFadeEndEv kind:function(thumb,size=0x4) addr:0x0212ebd4
+_ZN3fld18FieldCharacterDrawC1Ev kind:function(thumb,size=0x1c) addr:0x0212ebd8
+_ZN3fld18FieldCharacterDrawD1Ev kind:function(thumb,size=0x14) addr:0x0212ebf4
+_ZN3fld18FieldCharacterDraw5setupERNS_15FIELD_CHARACTERE kind:function(thumb,size=0xf0) addr:0x0212ec08
+_ZN3fld18FieldCharacterDraw7executeEv kind:function(thumb,size=0x5c) addr:0x0212ecf8
+_ZN3fld18FieldCharacterDraw4drawEv kind:function(thumb,size=0xc) addr:0x0212ed54
+_ZN3fld18FieldCharacterDraw7cleanupEv kind:function(thumb,size=0x10) addr:0x0212ed60
+_ZN3fld18FieldCharacterDraw11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x2c) addr:0x0212ed70
+_ZN3fld18FieldCharacterDraw6setDirEi kind:function(thumb,size=0x10) addr:0x0212ed9c
+_ZN3fld18FieldCharacterDraw9setFadeInEi kind:function(thumb,size=0x24) addr:0x0212edac
+_ZN3fld18FieldCharacterDraw10setFadeOutEi kind:function(thumb,size=0x24) addr:0x0212edd0
+_ZN3fld18FieldCharacterDraw9isFadeEndEv kind:function(thumb,size=0x18) addr:0x0212edf4
+_ZN3fld18FieldCharacterDraw8setDepthEi kind:function(thumb,size=0x6) addr:0x0212ee0c
+_ZN3fld18FieldCharacterDraw9setShadowEb kind:function(thumb,size=0xc) addr:0x0212ee14
+_ZN3fld18FieldCharacterDraw8setAlphaEh kind:function(thumb,size=0xc) addr:0x0212ee20
+_ZN3fld18FieldCharacterDraw9isVisibleEv kind:function(thumb,size=0xc) addr:0x0212ee2c
+_ZN3fld18FieldCharacterDraw10setVisibleEi kind:function(thumb,size=0xc) addr:0x0212ee38
+_ZN3fld21FieldCharacterManagerC1Ev kind:function(thumb,size=0xe) addr:0x0212ee44
+_ZN3fld21FieldCharacterManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x0212ee54
+_ZN3fld21FieldCharacterManagerD1Ev kind:function(thumb,size=0xe) addr:0x0212ee90
+_ZN3fld21FieldCharacterManager10initializeEv kind:function(thumb,size=0xc) addr:0x0212eea0
+_ZN3fld21FieldCharacterManager9terminateEv kind:function(thumb,size=0x28) addr:0x0212eeac
+_ZN3fld21FieldCharacterManager7executeEv kind:function(thumb,size=0x1c) addr:0x0212eed4
+_ZN3fld21FieldCharacterManager5setupERNS_15FIELD_CHARACTERE kind:function(thumb,size=0xb8) addr:0x0212eef0
+_ZN3fld21FieldCharacterManager4drawEv kind:function(thumb,size=0x1c) addr:0x0212efa8
+_ZN3fld21FieldCharacterManager7cleanupEi kind:function(thumb,size=0x28) addr:0x0212efc4
+_ZN3fld21FieldCharacterManager11setPositionEiRN3dss12Fix32Vector3E kind:function(thumb,size=0x12) addr:0x0212efec
+_ZN3fld21FieldCharacterManager11getPositionEi kind:function(thumb,size=0xa) addr:0x0212f000
+_ZN3fld21FieldCharacterManager6setDirEii kind:function(thumb,size=0x12) addr:0x0212f00c
+_ZN3fld21FieldCharacterManager13setSimpleMoveEiRN3dss12Fix32Vector3Ei kind:function(thumb,size=0x14) addr:0x0212f020
+_ZN3fld21FieldCharacterManager15isSimpleMoveEndEi kind:function(thumb,size=0x10) addr:0x0212f034
+_ZN3fld21FieldCharacterStorageC1Ev kind:function(thumb,size=0x28) addr:0x0212f044
+_ZN3fld21FieldCharacterStorageD1Ev kind:function(thumb,size=0x1c) addr:0x0212f06c
+_ZN3fld21FieldCharacterStorage10initializeEv kind:function(thumb,size=0x6) addr:0x0212f088
+_ZN3fld21FieldCharacterStorage9terminateEv kind:function(thumb,size=0x2) addr:0x0212f090
+_ZN3fld21FieldCharacterStorage12getContainerEi kind:function(thumb,size=0x36) addr:0x0212f094
+_ZN3fld21FieldCharacterStorage16restoreContainerEi kind:function(thumb,size=0xc) addr:0x0212f0cc
+_ZN3fld15FieldActionBase10moveNormalERKN3dss5Fix32ES4_S4_ kind:function(thumb,size=0x15c) addr:0x0212f0d8
+_ZN3fld15FieldActionBase11endlessMoveERN3dss5Fix32ES3_s kind:function(thumb,size=0x37c) addr:0x0212f234
+_ZN3fld15FieldActionRura11setupActionEv kind:function(thumb,size=0x204) addr:0x0212f5b0
+_ZN3fld15FieldActionRura7executeEv kind:function(thumb,size=0x1c0) addr:0x0212f7b4
+_ZN3fld15FieldActionRura6searchEv kind:function(thumb,size=0x4) addr:0x0212f974
+_ZN3fld15FieldActionShip11setupActionEv kind:function(thumb,size=0x2dc) addr:0x0212f978
+_ZN3fld15FieldActionShip9endActionEv kind:function(thumb,size=0x14) addr:0x0212fc54
+_ZN3fld15FieldActionShip7executeEv kind:function(thumb,size=0x18c) addr:0x0212fc68
+_ZN3fld15FieldActionShip8shipMoveEv kind:function(thumb,size=0x148) addr:0x0212fdf4
+_ZN3fld15FieldActionShip8isGetOffEv kind:function(thumb,size=0x1d0) addr:0x0212ff3c
+_ZN3fld15FieldActionShip15setShipPositionEv kind:function(thumb,size=0x48) addr:0x0213010c
+_ZN3fld15FieldActionShip8getCollREv kind:function(thumb,size=0x50) addr:0x02130154
+_ZN3fld15FieldActionShip10getMoveVecEN3dss5Fix32E kind:function(thumb,size=0x114) addr:0x021301a4
+_ZN3fld15FieldActionShip6searchEv kind:function(thumb,size=0x4) addr:0x021302b8
+_ZN3fld15FieldActionWalk11setupActionEv kind:function(thumb,size=0x4c) addr:0x021302bc
+_ZN3fld15FieldActionWalk7executeEv kind:function(thumb,size=0x134) addr:0x02130308
+_ZN3fld15FieldActionWalk6searchEv kind:function(thumb,size=0xb0) addr:0x0213043c
+_ZN3fld17FieldActionCarpetC1Ev kind:function(thumb,size=0x20) addr:0x021304ec
+_ZN3fld17FieldActionCarpet11setupActionEv kind:function(thumb,size=0xec) addr:0x0213050c
+_ZN3fld17FieldActionCarpet9endActionEv kind:function(thumb,size=0x30) addr:0x021305f8
+_ZN3fld17FieldActionCarpet7executeEv kind:function(thumb,size=0x1e4) addr:0x02130628
+_ZN3fld17FieldActionCarpet10carpetMoveEv kind:function(thumb,size=0x114) addr:0x0213080c
+_ZN3fld17FieldActionCarpet7isGetOnEv kind:function(thumb,size=0x10) addr:0x02130920
+_ZN3fld17FieldActionCarpet8isGetOffEv kind:function(thumb,size=0x10) addr:0x02130930
+_ZN3fld17FieldActionCarpet6searchEv kind:function(thumb,size=0x4) addr:0x02130940
+_ZN3fld20FieldActionCalculate16getDir8ByVector3ERN3dss12Fix32Vector3E kind:function(thumb,size=0x114) addr:0x02130944
+_ZN3fld20FieldActionCalculate13getDir8RotIdxEsi kind:function(thumb,size=0x30) addr:0x02130a58
+_ZN3fld20FieldActionCalculate16getVector3ByDir8Es kind:function(thumb,size=0xd4) addr:0x02130a88
+_ZN3fld20FieldActionCalculate14getIdxByParam4Ei kind:function(thumb,size=0x2e) addr:0x02130b5c
+_ZN3fld20FieldActionCalculate12searchObjectERKN3dss12Fix32Vector3ES4_NS1_5Fix32E kind:function(thumb,size=0x90) addr:0x02130b8c
+_ZN3fld20FieldActionCalculate21getSearchSymbolAttachEiiiiRKN3dss12Fix32Vector3Eb kind:function(thumb,size=0xa4) addr:0x02130c1c
+_ZN3fld20FieldActionCalculate16getSymbolCollPosERN3dss12Fix32Vector3ES3_NS1_5Fix32Ei kind:function(thumb,size=0x9c) addr:0x02130cc0
+_ZN3fld20FieldActionCalculate14isSymbolAttachERN3dss12Fix32Vector3ENS1_5Fix32Eb kind:function(thumb,size=0x84) addr:0x02130d5c
+_ZN3fld10FieldPartyC1Ev kind:function(thumb,size=0x28) addr:0x02130de0
+_ZN3fld10FieldPartyD1Ev kind:function(thumb,size=0x2) addr:0x02130e08
+_ZN3fld10FieldParty5setupEv kind:function(thumb,size=0x124) addr:0x02130e0c
+_ZN3fld10FieldParty7cleanupEv kind:function(thumb,size=0x2) addr:0x02130f30
+_ZN3fld10FieldParty7executeEv kind:function(thumb,size=0x12c) addr:0x02130f34
+_ZN3fld10FieldParty15moveBashaUpdateEv kind:function(thumb,size=0x118) addr:0x02131060
+_ZN3fld10FieldParty13setBashaArrayEb kind:function(thumb,size=0x1c) addr:0x02131178
+_ZN3fld10FieldParty10getSidePosEN3dq69TYPE_DIR4ERN3dss12Fix32Vector3EPS4_Ps kind:function(thumb,size=0x178) addr:0x02131194
+_ZN3fld10FieldParty10fixSidePosEN3dq69TYPE_DIR4Ei kind:function(thumb,size=0xb4) addr:0x0213130c
+_ZN3fld10FieldParty13collisionSideEN3dq69TYPE_DIR4EPN3dss12Fix32Vector3Es kind:function(thumb,size=0x174) addr:0x021313c0
+_ZN3fld10FieldParty20moveAllPlayerToFirstEv kind:function(thumb,size=0x18) addr:0x02131534
+_ZN3fld10FieldParty12getMemberPosEi kind:function(thumb,size=0x10) addr:0x0213154c
+_ZN3cmn15PartyMoveAction12getMemberPosEi kind:function(thumb,size=0x10) addr:0x0213155c local
+_ZN3fld10FieldParty12setMemberPosEiRN3dss12Fix32Vector3E kind:function(thumb,size=0x18) addr:0x0213156c
+_ZN3fld10FieldParty12getMemberDirEi kind:function(thumb,size=0x10) addr:0x02131584
+_ZN3cmn15PartyMoveAction12getMemberDirEi kind:function(thumb,size=0x10) addr:0x02131594 local
+_ZN3fld10FieldParty12setMemberDirEis kind:function(thumb,size=0x10) addr:0x021315a4
+_ZN3fld10FieldParty19setAllPlayerAtFirstEv kind:function(thumb,size=0x4c) addr:0x021315b4
+_ZN3fld10FieldParty15resetBashaCountEv kind:function(thumb,size=0x40) addr:0x02131600
+_ZN3fld10FieldParty12setFormationERN3dss12Fix32Vector3Es kind:function(thumb,size=0xc4) addr:0x02131640
+_ZN3fld10FieldParty14getMemberCountEv kind:function(thumb,size=0x4) addr:0x02131704
+_ZN3fld14FieldPartyDrawC1Ev kind:function(thumb,size=0x2c) addr:0x02131708
+_ZN3fld14FieldPartyDrawD1Ev kind:function(thumb,size=0x18) addr:0x02131734
+_ZN3fld14FieldPartyDraw5setupEv kind:function(thumb,size=0x188) addr:0x0213174c
+_ZN6status12PlayerStatus8getIndexEv kind:function(thumb,size=0x6) addr:0x021318d4
+_ZN6status12PlayerStatusaSERS0_ kind:function(thumb,size=0xa08) addr:0x021318dc
+_ZN3fld14FieldPartyDraw6reloadEv kind:function(thumb,size=0x2c) addr:0x021322e4
+_ZN3fld14FieldPartyDraw10setupCharaEii kind:function(thumb,size=0xd8) addr:0x02132310
+_ZN3fld14FieldPartyDraw7cleanupEv kind:function(thumb,size=0x28) addr:0x021323e8
+_ZN3fld14FieldPartyDraw4drawEv kind:function(thumb,size=0x8c) addr:0x02132410
+_ZN3fld14FieldPartyDraw11setPositionEiN3dss7Vector2IiEE kind:function(thumb,size=0x28) addr:0x0213249c
+_ZN3fld14FieldPartyDraw8setDepthEii kind:function(thumb,size=0xc) addr:0x021324c4
+_ZN3fld14FieldPartyDraw9setRotateEij kind:function(thumb,size=0x14) addr:0x021324d0
+_ZN3fld14FieldPartyDraw11setDrawNoneEv kind:function(thumb,size=0x2c) addr:0x021324e4
+_ZN3fld14FieldPartyDraw14resetDrawCountEv kind:function(thumb,size=0x34) addr:0x02132510
+_ZN3fld14FieldPartyDraw11setAnimFlagEi kind:function(thumb,size=0x2c) addr:0x02132544
+_ZN3fld14FieldPartyDraw15setDrawPartyOneEv kind:function(thumb,size=0x2c) addr:0x02132570
+_ZN3fld14FieldPartyDraw16changePlayerPoseEii kind:function(thumb,size=0x60) addr:0x0213259c
+_ZN3fld14FieldPartyDraw16getDQ6CharaIndexEi kind:function(thumb,size=0x58) addr:0x021325fc
+_ZN3fld14FieldPartyDraw16setShadowFlagAllEi kind:function(thumb,size=0x2c) addr:0x02132654
+_ZN3fld14FieldPartyDraw14checkCharaDrawEi kind:function(thumb,size=0x8c) addr:0x02132680
+_ZN3fld14FieldPartyDraw12getBashaDrawEv kind:function(thumb,size=0x38) addr:0x0213270c
+_ZN3fld11FieldPlayerC1Ev kind:function(thumb,size=0xdc) addr:0x02132744
+_ZN3fld11FieldPlayerD1Ev kind:function(thumb,size=0xc) addr:0x02132820
+_ZN3fld11FieldPlayer5setupEv kind:function(thumb,size=0xb0) addr:0x0213282c
+_ZN3fld11FieldPlayer7cleanupEv kind:function(thumb,size=0x2) addr:0x021328dc
+_ZN3fld11FieldPlayer7executeEv kind:function(thumb,size=0x16) addr:0x021328e0
+_ZN3fld11FieldPlayer6updateEv kind:function(thumb,size=0x64) addr:0x021328f8
+_ZN3fld11FieldPlayer11getMoveTypeEv kind:function(thumb,size=0x6) addr:0x0213295c
+_ZN3fld11FieldPlayer14getStartActionEv kind:function(thumb,size=0x54) addr:0x02132964
+_ZN3fld11FieldPlayer13getNextActionENS_17FIELD_ACTION_TYPEE kind:function(thumb,size=0x58) addr:0x021329b8
+_ZN3fld11FieldPlayer11getWalkNextEv kind:function(thumb,size=0x54) addr:0x02132a10
+_ZN3fld11FieldPlayer11getShipNextEv kind:function(thumb,size=0x48) addr:0x02132a64
+_ZN3fld11FieldPlayer11getRuraNextEv kind:function(thumb,size=0x6) addr:0x02132aac
+_ZN3fld11FieldPlayer13getCarpetNextEv kind:function(thumb,size=0x18) addr:0x02132ab4
+_ZN3fld11FieldPlayer10getBedNextEv kind:function(thumb,size=0x18) addr:0x02132acc
+_ZN3fld11FieldPlayer14getPegasusNextEv kind:function(thumb,size=0x18) addr:0x02132ae4
+_ZN3fld11FieldPlayer15isGetOffVehicleEv kind:function(thumb,size=0x3e) addr:0x02132afc
+_ZN3fld11FieldPlayer13execCollisionEv kind:function(thumb,size=0x2) addr:0x02132b3c
+_ZN3fld11FieldPlayer8execMoveEv kind:function(thumb,size=0x2) addr:0x02132b40
+_ZN3fld15FieldPlayerDoku12getSingletonEv kind:function(thumb,size=0x40) addr:0x02132b44
+_ZN3fld15FieldPlayerDoku5setupEv kind:function(thumb,size=0x24) addr:0x02132b84
+_ZN3fld15FieldPlayerDoku12checkBarrierEv kind:function(thumb,size=0x4) addr:0x02132ba8
+_ZN3fld15FieldPlayerDoku11checkPoisonEv kind:function(thumb,size=0xe) addr:0x02132bac
+_ZN3fld15FieldPlayerDoku19setPartyMemberColorEiN3dq614WalkEffectTypeE kind:function(thumb,size=0xa8) addr:0x02132bbc
+_ZN3fld15FieldPlayerDoku11setWalkInfoERN3dss12Fix32Vector3ES3_ kind:function(thumb,size=0x1e) addr:0x02132c64
+_ZN3fld15FieldPlayerDoku11checkEffectEv kind:function(thumb,size=0x1c) addr:0x02132c84
+_ZN3fld15FieldPlayerDoku12setBlockAttrEi kind:function(thumb,size=0x4) addr:0x02132ca0
+_ZN3fld15FieldPlayerDoku9clearMoveEv kind:function(thumb,size=0x14) addr:0x02132ca4
+_ZN3fld18FieldPlayerManagerC1Ev kind:function(thumb,size=0x54) addr:0x02132cb8
+_ZN3fld18FieldPlayerManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02132d0c
+_ZN3fld18FieldPlayerManagerD1Ev kind:function(thumb,size=0x2a) addr:0x02132d48
+_ZN3fld18FieldPlayerManager10initializeEv kind:function(thumb,size=0xb8) addr:0x02132d74
+_ZN3fld18FieldPlayerManager9terminateEv kind:function(thumb,size=0x50) addr:0x02132e2c
+_ZN3fld18FieldPlayerManager7executeEv kind:function(thumb,size=0x7c) addr:0x02132e7c
+_ZN3fld18FieldPlayerManager4drawEv kind:function(thumb,size=0x248) addr:0x02132ef8
+_ZN3fld18FieldPlayerManager5setupEv kind:function(thumb,size=0x110) addr:0x02133140
+_ZN3fld18FieldPlayerManager7cleanupEv kind:function(thumb,size=0x16) addr:0x02133250
+_ZN3fld18FieldPlayerManager9everyExecEv kind:function(thumb,size=0x2) addr:0x02133268
+_ZN3fld18FieldPlayerManager10normalExecEv kind:function(thumb,size=0x1ec) addr:0x0213326c
+_ZN3fld18FieldPlayerManager11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x24) addr:0x02133458
+_ZN3fld18FieldPlayerManager8inputPadEi kind:function(thumb,size=0xc) addr:0x0213347c
+_ZN3fld18FieldPlayerManager10inputClearEv kind:function(thumb,size=0xc) addr:0x02133488
+_ZN3fld18FieldPlayerManager11getLandTypeEv kind:function(thumb,size=0x5c) addr:0x02133494
+_ZN3fld18FieldPlayerManager7getAttrEv kind:function(thumb,size=0x44) addr:0x021334f0
+_ZN3fld18FieldPlayerManager13setSimpleMoveEN3dss12Fix32Vector3ENS1_5Fix32Ei kind:function(thumb,size=0x84) addr:0x02133534
+_ZN3fld18FieldPlayerManager16setDirectionMoveEN3dss5Fix32Ei kind:function(thumb,size=0x4c) addr:0x021335b8
+_ZN3fld18FieldPlayerManager18setMoveToFirstFlagEv kind:function(thumb,size=0xc) addr:0x02133604
+_ZN3fld18FieldPlayerManager18getMoveToFirstFlagEv kind:function(thumb,size=0x14) addr:0x02133610
+_ZN3fld18FieldPlayerManager13isEqalNextPosEi kind:function(thumb,size=0x4) addr:0x02133624
+_ZN3fld18FieldPlayerManager17checkScriptSearchEv kind:function(thumb,size=0x78) addr:0x02133628
+_ZN3fld18FieldPlayerManager10resetPartyEv kind:function(thumb,size=0xdc) addr:0x021336a0
+_ZN3fld18FieldPlayerManager22requestCharacterReloadEv kind:function(thumb,size=0x10) addr:0x0213377c
+_ZN3fld18FieldPlayerManager17getPartyDrawCountEv kind:function(thumb,size=0xc) addr:0x0213378c
+_ZN3fld18FieldPlayerManager19resetDrawPartyCountEv kind:function(thumb,size=0x10) addr:0x02133798
+_ZN3fld18FieldPlayerManager15setPartyDrawOneEv kind:function(thumb,size=0x10) addr:0x021337a8
+_ZN3fld18FieldPlayerManager16setDrawPartyNoneEv kind:function(thumb,size=0x10) addr:0x021337b8
+_ZN3fld18FieldPlayerManager12setAnimationEi kind:function(thumb,size=0x10) addr:0x021337c8
+_ZN3fld18FieldPlayerManager11setDistanceEv kind:function(thumb,size=0x1e8) addr:0x021337d8
+_ZN3fld18FieldPlayerManager14setMemberColorEit kind:function(thumb,size=0x18) addr:0x021339c0
+_ZN3fld18FieldPlayerManager14getDamageColorEi kind:function(thumb,size=0x30) addr:0x021339d8
+_ZN3fld18FieldPlayerManager16changePlayerPoseEii kind:function(thumb,size=0x10) addr:0x02133a08
+_ZN3fld18FieldPlayerManager18changeAllPartyPoseEi kind:function(thumb,size=0x2) addr:0x02133a18
+_ZN3fld18FieldPlayerManager10resetAlphaEv kind:function(thumb,size=0x2) addr:0x02133a1c
+_ZN3fld18FieldPlayerManager17setPartyDrawAlphaEic kind:function(thumb,size=0x2) addr:0x02133a20
+_ZN3fld18FieldPlayerManager17getPartyDrawAlphaEi kind:function(thumb,size=0x4) addr:0x02133a24
+_ZN3fld18FieldPlayerManager11setAlphaAllEc kind:function(thumb,size=0x2) addr:0x02133a28
+_ZN3fld18FieldPlayerManager17addPartyDrawAlphaEic kind:function(thumb,size=0x2) addr:0x02133a2c
+_ZN3fld18FieldPlayerManager18setStartErasePartyEv kind:function(thumb,size=0x2) addr:0x02133a30
+_ZN3fld18FieldPlayerManager10setVehicleEii kind:function(thumb,size=0xe4) addr:0x02133a34
+_ZN3fld18FieldPlayerManager14isGoToFieldSeaEv kind:function(thumb,size=0x2c) addr:0x02133b18
+_ZN3fld18FieldPlayerManager15isGoToFieldDownEv kind:function(thumb,size=0x94) addr:0x02133b44
+_ZN3fld18FieldPlayerManager15isGetOffVehicleEv kind:function(thumb,size=0xc) addr:0x02133bd8
+_ZN3fld18FieldPlayerManager13setNPCMilayouEv kind:function(thumb,size=0x78) addr:0x02133be4
+_ZN3fld18FieldPlayerManager12getDirectionEv kind:function(thumb,size=0x10) addr:0x02133c5c
+_ZN3fld20FieldSymbolAnimationC1Ev kind:function(thumb,size=0x14) addr:0x02133c6c
+_ZN3fld20FieldSymbolAnimationD1Ev kind:function(thumb,size=0xe) addr:0x02133c80
+_ZN3fld20FieldSymbolAnimation5setupEPKc kind:function(thumb,size=0x1a) addr:0x02133c90
+_ZN3fld20FieldSymbolAnimation8calcAnimEP13TextureObject kind:function(thumb,size=0x60) addr:0x02133cac
+_ZN3fld20FieldSymbolAnimation7cleanupEv kind:function(thumb,size=0x10) addr:0x02133d0c
+_ZN3fld11FieldCamera12calcPositionEv kind:function(thumb,size=0x30) addr:0x02133d1c
+_ZN3fld9FieldDataC1Ev kind:function(thumb,size=0xe8) addr:0x02133d4c
+_ZN3fld9FieldDataD1Ev kind:function(thumb,size=0x68) addr:0x02133e34
+_ZN3fld9FieldData5setupEii kind:function(thumb,size=0x94) addr:0x02133e9c
+_ZN3fld9FieldData11setupCameraEv kind:function(thumb,size=0x10c) addr:0x02133f30
+_ZN3fld9FieldData10setupBlockEii kind:function(thumb,size=0x254) addr:0x0213403c
+_ZN3fld9FieldData11setupBlock2Ev kind:function(thumb,size=0x44) addr:0x02134290
+_ZN3fld9FieldData11setupSymbolEi kind:function(thumb,size=0x138) addr:0x021342d4
+_ZN3fld9FieldData6reloadEv kind:function(thumb,size=0x3c) addr:0x0213440c
+_ZN3fld9FieldData7cleanupEi kind:function(thumb,size=0x98) addr:0x02134448
+_ZN3fld9FieldData19getFieldSymbolExistEii kind:function(thumb,size=0xf8) addr:0x021344e0
+_ZN3fld9FieldData15setPlayerCameraEv kind:function(thumb,size=0xbc) addr:0x021345d8
+_ZN3fld9FieldData14setFieldCameraEv kind:function(thumb,size=0x17c) addr:0x02134694
+_ZN3fld9FieldData9drawBlockEv kind:function(thumb,size=0x1a0) addr:0x02134810
+_ZN3fld9FieldData14drawBlockLayerEv kind:function(thumb,size=0x288) addr:0x021349b0
+_ZN3fld9FieldData14drawBlockWaterEv kind:function(thumb,size=0x2a0) addr:0x02134c38
+_ZN3fld9FieldData8drawChipEiiiiPhi kind:function(thumb,size=0x34) addr:0x02134ed8
+_ZN3fld9FieldData11draw2DFieldEiiiiPhi kind:function(thumb,size=0x108) addr:0x02134f0c
+_ZN3fld9FieldData11draw3DFieldEiiiiPh kind:function(thumb,size=0x108) addr:0x02135014
+_ZN3fld9FieldData10drawSymbolEv kind:function(thumb,size=0x400) addr:0x0213511c
+_ZN3fld9FieldData14nextAnimation8Ev kind:function(thumb,size=0x60) addr:0x0213551c
+_ZN3fld9FieldData15nextAnimation24Ev kind:function(thumb,size=0x60) addr:0x0213557c
+_ZN3fld9FieldData4drawEv kind:function(thumb,size=0xec) addr:0x021355dc
+_ZN3fld9FieldData11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x6c) addr:0x021356c8
+_ZN3fld9FieldData7getAttrEii kind:function(thumb,size=0x10) addr:0x02135734
+_ZN3fld9FieldData17getSymbolPositionEi kind:function(thumb,size=0x48) addr:0x02135744
+_ZN3fld9FieldData14setPaletteRateEiRN3dss12Fix32Vector3E kind:function(thumb,size=0x134) addr:0x0213578c
+_ZN3fld9FieldData16calcDrawPositionERiS1_ kind:function(thumb,size=0xcc) addr:0x021358c0
+_ZN3fld9FieldData13setDispSymbolEii kind:function(thumb,size=0x30) addr:0x0213598c
+_ZN3fld9FieldData21getSearchSymbolAttachEiiiiRKN3dss12Fix32Vector3E kind:function(thumb,size=0x98) addr:0x021359bc
+_ZN3fld10FieldStageC1Ev kind:function(thumb,size=0x30) addr:0x02135a54
+_ZN3fld10FieldStageD1Ev kind:function(thumb,size=0x24) addr:0x02135a84
+_ZN3fld10FieldStage12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02135aa8
+_ZN3fld10FieldStage10initializeEv kind:function(thumb,size=0x134) addr:0x02135ae4
+_ZN3fld10FieldStage9terminateEv kind:function(thumb,size=0x38) addr:0x02135c18
+_ZN3fld10FieldStage7executeEv kind:function(thumb,size=0x2) addr:0x02135c50
+_ZN3fld10FieldStage16setUnderPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x20) addr:0x02135c54
+_ZN3fld10FieldStage4drawEv kind:function(thumb,size=0x10) addr:0x02135c74
+_ZN3fld10FieldStage10drawPlayerEv kind:function(thumb,size=0x48) addr:0x02135c84
+_ZN3fld10FieldStage11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x8) addr:0x02135ccc
+_ZN3fld10FieldStage7getAttrEii kind:function(thumb,size=0x8) addr:0x02135cd4
+_ZN3fld10FieldStage17getSymbolPositionEi kind:function(thumb,size=0x8) addr:0x02135cdc
+_ZN3fld10FieldStage19setFieldPaletteRateEv kind:function(thumb,size=0x8c) addr:0x02135ce4
+_ZN3fld10FieldStage16calcDrawPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0xf4) addr:0x02135d70
+_ZN3fld10FieldStage13setSymbolFlagEi kind:function(thumb,size=0x9c) addr:0x02135e64
+_ZN3fld10FieldStage11eraseSymbolEi kind:function(thumb,size=0x24) addr:0x02135f00
+_ZN3fld18FieldSymbolManagerC1Ev kind:function(thumb,size=0x2) addr:0x02135f24
+_ZN3fld18FieldSymbolManagerD1Ev kind:function(thumb,size=0x2) addr:0x02135f28
+_ZN3fld18FieldSymbolManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x02135f2c
+_ZN3fld18FieldSymbolManager10initializeEv kind:function(thumb,size=0x18) addr:0x02135f68
+_ZN3fld18FieldSymbolManager9terminateEv kind:function(thumb,size=0x2) addr:0x02135f80
+_ZN3fld18FieldSymbolManager14nothingMessageEi kind:function(thumb,size=0x68) addr:0x02135f84
+_ZN3fld18FieldSymbolManager12searchSymbolERiS1_ kind:function(thumb,size=0x23c) addr:0x02135fec
+_ZN3fld18FieldSymbolManager11checkSymbolEii kind:function(thumb,size=0xd0) addr:0x02136228
+_ZN3fld14FieldAnaObjectC1Ev kind:function(thumb,size=0x58) addr:0x021362f8
+_ZN3fld14FieldAnaObjectD1Ev kind:function(thumb,size=0x16) addr:0x02136350
+_ZN3fld14FieldAnaObject5setupEiPv kind:function(thumb,size=0x14) addr:0x02136368
+_ZN3fld14FieldAnaObject4loadEiPv kind:function(thumb,size=0x78) addr:0x0213637c
+_ZN3fld14FieldAnaObject7cleanupEv kind:function(thumb,size=0x16) addr:0x021363f4
+_ZN3fld14FieldAnaObject9drawBlockEv kind:function(thumb,size=0xdc) addr:0x0213640c
+_ZN3fld14FieldAnaObject11draw2DFieldEiiiiPh kind:function(thumb,size=0x108) addr:0x021364e8
+_ZN3fld14FieldAnaObject16draw2DFieldColorEiiiiPh kind:function(thumb,size=0xe8) addr:0x021365f0
+_ZN3fld14FieldAnaObject4drawEv kind:function(thumb,size=0x48) addr:0x021366d8
+_ZN3fld14FieldAnaObject11setPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x8a) addr:0x02136720
+_ZN3fld14FieldAnaObject16setUnderPositionERN3dss12Fix32Vector3E kind:function(thumb,size=0x34) addr:0x021367ac
+_ZN9CWorldMapC1Ev kind:function(thumb,size=0x2) addr:0x021367e0
+_ZN9CWorldMapD1Ev kind:function(thumb,size=0x2) addr:0x021367e4
+_ZN9CWorldMap5setupEPv kind:function(thumb,size=0xc4) addr:0x021367e8
+_ZN9CWorldMap7getAttrEii kind:function(thumb,size=0x34) addr:0x021368ac
+_ZN9CWorldMap10getWorldNoEii kind:function(thumb,size=0x30) addr:0x021368e0
+_ZN9CWorldMap5getUVEii kind:function(thumb,size=0x34) addr:0x02136910
+_ZN3fld13FieldImageMapC1Ev kind:function(thumb,size=0x48) addr:0x02136984
+_ZN3fld13FieldImageMapD1Ev kind:function(thumb,size=0x30) addr:0x021369cc
+_ZN3fld13FieldImageMap5setupEP6Render kind:function(thumb,size=0x130) addr:0x021369fc
+_ZN3fld13FieldImageMap7cleanupEv kind:function(thumb,size=0x20) addr:0x02136b2c
+_ZN3fld13FieldImageMap7executeEv kind:function(thumb,size=0x240) addr:0x02136b4c
+_ZN3fld13FieldImageMap4drawEv kind:function(thumb,size=0x18) addr:0x02136d8c
+_ZN3fld13FieldImageMap6reloadEv kind:function(thumb,size=0x20) addr:0x02136da4
+_ZN3fld13FieldImageMap13closeLargeMapEv kind:function(thumb,size=0xa) addr:0x02136dc4
+_ZN3fld13FieldImageMap13closeSmallMapEv kind:function(thumb,size=0xa) addr:0x02136dd0
+_ZN3fld13FieldImageMap4openEv kind:function(thumb,size=0xa) addr:0x02136ddc
+_ZN3fld13FieldImageMap5closeEv kind:function(thumb,size=0x8) addr:0x02136de8
+_ZN3fld13FieldImageMap6isOpenEv kind:function(thumb,size=0x12) addr:0x02136df0
+_ZN3fld13FieldImageMap7isCloseEv kind:function(thumb,size=0x12) addr:0x02136e04
+_ZN3fld13FieldImageMap11openShopMapEv kind:function(thumb,size=0xa) addr:0x02136e18
+_ZN3fld13FieldLargeMapC1Ev kind:function(thumb,size=0x34) addr:0x02136e24
+_ZN3fld13FieldLargeMapD1Ev kind:function(thumb,size=0x28) addr:0x02136e58
+_ZN3fld13FieldLargeMap5setupEP6Render kind:function(thumb,size=0x4) addr:0x02136e80
+_ZN3fld13FieldLargeMap7cleanupEv kind:function(thumb,size=0x48) addr:0x02136e84
+_ZN3fld13FieldLargeMap5setupEi kind:function(thumb,size=0xe8) addr:0x02136ecc
+_ZN3fld13FieldLargeMap10setupPatchEv kind:function(thumb,size=0x8c) addr:0x02136fb4
+_ZN3fld13FieldLargeMap14loadEventBlockEiiPv kind:function(thumb,size=0x38) addr:0x02137040
+_ZN3fld13FieldLargeMap15buildMapTextureEii kind:function(thumb,size=0x124) addr:0x02137078
+_ZN3fld13FieldLargeMap14buildPlayerMapEv kind:function(thumb,size=0xc4) addr:0x0213719c
+_ZN3fld13FieldLargeMap8setAlphaEh kind:function(thumb,size=0x16) addr:0x02137260
+_ZN3fld13FieldLargeMap18updatePlayerMarkerEv kind:function(thumb,size=0x28) addr:0x02137278
+_ZN3fld14FieldRegionMapC1Ev kind:function(thumb,size=0x24) addr:0x021372a0
+_ZN3fld14FieldRegionMapD1Ev kind:function(thumb,size=0x1c) addr:0x021372c4
+_ZN3fld14FieldRegionMap5setupEPKcS2_i kind:function(thumb,size=0x138) addr:0x021372e0
+_ZN3fld14FieldRegionMap7cleanupEv kind:function(thumb,size=0x26) addr:0x02137418
+_ZN3fld14FieldRegionMap4drawEv kind:function(thumb,size=0x24) addr:0x02137440
+_ZN3fld14FieldRegionMap11drawVeilMapEv kind:function(thumb,size=0x118) addr:0x02137464
+_ZN3fld14FieldRegionMap8veilDrawEiii kind:function(thumb,size=0xca) addr:0x0213757c
+_ZN3fld14FieldRegionMap4loadEv kind:function(thumb,size=0x30) addr:0x02137648
+_ZN3fld14FieldRegionMap5clearEv kind:function(thumb,size=0x1c) addr:0x02137678
+_ZN3fld14FieldRegionMap8setAlphaEh kind:function(thumb,size=0x2a) addr:0x02137694
+_ZN3fld14FieldRegionMap17playerMapPositionEv kind:function(thumb,size=0x54) addr:0x021376c0
+_ZN3fld14FieldRegionMap13convertMapPosEii kind:function(thumb,size=0x34) addr:0x02137714
+_ZN3fld13FieldSmallMapC1Ev kind:function(thumb,size=0x20) addr:0x02137748
+_ZN3fld13FieldSmallMapD1Ev kind:function(thumb,size=0x18) addr:0x02137768
+_ZN3fld13FieldSmallMap5setupEPKcS2_i kind:function(thumb,size=0xa4) addr:0x02137780
+_ZN3fld13FieldSmallMap7cleanupEv kind:function(thumb,size=0x1e) addr:0x02137824
+_ZN3fld13FieldSmallMap17playerMapPositionEv kind:function(thumb,size=0x4a) addr:0x02137844
+_ZN3fld13FieldSmallMap8setAlphaEh kind:function(thumb,size=0x1a) addr:0x02137890
+_ZN3fld13FieldSmallMap4drawEv kind:function(thumb,size=0x24) addr:0x021378ac
+_ZN3fld13FieldSmallMap4loadEv kind:function(thumb,size=0x20) addr:0x021378d0
+_ZN3fld13FieldSmallMap5clearEv kind:function(thumb,size=0x14) addr:0x021378f0
+_ZN3fld17FieldWindowSystemC1Ev kind:function(thumb,size=0x2) addr:0x02137904
+_ZN3fld17FieldWindowSystem12getSingletonEv kind:function(thumb,size=0x28) addr:0x02137908
+_ZN3fld17FieldWindowSystem10initializeEv kind:function(thumb,size=0x6) addr:0x02137930
+_ZN3fld17FieldWindowSystem9terminateEv kind:function(thumb,size=0x2) addr:0x02137938
+_ZN3fld17FieldWindowSystem7executeEv kind:function(thumb,size=0x2) addr:0x0213793c
+_ZN3fld17FieldWindowSystem4drawEv kind:function(thumb,size=0x2) addr:0x02137940
+_ZN3fld17FieldWindowSystem11openMessageEii kind:function(thumb,size=0x10) addr:0x02137944
+_ZN3fld17FieldWindowSystem16addCommonMessageEi kind:function(thumb,size=0xc) addr:0x02137954
+_ZN3fld17FieldWindowSystem17openCommonMessageEv kind:function(thumb,size=0xc) addr:0x02137960
+_ZN3fld15FieldEffectBaseC2Ev kind:function(thumb,size=0x1c) addr:0x0213796c
+_ZN3fld15FieldEffectBaseD2Ev kind:function(thumb,size=0x2) addr:0x02137988
+_ZN3fld15FieldEffectBase5setupEi kind:function(thumb,size=0x8) addr:0x0213798c
+_ZN3fld15FieldEffectBase7cleanupEv kind:function(thumb,size=0x6) addr:0x02137994
+_ZN3fld15FieldEffectBase7executeEv kind:function(thumb,size=0x2) addr:0x0213799c
+_ZN3fld15FieldEffectBase11setPositionEN3dss12Fix32Vector3E kind:function(thumb,size=0xc) addr:0x021379a0
+_ZN3fld15FieldEffectBase8isFinishEv kind:function(thumb,size=0xe) addr:0x021379ac
+_ZN3fld18FieldEffectManagerC1Ev kind:function(thumb,size=0x18) addr:0x021379bc
+_ZN3fld18FieldEffectManagerD1Ev kind:function(thumb,size=0x1c) addr:0x021379d4
+_ZN3fld18FieldEffectManager12getSingletonEv kind:function(thumb,size=0x3c) addr:0x021379f0
+_ZN3fld18FieldEffectManager10initializeEv kind:function(thumb,size=0x24) addr:0x02137a2c
+_ZN3fld18FieldEffectManager9terminateEv kind:function(thumb,size=0x3c) addr:0x02137a50
+_ZN3fld18FieldEffectManager5setupEiN3dss12Fix32Vector3E kind:function(thumb,size=0x98) addr:0x02137a8c
+_ZN3fld18FieldEffectManager7cleanupEi kind:function(thumb,size=0x4c) addr:0x02137b24
+_ZN3fld18FieldEffectManager4drawEv kind:function(thumb,size=0x50) addr:0x02137b70
+_ZN3fld18FieldEffectManager7executeEv kind:function(thumb,size=0x44) addr:0x02137bc0
+_ZN3fld18FieldEffectManager8isFinishEi kind:function(thumb,size=0x20) addr:0x02137c04
+_ZN3fld17FieldEffectSpriteC1Ev kind:function(thumb,size=0x1c) addr:0x02137c24
+_ZN3fld17FieldEffectSpriteD1Ev kind:function(thumb,size=0x14) addr:0x02137c40
+_ZN3fld17FieldEffectSprite5setupEi kind:function(thumb,size=0x14) addr:0x02137c54
+_ZN3fld17FieldEffectSprite11setResourceEPv kind:function(thumb,size=0xe) addr:0x02137c68
+_ZN3fld17FieldEffectSprite7executeEv kind:function(thumb,size=0x2) addr:0x02137c78
+_ZN3fld17FieldEffectSprite4drawEv kind:function(thumb,size=0x28) addr:0x02137c7c
+_ZN3fld17FieldEffectSprite7cleanupEv kind:function(thumb,size=0x16) addr:0x02137ca4
+_ZN3fld17FieldEffectSprite11setPositionEN3dss12Fix32Vector3E kind:function(thumb,size=0x1a) addr:0x02137cbc
+_ZN3fld17FieldEffectSprite8isFinishEv kind:function(thumb,size=0x16) addr:0x02137cd8
+_ZN3fld17FieldEffectSprite7getTypeEv kind:function(thumb,size=0x4) addr:0x02137cf0
+_ZN3fld19FieldCollMapUtility14getCollmapNameEiiPc kind:function(thumb,size=0x84) addr:0x02137d88
+_ZN3fld19FieldCollMapManager12getSingletonEv kind:function(thumb,size=0x6c) addr:0x02137e0c
+_ZN3fld12FieldCollMapD1Ev kind:function(thumb,size=0xe) addr:0x02137e78
+_ZN3fld19FieldCollMapManagerD1Ev kind:function(thumb,size=0x18) addr:0x02137e88
+_ZN3fld19FieldCollMapManager10initialzieEv kind:function(thumb,size=0xc0) addr:0x02137ea0
+_ZN3fld19FieldCollMapManager9terminateEv kind:function(thumb,size=0x2a) addr:0x02137f60
+_ZN3fld19FieldCollMapManager8isEnableEiiii kind:function(thumb,size=0x3a) addr:0x02137f8c
+_ZN3fld19FieldCollMapManager12isMoveEnableEii kind:function(thumb,size=0xc) addr:0x02137fc8
+_ZN3fld19FieldCollMapManager8isEnableEiiRKN3dss12Fix32Vector3ENS1_5Fix32E kind:function(thumb,size=0x234) addr:0x02137fd4
+_ZN3fld19FieldCollMapManager9stageCollEiRN3dss12Fix32Vector3ES3_NS1_5Fix32Ei kind:function(thumb,size=0xac) addr:0x02138208
+_ZN3fld19FieldCollMapManager18setupSearchCollMapEii kind:function(thumb,size=0xa2) addr:0x021382b4
+_ZN3fld19FieldCollMapManager16setupMoveCollMapEii kind:function(thumb,size=0x86) addr:0x02138358
+_ZN3fld19FieldCollMapManager10changeCollEiiiii kind:function(thumb,size=0x2e) addr:0x021383e0
+_ZN3fld19FieldCollMapManager13symbolComputeERN3dss12Fix32Vector3ES3_NS1_5Fix32Ei kind:function(thumb,size=0x52) addr:0x02138410
+_ZN3fld19FieldCollMapManager14collMapComputeERN3dss12Fix32Vector3ES3_NS1_5Fix32E kind:function(thumb,size=0x552) addr:0x02138464
+_ZN3fld19FieldCollMapManager19pushEraseCollSymbolEi kind:function(thumb,size=0x3e) addr:0x021389b8
+_ZN3fld19FieldCollMapManager18popEraseCollSymbolEi kind:function(thumb,size=0x56) addr:0x021389f8
+_ZN3fld19FieldCollMapManager17isEraseCollSymbolEi kind:function(thumb,size=0x2a) addr:0x02138a50
+_ZN3fld19FieldCollMapManager11checkKanbanERKN3dss12Fix32Vector3E kind:function(thumb,size=0x78) addr:0x02138a7c
+_ZN3fld19FieldCollMapManager20checkSeaToDownKanbanERKN3dss12Fix32Vector3E kind:function(thumb,size=0x78) addr:0x02138af4
+_ZN3fld12FieldCollMapC1Ev kind:function(thumb,size=0x1c) addr:0x02138b6c
+_ZN3fld12FieldCollMap5setupEiiPc kind:function(thumb,size=0x3c) addr:0x02138b88
+_ZN3fld12FieldCollMap8isEnableEii kind:function(thumb,size=0x38) addr:0x02138bc4
+_ZN3fld12FieldCollMap9setEnableEiii kind:function(thumb,size=0x44) addr:0x02138bfc
+_ZN3fld12FieldCollMap7cleanupEv kind:function(thumb,size=0x14) addr:0x02138c40
+_ZN3fld12FieldCollMap6reloadEiiPc kind:function(thumb,size=0x38) addr:0x02138c54
+_ZN3fld18FieldPlayerUtility13isCarpetGetOnEv kind:function(thumb,size=0x68) addr:0x02138c8c
+_ZN3fld18FieldPlayerUtility14isCarpetGetOffEv kind:function(thumb,size=0x10) addr:0x02138cf4
+_ZN3fld18FieldPlayerUtility11isBedGetOffEv kind:function(thumb,size=0x118) addr:0x02138d04
+_ZN3fld18FieldPlayerUtility15getCollMoveTypeEv kind:function(thumb,size=0x3c) addr:0x02138e1c
+_ZN3fld18FieldPlayerUtility13getCollOffsetEv kind:function(thumb,size=0x70) addr:0x02138e58
+_ZN3fld18FieldPlayerUtility12getMoveCollREv kind:function(thumb,size=0xbc) addr:0x02138ec8
+_ZN3fld18FieldPlayerUtility10relocationEv kind:function(thumb,size=0xb4) addr:0x02138f84
+_ZN3fld18FieldPlayerUtility14isGetOffToWalkERKN3dss12Fix32Vector3E kind:function(thumb,size=0xec) addr:0x02139038
+_ZN3fld15FieldPlayerInfo10initializeEv kind:function(thumb,size=0x134) addr:0x02139124
+_ZN3fld15FieldPlayerInfo11isGetOnShipEv kind:function(thumb,size=0xc) addr:0x02139258
+_ZN3fld15FieldPlayerInfo12setGetOnShipEb kind:function(thumb,size=0x16) addr:0x02139264
+_ZN3fld15FieldPlayerInfo15isDefaultActionEv kind:function(thumb,size=0x10) addr:0x0213927c
+_ZN3fld15FieldPlayerInfo16setDefaultActionEb kind:function(thumb,size=0x16) addr:0x0213928c
+_ZN3fld19FieldVehicleManager12getSingletonEv kind:function(thumb,size=0x84) addr:0x021392a4
+_ZN3fld19FieldVehicleManagerD1Ev kind:function(thumb,size=0x54) addr:0x02139328
+_ZN3fld19FieldVehicleManager10initializeEv kind:function(thumb,size=0x84) addr:0x0213937c
+_ZN3fld19FieldVehicleManager9terminateEv kind:function(thumb,size=0x22) addr:0x02139400
+_ZN3fld19FieldVehicleManager7executeEv kind:function(thumb,size=0x22) addr:0x02139424
+_ZN3fld16FieldVehicleBase7executeEv kind:function(thumb,size=0x2) addr:0x02139448
+_ZN3fld19FieldVehicleManager9drawStageEv kind:function(thumb,size=0x28) addr:0x0213944c
+_ZN3fld19FieldVehicleManager10drawPlayerEv kind:function(thumb,size=0x28) addr:0x02139474
+_ZN3fld19FieldVehicleManager5setupEi kind:function(thumb,size=0xa0) addr:0x0213949c
+_ZN3fld16FieldVehicleShipC1Ev kind:function(thumb,size=0x68) addr:0x0213953c
+_ZN3fld16FieldVehicleShipD1Ev kind:function(thumb,size=0x3c) addr:0x021395a4
+_ZN3fld16FieldVehicleShip5setupEv kind:function(thumb,size=0xfc) addr:0x021395e0
+_ZN3fld16FieldVehicleShip7cleanupEv kind:function(thumb,size=0x42) addr:0x021396dc
+_ZN3fld16FieldVehicleShip18startDiveAnimationEv kind:function(thumb,size=0x6c) addr:0x02139720
+_ZN3fld16FieldVehicleShip9isEndDiveEv kind:function(thumb,size=0x1c) addr:0x0213978c
+_ZN3fld16FieldVehicleShip4drawEv kind:function(thumb,size=0x2f0) addr:0x021397a8
+_ZN3fld16FieldVehicleShip12setDirectionEt kind:function(thumb,size=0x20) addr:0x02139a98
+_ZN3fld16FieldVehicleShip8setDepthEi kind:function(thumb,size=0xc) addr:0x02139ab8
+_ZN3fld16FieldVehicleShip10setDisplayEi kind:function(thumb,size=0xc) addr:0x02139ac4
+_ZN3fld16FieldVehicleShip9isDisplayEv kind:function(thumb,size=0xc) addr:0x02139ad0
+_ZN3fld16FieldVehicleShip14setRideVehicleEb kind:function(thumb,size=0x1a) addr:0x02139adc
+_ZN3fld16FieldVehicleBaseC2Ev kind:function(thumb,size=0xc) addr:0x02139af8
+_ZN3fld16FieldVehicleBaseD2Ev kind:function(thumb,size=0x2) addr:0x02139b04
+_ZN3fld16FieldVehicleBase5setupEv kind:function(thumb,size=0x2a) addr:0x02139b08
+_ZN3fld16FieldVehicleBase7cleanupEv kind:function(thumb,size=0x8) addr:0x02139b34
+_ZN3fld16FieldVehicleBase14setRideVehicleEb kind:function(thumb,size=0x1c) addr:0x02139b3c
+_ZN3fld16FieldVehicleBase15setCameraHeightEi kind:function(thumb,size=0x2) addr:0x02139b58
+_ZN3fld16FieldVehicleBase14setShadowAlphaEh kind:function(thumb,size=0x2) addr:0x02139b5c
+_ZN3fld18FieldVehicleCarpetC1Ev kind:function(thumb,size=0x2c) addr:0x02139b60
+_ZN3fld18FieldVehicleCarpetD1Ev kind:function(thumb,size=0x1c) addr:0x02139b8c
+_ZN3fld18FieldVehicleCarpet5setupEv kind:function(thumb,size=0x6c) addr:0x02139ba8
+_ZN3fld18FieldVehicleCarpet7cleanupEv kind:function(thumb,size=0x1a) addr:0x02139c14
+_ZN3fld18FieldVehicleCarpet4drawEv kind:function(thumb,size=0x5a) addr:0x02139c30
+_ZN3fld18FieldVehicleCarpet12setDirectionEt kind:function(thumb,size=0x20) addr:0x02139c8c
+_ZN3fld18FieldVehicleCarpet10setDisplayEi kind:function(thumb,size=0x18) addr:0x02139cac
+_ZN3fld18FieldVehicleCarpet9isDisplayEv kind:function(thumb,size=0xc) addr:0x02139cc4
+_ZN3fld18FieldVehicleCarpet8setDepthEi kind:function(thumb,size=0xc) addr:0x02139cd0
+_ZN3fld18FieldVehicleIslandC1Ev kind:function(thumb,size=0x24) addr:0x02139cdc
+_ZN3fld18FieldVehicleIslandD1Ev kind:function(thumb,size=0x14) addr:0x02139d00
+_ZN3fld18FieldVehicleIsland5setupEv kind:function(thumb,size=0x30) addr:0x02139d14
+_ZN3fld18FieldVehicleIsland7cleanupEv kind:function(thumb,size=0x12) addr:0x02139d44
+_ZN3fld18FieldVehicleIsland4drawEv kind:function(thumb,size=0x54) addr:0x02139d58
+_ZN3fld18FieldVehicleIsland12setDirectionEt kind:function(thumb,size=0x16) addr:0x02139dac
+_ZN3fld18FieldVehicleIsland10setDisplayEi kind:function(thumb,size=0xc) addr:0x02139dc4
+_ZN3fld18FieldVehicleIsland9isDisplayEv kind:function(thumb,size=0xc) addr:0x02139dd0
+_ZN3fld18FieldVehicleIsland8setDepthEi kind:function(thumb,size=0x4) addr:0x02139ddc
+_ZN3fld18FieldVehicleIsland14setRideVehicleEb kind:function(thumb,size=0x26) addr:0x02139de0
+_ZN3fld27FieldCommandBookingTownMenu6isExecEv kind:function(thumb,size=0x24) addr:0x02139e08
+_ZN3fld27FieldCommandBookingTownMenu4execEv kind:function(thumb,size=0x8) addr:0x02139e2c
+_ZN3fld27FieldCommandBookingTownMenu5isEndEv kind:function(thumb,size=0xc) addr:0x02139e34
+_ZN3fld31FieldCommandBookingMaterielMenuC1Ev kind:function(thumb,size=0x20) addr:0x02139e40
+_ZN3fld31FieldCommandBookingMaterielMenu6isExecEv kind:function(thumb,size=0xc4) addr:0x02139e60
+_ZN3fld31FieldCommandBookingMaterielMenu4execEv kind:function(thumb,size=0x8) addr:0x02139f24
+_ZN3fld31FieldCommandBookingMaterielMenu5isEndEv kind:function(thumb,size=0x7c) addr:0x02139f2c
+_ZN3fld31FieldCommandBookingMaterielMenu9execOogoeEi kind:function(thumb,size=0x108) addr:0x02139fa8
+_ZN3fld19FieldVehiclePegasusC1Ev kind:function(thumb,size=0x68) addr:0x0213a0b0
+_ZN3fld19FieldVehiclePegasusD1Ev kind:function(thumb,size=0x28) addr:0x0213a118
+_ZN3fld19FieldVehiclePegasus5setupEv kind:function(thumb,size=0xe0) addr:0x0213a140
+_ZN3fld19FieldVehiclePegasus7cleanupEv kind:function(thumb,size=0x2c) addr:0x0213a220
+_ZN3fld19FieldVehiclePegasus4drawEv kind:function(thumb,size=0x164) addr:0x0213a24c
+_ZN3fld19FieldVehiclePegasus7executeEv kind:function(thumb,size=0x60) addr:0x0213a3b0
+_ZN3fld19FieldVehiclePegasus15setCartPositionERKN3dss12Fix32Vector3E kind:function(thumb,size=0x3e) addr:0x0213a410
+_ZN3fld19FieldVehiclePegasus18startWarpAnimationEv kind:function(thumb,size=0x58) addr:0x0213a450
+_ZN3fld19FieldVehiclePegasus21startLandingAnimationEv kind:function(thumb,size=0x58) addr:0x0213a4a8
+_ZN3fld19FieldVehiclePegasus9isEndWarpEv kind:function(thumb,size=0x58) addr:0x0213a500
+_ZN3fld19FieldVehiclePegasus12setDirectionEt kind:function(thumb,size=0x20) addr:0x0213a558
+_ZN3fld19FieldVehiclePegasus10setDisplayEi kind:function(thumb,size=0x18) addr:0x0213a578
+_ZN3fld19FieldVehiclePegasus9isDisplayEv kind:function(thumb,size=0xc) addr:0x0213a590
+_ZN3fld19FieldVehiclePegasus8setDepthEi kind:function(thumb,size=0x12) addr:0x0213a59c
+_ZN3fld19FieldVehiclePegasus14setRideVehicleEb kind:function(thumb,size=0x1a) addr:0x0213a5b0
+_ZN3fld19FieldVehiclePegasus15setupCartShadowEv kind:function(thumb,size=0x80) addr:0x0213a5cc
+_ZN3fld19FieldVehiclePegasus17cleanupCartShadowEv kind:function(thumb,size=0x26) addr:0x0213a64c
+_ZN3fld18FieldVehicleBubbleC1Ev kind:function(thumb,size=0x2c) addr:0x0213a674
+_ZN3fld18FieldVehicleBubbleD1Ev kind:function(thumb,size=0x1c) addr:0x0213a6a0
+_ZN3fld18FieldVehicleBubble5setupEv kind:function(thumb,size=0x6c) addr:0x0213a6bc
+_ZN3fld18FieldVehicleBubble7cleanupEv kind:function(thumb,size=0x1a) addr:0x0213a728
+_ZN3fld18FieldVehicleBubble4drawEv kind:function(thumb,size=0x98) addr:0x0213a744
+_ZN3fld18FieldVehicleBubble12setDirectionEt kind:function(thumb,size=0x16) addr:0x0213a7dc
+_ZN3fld18FieldVehicleBubble10setDisplayEi kind:function(thumb,size=0x18) addr:0x0213a7f4
+_ZN3fld18FieldVehicleBubble9isDisplayEv kind:function(thumb,size=0xc) addr:0x0213a80c
+_ZN3fld18FieldVehicleBubble8setDepthEi kind:function(thumb,size=0xc) addr:0x0213a818
+_ZN3fld15FieldVehicleBedC1Ev kind:function(thumb,size=0x2c) addr:0x0213a824
+_ZN3fld15FieldVehicleBedD1Ev kind:function(thumb,size=0x1c) addr:0x0213a850
+_ZN3fld15FieldVehicleBed5setupEv kind:function(thumb,size=0x78) addr:0x0213a86c
+_ZN3fld15FieldVehicleBed7cleanupEv kind:function(thumb,size=0x1a) addr:0x0213a8e4
+_ZN3fld15FieldVehicleBed4drawEv kind:function(thumb,size=0xa4) addr:0x0213a900
+_ZN3fld15FieldVehicleBed12setDirectionEt kind:function(thumb,size=0x20) addr:0x0213a9a4
+_ZN3fld15FieldVehicleBed10setDisplayEi kind:function(thumb,size=0x18) addr:0x0213a9c4
+_ZN3fld15FieldVehicleBed9isDisplayEv kind:function(thumb,size=0xc) addr:0x0213a9dc
+_ZN3fld15FieldVehicleBed8setDepthEi kind:function(thumb,size=0xc) addr:0x0213a9e8
+_ZN3fld15FieldVehicleBed14setRideVehicleEb kind:function(thumb,size=0x26) addr:0x0213a9f4
+_ZN3fld30CommandObjectDefineFieldSystem13setPartChangeEv kind:function(thumb,size=0x3e) addr:0x0213aa1c
+_ZN3fld30CommandObjectDefineFieldSystem15setScreenEffectEv kind:function(thumb,size=0x48) addr:0x0213aa5c
+_ZN3fld30CommandObjectDefineFieldSystem10setMessageEv kind:function(thumb,size=0x3e) addr:0x0213aaa4
+_ZN3fld30CommandObjectDefineFieldSystem19setReturnNormalMenuEv kind:function(thumb,size=0x3e) addr:0x0213aae4
+_ZN3fld30CommandObjectDefineFieldSystem21setReturnMaterielMenuEv kind:function(thumb,size=0x48) addr:0x0213ab24
+_ZN3fld30CommandObjectDefineFieldSystem17setMenuSearchNoneEv kind:function(thumb,size=0x34) addr:0x0213ab6c
+_ZN3fld30CommandObjectDefineFieldSystem19setMenuSearchScriptEv kind:function(thumb,size=0x3e) addr:0x0213aba0
+_ZN3fld30CommandObjectDefineFieldSystem11setMaterielEv kind:function(thumb,size=0x3e) addr:0x0213abe0
+_ZN3fld30CommandObjectDefineFieldSystem9setPlayerEv kind:function(thumb,size=0x52) addr:0x0213ac20
+_ZN3fld30CommandObjectDefineFieldSystem14setScriptEventEv kind:function(thumb,size=0x5c) addr:0x0213ac74
+_ZN3fld30CommandObjectDefineFieldSystem10setAreaMapEv kind:function(thumb,size=0x34) addr:0x0213acd0
+_ZN3fld30CommandObjectDefineFieldSystem15setfieldVehicleEv kind:function(thumb,size=0x48) addr:0x0213ad04
+_ZN3fld30CommandObjectDefineFieldSystem12setWalkCountEv kind:function(thumb,size=0x34) addr:0x0213ad4c
+_ZN3fld30CommandObjectDefineFieldSystem10setEncountEv kind:function(thumb,size=0x34) addr:0x0213ad80
+_ZN3fld30CommandObjectDefineFieldSystem8setXmenuEv kind:function(thumb,size=0x3e) addr:0x0213adb4
+_ZN3fld30CommandObjectDefineFieldSystem15setButtonSearchEv kind:function(thumb,size=0x34) addr:0x0213adf4
+_ZN3fld30CommandObjectDefineFieldSystem12setPartyTalkEv kind:function(thumb,size=0x34) addr:0x0213ae28
+_ZN3fld30CommandObjectDefineFieldSystem9setNormalEv kind:function(thumb,size=0x5c) addr:0x0213ae5c
+_ZN3fld30CommandObjectDefineFieldSystem21setButtonSearchScriptEv kind:function(thumb,size=0x3e) addr:0x0213aeb8
+_ZN3fld30CommandObjectDefineFieldSystem13setTravelDoorEv kind:function(thumb,size=0x3e) addr:0x0213aef8
+_ZN3fld30CommandObjectDefineFieldSystem16setEffectPegasusEv kind:function(thumb,size=0x34) addr:0x0213af38
+_ZN3fld30CommandObjectDefineFieldSystem8allFalseEv kind:function(thumb,size=0x8a) addr:0x0213af6c
+_ZN3fld22FieldCommandTravelDoorC1Ev kind:function(thumb,size=0x18) addr:0x0213aff8
+_ZN3fld22FieldCommandTravelDoor6isExecEv kind:function(thumb,size=0x40) addr:0x0213b010
+_ZN3fld22FieldCommandTravelDoor5isEndEv kind:function(thumb,size=0x58) addr:0x0213b050
+_ZN3fld22FieldCommandTravelDoor4execEv kind:function(thumb,size=0x8) addr:0x0213b0a8
+_ZN3fld22SpriteVehicleCharacterC1Ev kind:function(thumb,size=0x14) addr:0x0213b0b0
+_ZN3fld22SpriteVehicleCharacterD1Ev kind:function(thumb,size=0xc) addr:0x0213b0c4
+_ZN3fld22SpriteVehicleCharacter5setupEiii kind:function(thumb,size=0x74) addr:0x0213b0d0
+_ZN3fld22SpriteVehicleCharacter8drawFlatEv kind:function(thumb,size=0x310) addr:0x0213b144
+_ZN3fld19SpriteShipCharacterC1Ev kind:function(thumb,size=0x14) addr:0x0213b454
+_ZN3fld19SpriteShipCharacterD1Ev kind:function(thumb,size=0xc) addr:0x0213b468
+_ZN3fld19SpriteShipCharacter5setupEi kind:function(thumb,size=0x6c) addr:0x0213b474
+_ZN3fld19SpriteShipCharacter7executeEv kind:function(thumb,size=0x144) addr:0x0213b4e0
+_ZN3fld19FieldSystemShopDraw10initializeEv kind:function(thumb,size=0x2) addr:0x0213b624
+_ZN3fld19FieldSystemShopDraw9terminateEv kind:function(thumb,size=0xc) addr:0x0213b628
+_ZN3fld19FieldSystemShopDraw7executeEv kind:function(thumb,size=0xc) addr:0x0213b634
+_ZN3fld19FieldSystemShopDraw4drawEv kind:function(thumb,size=0xc) addr:0x0213b640
+_ZN3fld14FieldActionBedC1Ev kind:function(thumb,size=0x14) addr:0x0213b64c
+_ZN3fld14FieldActionBed11setupActionEv kind:function(thumb,size=0x150) addr:0x0213b660
+_ZN3fld14FieldActionBed9endActionEv kind:function(thumb,size=0x30) addr:0x0213b7b0
+_ZN3fld14FieldActionBed7executeEv kind:function(thumb,size=0x1a8) addr:0x0213b7e0
+_ZN3fld14FieldActionBed7bedMoveEv kind:function(thumb,size=0xec) addr:0x0213b988
+_ZN3fld14FieldActionBed8isGetOffEv kind:function(thumb,size=0x10) addr:0x0213ba74
+_ZN3fld14FieldActionBed6searchEv kind:function(thumb,size=0x4) addr:0x0213ba84
+_ZN3fld25FieldCommandEffectPegasus6isExecEv kind:function(thumb,size=0x4) addr:0x0213ba88
+_ZN3fld25FieldCommandEffectPegasus5isEndEv kind:function(thumb,size=0x4) addr:0x0213ba8c
+_ZN3fld25FieldCommandEffectPegasus4execEv kind:function(thumb,size=0x8) addr:0x0213ba90
+_ZN3fld22FieldPlayerActionCheck11isActionBedEv kind:function(thumb,size=0x98) addr:0x0213ba98
+_ZN3fld22FieldPlayerActionCheck12isActionShipEv kind:function(thumb,size=0x200) addr:0x0213bb30
+_ZN3fld22FieldPlayerActionCheck14isActionCarpetEv kind:function(thumb,size=0x14) addr:0x0213bd30
+_ZN3fld22FieldPlayerActionCheck15isActionPegasusEv kind:function(thumb,size=0x2c) addr:0x0213bd44
+_ZN3fld22FieldPlayerActionCheck12isActionRuraEv kind:function(thumb,size=0x1c) addr:0x0213bd70
+_ZN3fld22FieldPlayerActionCheck20isActionGoToFieldSeaEv kind:function(thumb,size=0x14) addr:0x0213bd8c
+_ZN3fld22FieldPlayerActionCheck21isActionGoToFieldDownEv kind:function(thumb,size=0x14) addr:0x0213bda0
+_ZN3fld19FieldActionGoToDown11setupActionEv kind:function(thumb,size=0x34) addr:0x0213bdb4
+_ZN3fld19FieldActionGoToDown9endActionEv kind:function(thumb,size=0x18) addr:0x0213bde8
+_ZN3fld19FieldActionGoToDown7executeEv kind:function(thumb,size=0xc4) addr:0x0213be00
+_ZN3fld19FieldActionGoToDown9isAnimEndEv kind:function(thumb,size=0xe) addr:0x0213bec4
+_ZN3fld18FieldActionGoToSea11setupActionEv kind:function(thumb,size=0x30) addr:0x0213bed4
+_ZN3fld18FieldActionGoToSea9endActionEv kind:function(thumb,size=0x18) addr:0x0213bf04
+_ZN3fld18FieldActionGoToSea7executeEv kind:function(thumb,size=0xd8) addr:0x0213bf1c
+_ZN3fld18FieldActionGoToSea9isAnimEndEv kind:function(thumb,size=0xe) addr:0x0213bff4
+_ZN3fld18FieldActionGoToSea9execSoundEv kind:function(thumb,size=0x36) addr:0x0213c004
+_ZN3fld17CollMapChangeInfo10initializeEv kind:function(thumb,size=0x8) addr:0x0213c03c
+_ZN3fld17CollMapChangeInfo7setDataEiiiii kind:function(thumb,size=0x9e) addr:0x0213c044
+_ZN3fld17CollMapChangeInfo10setCollMapEPNS_12FieldCollMapE kind:function(thumb,size=0x3e) addr:0x0213c0e4
+_ZN3fld18FieldActionPegasus11setupActionEv kind:function(thumb,size=0x16c) addr:0x0213c124
+_ZN3fld18FieldActionPegasus9endActionEv kind:function(thumb,size=0x60) addr:0x0213c290
+_ZN3fld18FieldActionPegasus7executeEv kind:function(thumb,size=0x378) addr:0x0213c2f0
+_ZN3fld18FieldActionPegasus13setCarrierPosEN3dss5Fix32E kind:function(thumb,size=0xb0) addr:0x0213c668
+_ZN3fld18FieldActionPegasus11doragonMoveEs kind:function(thumb,size=0x44) addr:0x0213c718
+_ZN3fld18FieldActionPegasus8isGetOffEv kind:function(thumb,size=0x18) addr:0x0213c75c
+_ZN3fld18FieldActionPegasus6searchEv kind:function(thumb,size=0x4) addr:0x0213c774
+_ZN3fld17FieldVehicleLinerC1Ev kind:function(thumb,size=0x2c) addr:0x0213c778
+_ZN3fld17FieldVehicleLinerD1Ev kind:function(thumb,size=0x1c) addr:0x0213c7a4
+_ZN3fld17FieldVehicleLiner5setupEv kind:function(thumb,size=0x50) addr:0x0213c7c0
+_ZN3fld17FieldVehicleLiner7cleanupEv kind:function(thumb,size=0x1a) addr:0x0213c810
+_ZN3fld17FieldVehicleLiner4drawEv kind:function(thumb,size=0xa4) addr:0x0213c82c
+_ZN3fld17FieldVehicleLiner12setDirectionEt kind:function(thumb,size=0x20) addr:0x0213c8d0
+_ZN3fld17FieldVehicleLiner8setDepthEi kind:function(thumb,size=0xc) addr:0x0213c8f0
+_ZN3fld17FieldVehicleLiner10setDisplayEi kind:function(thumb,size=0xc) addr:0x0213c8fc
+_ZN3fld17FieldVehicleLiner9isDisplayEv kind:function(thumb,size=0xc) addr:0x0213c908
+_ZN3fld17FieldVehicleLiner14setRideVehicleEb kind:function(thumb,size=0x1a) addr:0x0213c914
+_ZN3fld18FieldLargeMapPatchC1Ev kind:function(thumb,size=0x2) addr:0x0213c930
+_ZN3fld18FieldLargeMapPatchD1Ev kind:function(thumb,size=0x2) addr:0x0213c934
+_ZN3fld18FieldLargeMapPatch5setupEiiiiiPKc kind:function(thumb,size=0x28) addr:0x0213c938
+_ZN3fld18FieldLargeMapPatch7cleanupEv kind:function(thumb,size=0x6) addr:0x0213c960
+_ZN3fld18FieldLargeMapPatch8isEnableEv kind:function(thumb,size=0x28) addr:0x0213c968
+_ZN3fld18FieldLargeMapPatch4loadEiiPv kind:function(thumb,size=0x5c) addr:0x0213c990
+_ZN3dq65level9LevelData10setupFieldEv kind:function(thumb,size=0x40) addr:0x0213c9ec
+_ZN3dq65level9LevelData12cleanupFieldEv kind:function(thumb,size=0x40) addr:0x0213ca2c
+_ZN3dq65level20EncountTileBottomSea5setupEv kind:function(thumb,size=0x30) addr:0x0213ca6c
+_ZN3dq65level20EncountTileBottomSea7cleanupEv kind:function(thumb,size=0x14) addr:0x0213ca9c
+_ZN3dq65level15EncountTileDown5setupEv kind:function(thumb,size=0x30) addr:0x0213cab0
+_ZN3dq65level15EncountTileDown7cleanupEv kind:function(thumb,size=0x14) addr:0x0213cae0
+_ZN3dq65level18EncountTileDownSea5setupEv kind:function(thumb,size=0x30) addr:0x0213caf4
+_ZN3dq65level18EncountTileDownSea7cleanupEv kind:function(thumb,size=0x14) addr:0x0213cb24
+_ZN3dq65level18EncountTileMiddle15setupEv kind:function(thumb,size=0x30) addr:0x0213cb38
+_ZN3dq65level18EncountTileMiddle17cleanupEv kind:function(thumb,size=0x14) addr:0x0213cb68
+_ZN3dq65level13EncountTileUp5setupEv kind:function(thumb,size=0x30) addr:0x0213cb7c
+_ZN3dq65level13EncountTileUp7cleanupEv kind:function(thumb,size=0x14) addr:0x0213cbac
+_ZN3dq65level16EncountTileUpSea5setupEv kind:function(thumb,size=0x30) addr:0x0213cbc0
+_ZN3dq65level16EncountTileUpSea7cleanupEv kind:function(thumb,size=0x14) addr:0x0213cbf0
+_ZN3dq65level16FieldSymbolExist5setupEv kind:function(thumb,size=0x54) addr:0x0213cc04
+_ZN3dq65level16FieldSymbolExist7cleanupEv kind:function(thumb,size=0x2) addr:0x0213cc58
+_ZN3dq65level12FieldAnaData5setupEv kind:function(thumb,size=0x48) addr:0x0213cc5c
+_ZN3dq65level12FieldAnaData7cleanupEv kind:function(thumb,size=0x18) addr:0x0213cca4
+_ZN3dq65level13LargeMapPatch5setupEv kind:function(thumb,size=0x54) addr:0x0213ccbc
+_ZN3dq65level13LargeMapPatch7cleanupEv kind:function(thumb,size=0x2) addr:0x0213cd10
+_ZN20CmdPlayEffectPegasus10initializeEPc kind:function(thumb,size=0x14) addr:0x0213cd14
+_ZN20CmdPlayEffectPegasus7executeEv kind:function(thumb,size=0x2) addr:0x0213cd28
+_ZN20CmdPlayEffectPegasus5isEndEv kind:function(thumb,size=0x20) addr:0x0213cd2c
+_ZN18CmdEffectWaitField10initializeEPc kind:function(thumb,size=0x4e) addr:0x0213cd4c
+_ZN18CmdEffectWaitField5isEndEv kind:function(thumb,size=0x24) addr:0x0213cd9c
+_ZN20CmdPlayEffectPegasus9terminateEv kind:function(arm,size=0x4) addr:0x0213cdc0
+_ZN20CmdPlayEffectPegasusD1Ev kind:function(thumb,size=0x2) addr:0x0213cdc4
+_ZN18CmdEffectWaitFieldD1Ev kind:function(thumb,size=0x2) addr:0x0213cdc8
+_Z20cmdSetFieldPlayerPosPv kind:function(thumb,size=0x32) addr:0x0213cdcc
+_ZN20CmdFieldPlayerMoveTo10initializeEPc kind:function(thumb,size=0x58) addr:0x0213ce00
+_ZN20CmdFieldPlayerMoveTo5isEndEv kind:function(thumb,size=0x16) addr:0x0213ce58
+_ZN16CmdFieldMoveLine10initializeEPc kind:function(thumb,size=0x2e) addr:0x0213ce70
+_ZN16CmdFieldMoveLine5isEndEv kind:function(thumb,size=0x16) addr:0x0213cea0
+_ZN18CmdFieldSymbolAnim10initializeEPc kind:function(thumb,size=0x10) addr:0x0213ceb8
+_ZN18CmdFieldSymbolAnim7executeEv kind:function(thumb,size=0x16) addr:0x0213cec8
+_ZN18CmdFieldSymbolAnim5isEndEv kind:function(thumb,size=0xe) addr:0x0213cee0
+_Z17cmd_field_trrigerPv kind:function(thumb,size=0xaa) addr:0x0213cef0
+_Z27cmdFieldPartyMove2FormationPv kind:function(thumb,size=0x4a) addr:0x0213cf9c
+_ZN24CmdMoveVehicleFieldFrame10initializeEPc kind:function(thumb,size=0x7a) addr:0x0213cfe8
+_ZN24CmdMoveVehicleFieldFrame7executeEv kind:function(thumb,size=0x7c) addr:0x0213d064
+_ZN24CmdMoveVehicleFieldFrame5isEndEv kind:function(thumb,size=0xc) addr:0x0213d0e0
+_ZN24CmdMoveVehicleFieldSpeed10initializeEPc kind:function(thumb,size=0xa8) addr:0x0213d0ec
+_ZN24CmdMoveVehicleFieldSpeed7executeEv kind:function(thumb,size=0x7c) addr:0x0213d194
+_ZN24CmdMoveVehicleFieldSpeed5isEndEv kind:function(thumb,size=0xc) addr:0x0213d210
+_Z20cmdSetFieldCollisionPv kind:function(thumb,size=0x78) addr:0x0213d21c
+_Z13cmdAvoidLinksPv kind:function(thumb,size=0x9c) addr:0x0213d294
+_ZN18CmdFieldSymbolAnim9terminateEv kind:function(thumb,size=0x2) addr:0x0213d330
+_ZN24CmdMoveVehicleFieldSpeed9terminateEv kind:function(thumb,size=0x2) addr:0x0213d334
+_ZN24CmdMoveVehicleFieldFrame9terminateEv kind:function(thumb,size=0x2) addr:0x0213d338
+_ZN16CmdFieldMoveLine9terminateEv kind:function(thumb,size=0x2) addr:0x0213d33c
+_ZN16CmdFieldMoveLine7executeEv kind:function(thumb,size=0x2) addr:0x0213d340
+_ZN20CmdFieldPlayerMoveTo9terminateEv kind:function(thumb,size=0x2) addr:0x0213d344
+_ZN20CmdFieldPlayerMoveTo7executeEv kind:function(thumb,size=0x2) addr:0x0213d348
+_ZN20CmdFieldPlayerMoveToD1Ev kind:function(thumb,size=0x2) addr:0x0213d34c
+_ZN16CmdFieldMoveLineD1Ev kind:function(thumb,size=0x2) addr:0x0213d350
+_ZN18CmdFieldSymbolAnimD1Ev kind:function(thumb,size=0xe) addr:0x0213d354
+_ZN24CmdMoveVehicleFieldFrameD1Ev kind:function(thumb,size=0x2) addr:0x0213d364
+_ZN24CmdMoveVehicleFieldSpeedD1Ev kind:function(thumb,size=0x2) addr:0x0213d368
+_ZN22CmdFieldCharaMoveParty10initializeEPc kind:function(thumb,size=0x166) addr:0x0213d36c
+_ZN22CmdFieldCharaMoveParty7executeEv kind:function(thumb,size=0x2) addr:0x0213d4d4
+_ZN22CmdFieldCharaMoveParty5isEndEv kind:function(thumb,size=0xc4) addr:0x0213d4d8
+_ZN23CmdFieldCharacterMoveTo10initializeEPc kind:function(thumb,size=0x70) addr:0x0213d59c
+_ZN23CmdFieldCharacterMoveTo7executeEv kind:function(thumb,size=0x2) addr:0x0213d60c
+_ZN23CmdFieldCharacterMoveTo5isEndEv kind:function(thumb,size=0x1e) addr:0x0213d610
+_ZN24CmdFieldCharacterMove2To10initializeEPc kind:function(thumb,size=0x92) addr:0x0213d630
+_ZN24CmdFieldCharacterMove2To7executeEv kind:function(thumb,size=0x2) addr:0x0213d6c4
+_ZN24CmdFieldCharacterMove2To5isEndEv kind:function(thumb,size=0x1e) addr:0x0213d6c8
+_Z28cmdSetFieldCharacterPositionPv kind:function(thumb,size=0x2c) addr:0x0213d6e8
+_ZN24CmdFieldCharacterMove2To9terminateEv kind:function(thumb,size=0x2) addr:0x0213d714
+_ZN23CmdFieldCharacterMoveTo9terminateEv kind:function(thumb,size=0x2) addr:0x0213d718
+_ZN22CmdFieldCharaMoveParty9terminateEv kind:function(thumb,size=0x2) addr:0x0213d71c
+_ZN22CmdFieldCharaMovePartyD1Ev kind:function(thumb,size=0x2) addr:0x0213d720
+_ZN23CmdFieldCharacterMoveToD1Ev kind:function(thumb,size=0x2) addr:0x0213d724
+_ZN24CmdFieldCharacterMove2ToD1Ev kind:function(thumb,size=0x2) addr:0x0213d728
+_ZN3fld14FieldPartyDraw9colorDokuE kind:data(any) addr:0x0213d72c
+_ZN3fld14FieldPartyDraw12colorBarrierE kind:data(any) addr:0x0213d72e
+data_ov004_0213d730 kind:data(any) addr:0x0213d730
+@2637 kind:data(any) addr:0x0213d73c local
+s_fieldCameraTarget kind:data(any) addr:0x0213d744 local
+@2824 kind:data(any) addr:0x0213d750 local
+s_fieldCameraPos kind:data(any) addr:0x0213d75c local
+s_fieldCameraUp kind:data(any) addr:0x0213d768 local
+s_playerCameraTarget kind:data(any) addr:0x0213d774 local
+s_playerCameraUp kind:data(any) addr:0x0213d780 local
+@771 kind:data(any) addr:0x0213d78c local
+@781 kind:data(any) addr:0x0213d7a0 local
+@764 kind:data(any) addr:0x0213d7b4 local
+_ZN3fld15FieldPlayerInfo13SEARCH_BOTTOME kind:data(any) addr:0x0213d7d0
+_ZN3fld15FieldPlayerInfo10SEARCH_TOPE kind:data(any) addr:0x0213d7d4
+_ZN3fld15FieldPlayerInfo12SEARCH_RIGHTE kind:data(any) addr:0x0213d7d8
+_ZN3fld15FieldPlayerInfo11SEARCH_LEFTE kind:data(any) addr:0x0213d7dc
+@2380 kind:data(any) addr:0x0213d7e8 local
+@2136 kind:data(any) addr:0x0213d80c local
+_ZN3dq65level20EncountTileBottomSea6width_E kind:data(any) addr:0x0213d82c
+_ZN3dq65level15EncountTileDown6width_E kind:data(any) addr:0x0213d834
+_ZN3dq65level18EncountTileDownSea6width_E kind:data(any) addr:0x0213d83c
+_ZN3dq65level18EncountTileMiddle16width_E kind:data(any) addr:0x0213d844
+_ZN3dq65level13EncountTileUp6width_E kind:data(any) addr:0x0213d84c
+_ZN3dq65level16EncountTileUpSea6width_E kind:data(any) addr:0x0213d854
+__sinit_FieldActionBase.cpp kind:function(thumb,size=0x24) addr:0x0213d858 local
+__sinit_FieldAction.cpp kind:function(thumb,size=0x4c) addr:0x0213d87c local
+__sinit_FieldAnaObject.cpp kind:function(thumb,size=0x14) addr:0x0213d8c8 local
+__sinit_FieldPlayerInfo.cpp kind:function(thumb,size=0x1e4) addr:0x0213d8dc local
+__sinit_FieldActionPegasus.cpp kind:function(thumb,size=0x24) addr:0x0213dac0 local
+__sinit_EncountTileBottomSea.cpp kind:function(thumb,size=0x20) addr:0x0213dae4 local
+__sinit_EncountTileDown.cpp kind:function(thumb,size=0x20) addr:0x0213db04 local
+__sinit_EncountTileDownSea.cpp kind:function(thumb,size=0x20) addr:0x0213db24 local
+__sinit_EncountTileMiddle1.cpp kind:function(thumb,size=0x20) addr:0x0213db44 local
+__sinit_EncountTileUp.cpp kind:function(thumb,size=0x20) addr:0x0213db64 local
+__sinit_EncountTileUpSea.cpp kind:function(thumb,size=0x20) addr:0x0213db84 local
+__sinit_CmdFieldEffect.cpp kind:function(thumb,size=0x48) addr:0x0213dba4 local
+__sinit_ScriptCommandField.cpp kind:function(thumb,size=0x118) addr:0x0213dbec local
+__sinit_ScriptCharacterCommandField.cpp kind:function(thumb,size=0xf4) addr:0x0213dd04 local
+.p__sinit_FieldActionBase.cpp kind:data(word) addr:0x0213ddf8 local
+.p__sinit_FieldAction.cpp kind:data(word) addr:0x0213ddfc local
+.p__sinit_FieldAnaObject.cpp kind:data(word) addr:0x0213de00 local
+.p__sinit_FieldPlayerInfo.cpp kind:data(word) addr:0x0213de04 local
+.p__sinit_FieldActionPegasus.cpp kind:data(word) addr:0x0213de08 local
+.p__sinit_EncountTileBottomSea.cpp kind:data(word) addr:0x0213de0c local
+.p__sinit_EncountTileDown.cpp kind:data(word) addr:0x0213de10 local
+.p__sinit_EncountTileDownSea.cpp kind:data(word) addr:0x0213de14 local
+.p__sinit_EncountTileMiddle1.cpp kind:data(word) addr:0x0213de18 local
+.p__sinit_EncountTileUp.cpp kind:data(word) addr:0x0213de1c local
+.p__sinit_EncountTileUpSea.cpp kind:data(word) addr:0x0213de20 local
+.p__sinit_CmdFieldEffect.cpp kind:data(word) addr:0x0213de24 local
+.p__sinit_ScriptCommandField.cpp kind:data(word) addr:0x0213de28 local
+.p__sinit_ScriptCharacterCommandField.cpp kind:data(word) addr:0x0213de2c local
+_ZTVN3fld19FieldCommandEncountE kind:data(any) addr:0x0213de40
+_ZTVN3fld24FieldCommandScreenEffectE kind:data(any) addr:0x0213de54
+_ZTVN3fld17FieldCommandEventE kind:data(any) addr:0x0213de68
+_ZTVN3fld24FieldCommandMaterielMenuE kind:data(any) addr:0x0213de7c
+_ZTVN3fld16FieldCommandMenuE kind:data(any) addr:0x0213de90
+@1657 kind:data(any) addr:0x0213e014 local
+@1658 kind:data(any) addr:0x0213e01c local
+@1659 kind:data(any) addr:0x0213e024 local
+@1660 kind:data(any) addr:0x0213e02c local
+@1767 kind:data(any) addr:0x0213e12c local
+_ZN3fld15FieldActionRura7upSpeedE kind:data(any) addr:0x0213e140
+_ZN3fld15FieldActionRura9downSpeedE kind:data(any) addr:0x0213e144
+_ZN3fld15FieldActionRura14ruraDownOffsetE kind:data(any) addr:0x0213e148
+_ZN3fld15FieldActionRura12ruraUpHeightE kind:data(any) addr:0x0213e14c
+_ZN3fld15FieldActionRura14ruraDownHeightE kind:data(any) addr:0x0213e150
+@1760 kind:data(any) addr:0x0213e1cc local
+@1758 kind:data(any) addr:0x0213e1d0 local
+dirVec$1827 kind:data(any) addr:0x0213e1d4 local
+@2538 kind:data(any) addr:0x0213e234 local
+speed$2536 kind:data(any) addr:0x0213e238 local
+@2662 kind:data(any) addr:0x0213e27c local
+@3530 kind:data(any) addr:0x0213e344 local
+@3531 kind:data(any) addr:0x0213e34c local
+@3532 kind:data(any) addr:0x0213e354 local
+@3533 kind:data(any) addr:0x0213e35c local
+@3534 kind:data(any) addr:0x0213e364 local
+@3535 kind:data(any) addr:0x0213e370 local
+@3536 kind:data(any) addr:0x0213e374 local
+@3537 kind:data(any) addr:0x0213e378 local
+@3538 kind:data(any) addr:0x0213e37c local
+@3539 kind:data(any) addr:0x0213e380 local
+@3540 kind:data(any) addr:0x0213e384 local
+@3541 kind:data(any) addr:0x0213e388 local
+@3542 kind:data(any) addr:0x0213e3ac local
+@3543 kind:data(any) addr:0x0213e3c8 local
+@3544 kind:data(any) addr:0x0213e3ec local
+@3548 kind:data(any) addr:0x0213e410 local
+@3575 kind:data(any) addr:0x0213e434 local
+s_drawRangeY kind:data(any) addr:0x0213e458 local
+@2007 kind:data(any) addr:0x0213e460 local
+@1930 kind:data(any) addr:0x0213e4b4 local
+@1931 kind:data(any) addr:0x0213e4d8 local
+@1932 kind:data(any) addr:0x0213e4fc local
+@1933 kind:data(any) addr:0x0213e51c local
+@1934 kind:data(any) addr:0x0213e540 local
+@1935 kind:data(any) addr:0x0213e560 local
+s_markerOffsetY kind:data(any) addr:0x0213e584 local
+@2100 kind:data(any) addr:0x0213e58c local
+@2101 kind:data(any) addr:0x0213e5ac local
+@2102 kind:data(any) addr:0x0213e5cc local
+@2198 kind:data(any) addr:0x0213e5e4 local
+@2199 kind:data(any) addr:0x0213e604 local
+@2011 kind:data(any) addr:0x0213e648 local
+@1874 kind:data(any) addr:0x0213e688 local
+_ZTVN3fld15FieldEffectBaseE kind:data(any) addr:0x0213e6a4
+@776 kind:data(any) addr:0x0213e6f4 local
+@757 kind:data(any) addr:0x0213e6f8 local
+@777 kind:data(any) addr:0x0213e6fc local
+@779 kind:data(any) addr:0x0213e700 local
+@780 kind:data(any) addr:0x0213e704 local
+@778 kind:data(any) addr:0x0213e708 local
+@763 kind:data(any) addr:0x0213e70c local
+@758 kind:data(any) addr:0x0213e710 local
+@762 kind:data(any) addr:0x0213e714 local
+@760 kind:data(any) addr:0x0213e718 local
+@759 kind:data(any) addr:0x0213e71c local
+@761 kind:data(any) addr:0x0213e720 local
+@770 kind:data(any) addr:0x0213e724 local
+@766 kind:data(any) addr:0x0213e72c local
+@767 kind:data(any) addr:0x0213e734 local
+@768 kind:data(any) addr:0x0213e73c local
+@769 kind:data(any) addr:0x0213e744 local
+@783 kind:data(any) addr:0x0213e74c local
+@648 kind:data(any) addr:0x0213e754 local
+@697 kind:data(any) addr:0x0213e770 local
+_ZN3fld15FieldPlayerInfo13bedCollOffsetE kind:data(any) addr:0x0213e78c
+_ZN3fld15FieldPlayerInfo16carpetCollOffsetE kind:data(any) addr:0x0213e790
+_ZN3fld15FieldPlayerInfo16bubbleCollOffsetE kind:data(any) addr:0x0213e794
+_ZN3fld15FieldPlayerInfo16islandCollOffsetE kind:data(any) addr:0x0213e798
+_ZN3fld15FieldPlayerInfo14shipCollOffsetE kind:data(any) addr:0x0213e79c
+_ZN3fld15FieldPlayerInfo9balYSpeedE kind:data(any) addr:0x0213e7a0
+_ZN3fld15FieldPlayerInfo9balXSpeedE kind:data(any) addr:0x0213e7a4
+_ZN3fld15FieldPlayerInfo8balSpeedE kind:data(any) addr:0x0213e7a8
+_ZN3fld15FieldPlayerInfo12carpetYSpeedE kind:data(any) addr:0x0213e7ac
+_ZN3fld15FieldPlayerInfo12carpetXSpeedE kind:data(any) addr:0x0213e7b0
+_ZN3fld15FieldPlayerInfo11carpetSpeedE kind:data(any) addr:0x0213e7b4
+_ZN3fld15FieldPlayerInfo14vehicleSearchRE kind:data(any) addr:0x0213e7b8
+_ZN3fld15FieldPlayerInfo6ySpeedE kind:data(any) addr:0x0213e7bc
+_ZN3fld15FieldPlayerInfo6xSpeedE kind:data(any) addr:0x0213e7c0
+_ZN3fld15FieldPlayerInfo5speedE kind:data(any) addr:0x0213e7c4
+_ZN3fld15FieldPlayerInfo4bedRE kind:data(any) addr:0x0213e7c8
+_ZN3fld15FieldPlayerInfo7carpetRE kind:data(any) addr:0x0213e7cc
+_ZN3fld15FieldPlayerInfo5shipRE kind:data(any) addr:0x0213e7d0
+_ZN3fld15FieldPlayerInfo5walkRE kind:data(any) addr:0x0213e7d4
+@2530 kind:data(any) addr:0x0213e814 local
+@2531 kind:data(any) addr:0x0213e82c local
+@2595 kind:data(any) addr:0x0213e95c local
+@2054 kind:data(any) addr:0x0213ea20 local
+@1629 kind:data(any) addr:0x0213ea58 local
+_ZN3fld18FieldActionPegasus10moveRateXYE kind:data(any) addr:0x0213eae0
+_ZN3fld18FieldActionPegasus14moveRateNormalE kind:data(any) addr:0x0213eae4
+@1483 kind:data(any) addr:0x0213eb3c local
+_ZN3dq65level20EncountTileBottomSea9filename_E kind:data(any) addr:0x0213eb54
+@178 kind:data(any) addr:0x0213eb58 local
+_ZN3dq65level15EncountTileDown9filename_E kind:data(any) addr:0x0213eb88
+@178 kind:data(any) addr:0x0213eb8c local
+_ZN3dq65level18EncountTileDownSea9filename_E kind:data(any) addr:0x0213ebb8
+@178 kind:data(any) addr:0x0213ebbc local
+_ZN3dq65level18EncountTileMiddle19filename_E kind:data(any) addr:0x0213ebec
+@178 kind:data(any) addr:0x0213ebf0 local
+_ZN3dq65level13EncountTileUp9filename_E kind:data(any) addr:0x0213ec20
+@178 kind:data(any) addr:0x0213ec24 local
+_ZN3dq65level16EncountTileUpSea9filename_E kind:data(any) addr:0x0213ec50
+@178 kind:data(any) addr:0x0213ec54 local
+_ZN3dq65level16FieldSymbolExist9filename_E kind:data(any) addr:0x0213ec80
+@214 kind:data(any) addr:0x0213ec84 local
+_ZN3dq65level12FieldAnaData9filename_E kind:data(any) addr:0x0213ecb0
+@214 kind:data(any) addr:0x0213ecb4 local
+_ZN3dq65level13LargeMapPatch9filename_E kind:data(any) addr:0x0213ecdc
+@226 kind:data(any) addr:0x0213ece0 local
+@2923 kind:data(any) addr:0x0213edb0 local
+s_sleepHeight kind:data(any) addr:0x0213edd4 local
+@653 kind:data(any) addr:0x0213edd8 local
+@651 kind:data(any) addr:0x0213eddc local
+@652 kind:data(any) addr:0x0213ede0 local
+s_sleepHeadOffset kind:data(any) addr:0x0213ede4 local
+s_sleepBodyOffset kind:data(any) addr:0x0213ede8 local
+@650 kind:data(any) addr:0x0213edec local
+s_sleepHeight2 kind:data(any) addr:0x0213edf0 local
+@655 kind:data(any) addr:0x0213edf4 local
+s_sleepHeadOffset2 kind:data(any) addr:0x0213edf8 local
+@654 kind:data(any) addr:0x0213edfc local
+s_sleepBodyOffset2 kind:data(any) addr:0x0213ee00 local
+_ZGVfieldSystem$3318 kind:bss addr:0x0213ee60 local
+@3321 kind:bss addr:0x0213ee64 local
+fieldSystem$3318 kind:bss addr:0x0213ee70 local
+_ZGVfieldCharacterManager$1566 kind:bss addr:0x0213ff44 local
+@1569 kind:bss addr:0x0213ff48 local
+fieldCharacterManager$1566 kind:bss addr:0x0213ff54 local
+_ZN3fld15FieldActionBase10partyDraw_E kind:bss addr:0x021404dc
+_ZN3fld15FieldActionBase5move_E kind:bss addr:0x021404e0
+_ZN3fld15FieldActionBase6party_E kind:bss addr:0x021404e4
+_ZN3fld15FieldActionBase10positionN_E kind:bss addr:0x021404e8
+_ZN3fld15FieldActionBase8moveVec_E kind:bss addr:0x021404f4
+_ZN3fld15FieldActionBase7collSE_E kind:bss addr:0x02140500
+_ZGVdirVec$1827 kind:bss addr:0x02140504 local
+_ZGVspeed$2536 kind:bss addr:0x02140508 local
+_ZGVfieldPlayerDoku$2793 kind:bss addr:0x0214050c local
+fieldPlayerDoku$2793 kind:bss addr:0x02140510 local
+_ZGVfieldPlayerManager$2996 kind:bss addr:0x02140550 local
+@2999 kind:bss addr:0x02140554 local
+fieldPlayerManager$2996 kind:bss addr:0x02140560 local
+data_ov004_02140ef0 kind:bss addr:0x02140ef0
+s_symbolBuffer kind:bss addr:0x02140ef4 local
+s_pattern24Buffer kind:bss addr:0x0214eaf4 local
+_ZGVfieldStage$1899 kind:bss addr:0x02166bd4 local
+@1902 kind:bss addr:0x02166bd8 local
+fieldStage$1899 kind:bss addr:0x02166be4 local
+_ZGVinstance$2229 kind:bss addr:0x02173e00 local
+@2232 kind:bss addr:0x02173e04 local
+instance$2229 kind:bss addr:0x02173e10 local
+s_underRate kind:bss addr:0x021742a0 local
+_ZGVtownWindowSystem$30 kind:bss addr:0x021742a4 local
+townWindowSystem$30 kind:bss addr:0x021742a8 local
+_ZN3fld18FieldEffectManager14riseupCounter_E kind:bss addr:0x021742ac
+@2008 kind:bss addr:0x021742b4 local
+fieldEffectManager$2005 kind:bss addr:0x021742c0 local
+_ZGVcollMapManager$1708 kind:bss addr:0x02175a3c local
+@1711 kind:bss addr:0x02175a40 local
+collMapManager$1708 kind:bss addr:0x02175a4c local
+_ZN3fld20g_FieldPlayerUtilityE kind:bss addr:0x02175c50
+_ZN3fld17g_FieldPlayerInfoE kind:bss addr:0x02175c54
+_ZGVvehicleManager$1912 kind:bss addr:0x02175cc0 local
+@1915 kind:bss addr:0x02175cc4 local
+vehicleManager$1912 kind:bss addr:0x02175cd0 local
+_ZN3fld24g_FieldPlayerActionCheckE kind:bss addr:0x02176a8c
+@179 kind:bss addr:0x02176a90 local
+_ZN3dq65level20EncountTileBottomSea5data_E kind:bss addr:0x02176a9c
+_ZN3dq65level20EncountTileBottomSea10dataRegionE kind:bss addr:0x02176aac
+@179 kind:bss addr:0x02176bb0 local
+_ZN3dq65level15EncountTileDown5data_E kind:bss addr:0x02176bbc
+_ZN3dq65level15EncountTileDown10dataRegionE kind:bss addr:0x02176bcc
+@179 kind:bss addr:0x02176cd0 local
+_ZN3dq65level18EncountTileDownSea5data_E kind:bss addr:0x02176cdc
+_ZN3dq65level18EncountTileDownSea10dataRegionE kind:bss addr:0x02176cec
+@179 kind:bss addr:0x02176df0 local
+_ZN3dq65level18EncountTileMiddle15data_E kind:bss addr:0x02176dfc
+_ZN3dq65level18EncountTileMiddle110dataRegionE kind:bss addr:0x02176e0c
+@179 kind:bss addr:0x02176ea0 local
+_ZN3dq65level13EncountTileUp5data_E kind:bss addr:0x02176eac
+_ZN3dq65level13EncountTileUp10dataRegionE kind:bss addr:0x02176ebc
+@179 kind:bss addr:0x02176fc0 local
+_ZN3dq65level16EncountTileUpSea5data_E kind:bss addr:0x02176fcc
+_ZN3dq65level16EncountTileUpSea10dataRegionE kind:bss addr:0x02176fdc
+_ZN3dq65level16FieldSymbolExist5addr_E kind:bss addr:0x021770e0
+_ZN3dq65level16FieldSymbolExist11loadSwitch_E kind:bss addr:0x021770e4
+_ZN3dq65level16FieldSymbolExist7binary_E kind:bss addr:0x021770e8
+_ZN3dq65level16FieldSymbolExist10dataRegionE kind:bss addr:0x021770fc
+_ZN3dq65level12FieldAnaData5addr_E kind:bss addr:0x021771b0
+_ZN3dq65level12FieldAnaData11loadSwitch_E kind:bss addr:0x021771b4
+_ZN3dq65level12FieldAnaData7binary_E kind:bss addr:0x021771b8
+_ZN3dq65level13LargeMapPatch5addr_E kind:bss addr:0x021771cc
+_ZN3dq65level13LargeMapPatch11loadSwitch_E kind:bss addr:0x021771d0
+_ZN3dq65level13LargeMapPatch7binary_E kind:bss addr:0x021771d4
+_ZN3dq65level13LargeMapPatch10dataRegionE kind:bss addr:0x021771e8
+g_CmdPlayEffectPegasus kind:bss addr:0x02177288
+@2140 kind:bss addr:0x0217728c local
+g_CmdEffectWaitField kind:bss addr:0x02177298
+@2156 kind:bss addr:0x021772a4 local
+gCmdFieldPlayerMoveTo kind:bss addr:0x021772b0
+gCmdFieldMoveLine kind:bss addr:0x021772b4
+@2646 kind:bss addr:0x021772b8 local
+@2679 kind:bss addr:0x021772c4 local
+@2762 kind:bss addr:0x021772d0 local
+@2728 kind:bss addr:0x021772dc local
+@2665 kind:bss addr:0x021772e8 local
+gCmdFieldSymbolAnim kind:bss addr:0x021772f4
+gCmdMoveVehicleFieldSpeed kind:bss addr:0x02177310
+gCmdMoveVehicleFieldFrame kind:bss addr:0x02177364
+gCmdFieldCharacterMoveTo kind:bss addr:0x021773b8
+gCmdFieldCharacterMove2To kind:bss addr:0x021773bc
+@2469 kind:bss addr:0x021773c0 local
+@2415 kind:bss addr:0x021773cc local
+@2438 kind:bss addr:0x021773d8 local
+gCmdFieldCharaMoveParty kind:bss addr:0x021773e4
+data_ov004_02177418 kind:bss addr:0x02177418
+_ZN3fld18FieldEffectStorageC1Ev kind:function(thumb,size=0x24) addr:0x02137cf4
+_ZN3fld18FieldEffectStorageD1Ev kind:function(thumb,size=0x18) addr:0x02137d18
+_ZN3fld18FieldEffectStorage10initializeEv kind:function(thumb,size=0x16) addr:0x02137d30
+_ZN3fld18FieldEffectStorage9terminateEv kind:function(thumb,size=0x2) addr:0x02137d48
+_ZN3fld18FieldEffectStorage12getContainerEi kind:function(thumb,size=0x2c) addr:0x02137d4c
+_ZN3fld18FieldEffectStorage16restoreContainerEi kind:function(thumb,size=0x10) addr:0x02137d78
+_ZN12CWorldSymbol5setupEPv kind:function(thumb,size=0x40) addr:0x02136944
+_ZGVfieldEffectManager$2005 kind:bss addr:0x021742b0 local
+_ZTVN3fld17FieldEffectSpriteE kind:data(any) addr:0x0213e6cc
+_ZTVN3fld19FieldCommandMessageE kind:data(any) addr:0x0213dea4
+_ZTVN3fld13FieldImageMapE kind:data(any) addr:0x0213e48c
+_ZTVN3fld14FieldRegionMapE kind:data(any) addr:0x0213e624
+_ZTVN3fld13FieldSmallMapE kind:data(any) addr:0x0213e664
+s_markerOffsetX kind:data(any) addr:0x0213e588 local
+s_drawRangeX kind:data(any) addr:0x0213e45c local
+_ZTVN3fld18FieldCommandNormalE kind:data(any) addr:0x0213deb8
+_ZTVN3fld22FieldCommandPartChangeE kind:data(any) addr:0x0213decc
+_ZTVN3fld21FieldCommandPartyTalkE kind:data(any) addr:0x0213dee0
+_ZTVN3fld18FieldCommandPlayerE kind:data(any) addr:0x0213def4
+_ZTVN3fld24FieldCommandButtonSearchE kind:data(any) addr:0x0213df08
+_ZTVN3fld22FieldCommandMenuSearchE kind:data(any) addr:0x0213df1c
+_ZTVN3fld21FieldCommandWalkCountE kind:data(any) addr:0x0213df30
+_ZTVN3fld19FieldCommandAreaMapE kind:data(any) addr:0x0213df44
+_ZTVN3fld19FieldCommandVehicleE kind:data(any) addr:0x0213df58
+_ZTVN3fld16FieldSystemStageE kind:data(any) addr:0x0213df6c
+_ZTVN3fld23FieldSystemScreenEffectE kind:data(any) addr:0x0213df84
+_ZTVN3fld15FieldSystemMenuE kind:data(any) addr:0x0213df9c
+_ZTVN3fld18FieldSystemMessageE kind:data(any) addr:0x0213dfb4
+_ZTVN3fld17FieldSystemPlayerE kind:data(any) addr:0x0213dfcc
+_ZTVN3fld18FieldSystemEncountE kind:data(any) addr:0x0213dfe4
+_ZTVN3fld17FieldSystemScriptE kind:data(any) addr:0x0213dffc
+_ZTVN3fld18FieldSystemCommandE kind:data(any) addr:0x0213e034
+_ZTVN3fld27FieldCommandBookingTownMenuE kind:data(any) addr:0x0213e8f8
+_ZTVN3fld25FieldCommandEffectPegasusE kind:data(any) addr:0x0213ea9c
+_ZTVN3fld31FieldCommandBookingMaterielMenuE kind:data(any) addr:0x0213e90c
+_ZTVN3fld22FieldCommandTravelDoorE kind:data(any) addr:0x0213e9e8
+_ZTVN3fld19FieldSystemWorldMapE kind:data(any) addr:0x0213e04c
+_ZTVN3fld18FieldSystemVehicleE kind:data(any) addr:0x0213e064
+_ZTVN3fld20FieldSystemCharacterE kind:data(any) addr:0x0213e07c
+_ZTVN3fld17FieldSystemEffectE kind:data(any) addr:0x0213e094
+_ZTVN3fld19FieldSystemShopDrawE kind:data(any) addr:0x0213ea6c
+_ZTVN3fld18FieldCharacterBaseE kind:data(any) addr:0x0213e0ac
+_ZTVN3fld18FieldCharacterDrawE kind:data(any) addr:0x0213e0ec
+_ZTVN3fld15FieldActionRuraE kind:data(any) addr:0x0213e154
+_ZTVN3fld15FieldActionShipE kind:data(any) addr:0x0213e16c
+_ZTVN3fld15FieldActionWalkE kind:data(any) addr:0x0213e184
+_ZTVN3fld15FieldActionBaseE kind:data(any) addr:0x0213e19c
+_ZTVN3fld17FieldActionCarpetE kind:data(any) addr:0x0213e1b4
+_ZTVN3fld10FieldPartyE kind:data(any) addr:0x0213e23c
+_ZTVN3cmn15PartyMoveActionE kind:data(any) addr:0x0213e25c local
+_ZTVN3fld11FieldPlayerE kind:data(any) addr:0x0213e290
+_ZTVN3fld19FieldActionGoToDownE kind:data(any) addr:0x0213eab0
+_ZTVN3fld18FieldActionGoToSeaE kind:data(any) addr:0x0213eac8
+_ZTVN3fld18FieldActionPegasusE kind:data(any) addr:0x0213eae8
+_ZTVN3fld18FieldPlayerManagerE kind:data(any) addr:0x0213e2c4
+_ZTVN3fld14FieldActionBedE kind:data(any) addr:0x0213ea84
+_ZN3dq65level20EncountTileBottomSea7height_E kind:data(any) addr:0x0213d828
+_ZN3dq65level15EncountTileDown7height_E kind:data(any) addr:0x0213d830
+_ZN3dq65level18EncountTileDownSea7height_E kind:data(any) addr:0x0213d838
+_ZN3dq65level18EncountTileMiddle17height_E kind:data(any) addr:0x0213d840
+_ZN3dq65level13EncountTileUp7height_E kind:data(any) addr:0x0213d848
+_ZN3dq65level16EncountTileUpSea7height_E kind:data(any) addr:0x0213d850
+_ZTVN3fld19SpriteShipCharacterE kind:data(any) addr:0x0213ea34
+_ZTVN3fld16FieldVehicleBaseE kind:data(any) addr:0x0213e844
+_ZTVN3fld18FieldVehicleCarpetE kind:data(any) addr:0x0213e880
+_ZTVN3fld18FieldVehicleIslandE kind:data(any) addr:0x0213e8bc
+_ZTVN3fld18FieldVehicleBubbleE kind:data(any) addr:0x0213e970
+_ZTVN3fld15FieldVehicleBedE kind:data(any) addr:0x0213e9ac
+_ZN3fld17FieldVehicleLiner11SHIP_OFFSETE kind:data(any) addr:0x0213d804
+_ZN3fld17FieldVehicleLiner11WAVE_OFFSETE kind:data(any) addr:0x0213d808
+_ZTVN3fld17FieldVehicleLinerE kind:data(any) addr:0x0213eb00
+_ZN3fld16FieldVehicleShip11SHIP_OFFSETE kind:data(any) addr:0x0213d7e0
+_ZN3fld16FieldVehicleShip11WAVE_OFFSETE kind:data(any) addr:0x0213d7e4
+_ZTVN3fld16FieldVehicleShipE kind:data(any) addr:0x0213e7d8
+_ZTVN3fld19FieldVehiclePegasusE kind:data(any) addr:0x0213e920
+_ZTVN3fld22SpriteVehicleCharacterE kind:data(any) addr:0x0213e9fc
+_ZTV16CmdFieldMoveLine kind:data(any) addr:0x0213ed38
+_ZTV18CmdFieldSymbolAnim kind:data(any) addr:0x0213ed50
+_ZTV24CmdMoveVehicleFieldSpeed kind:data(any) addr:0x0213ed68
+_ZTV24CmdMoveVehicleFieldFrame kind:data(any) addr:0x0213ed80
+_ZTV20CmdFieldPlayerMoveTo kind:data(any) addr:0x0213ed98
+data_ov004_0213ee4c kind:data(any) addr:0x0213ee4c
+_ZTV23CmdFieldCharacterMoveTo kind:data(any) addr:0x0213ee04
+_ZTV24CmdFieldCharacterMove2To kind:data(any) addr:0x0213ee1c
+_ZTV22CmdFieldCharaMoveParty kind:data(any) addr:0x0213ee34
+_ZTVN3fld15FieldPlayerDokuE kind:data(any) addr:0x0213e2a0
+_ZTV18CmdEffectWaitField kind:data(any) addr:0x0213ed08
+_ZTV20CmdPlayEffectPegasus kind:data(any) addr:0x0213ed20
+_ZTVN3fld11FieldCameraE kind:data(any) addr:0x0213e334

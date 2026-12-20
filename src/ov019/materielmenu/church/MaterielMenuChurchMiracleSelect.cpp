@@ -1,0 +1,26 @@
+#include "ov019/materielmenu/church/MaterielMenuChurchMiracle.hpp"
+
+#pragma thumb on
+
+namespace menu {
+
+// party member grid of the church miracles (DQ V MenuTemplate_materiel::MATERIEL_ICON32_5x2_CHURCH)
+void MaterielMenuChurchMiracle::miracleSelect()
+{
+    static MENUITEM_DATA menu[11] = {
+        {1, 2, 0x14, 0x2c, 0x20, 0x18},
+        {1, 2, 0x3c, 0x2c, 0x20, 0x18},
+        {1, 2, 0x64, 0x2c, 0x20, 0x18},
+        {1, 2, 0x8c, 0x2c, 0x20, 0x18},
+        {1, 2, 0xb4, 0x2c, 0x20, 0x18},
+        {1, 2, 0x14, 0x54, 0x20, 0x18},
+        {1, 2, 0x3c, 0x54, 0x20, 0x18},
+        {1, 2, 0x64, 0x54, 0x20, 0x18},
+        {1, 2, 0x8c, 0x54, 0x20, 0x18},
+        {1, 2, 0xb4, 0x54, 0x20, 0x18},
+        {-1, -1, 0, 0, 0, 0},
+    };
+    menuItem_.setMenuItem(menu, 5, 2, charaCount_);
+}
+
+}

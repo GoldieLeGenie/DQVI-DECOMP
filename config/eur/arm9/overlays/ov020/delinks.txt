@@ -1,0 +1,79 @@
+    .text       start:0x02189fe0 end:0x0218c6c0 kind:code align:32
+    .ctor       start:0x0218c6c0 end:0x0218c6c0 kind:rodata align:4
+    .data       start:0x0218c6e0 end:0x0218c9a0 kind:data align:32
+    .bss        start:0x0218c9a0 end:0x0218c9a0 kind:bss align:32
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamDelete.cpp:
+    complete
+    .text start:0x02189fe0 end:0x0218a318
+    .data start:0x0218c6e0 end:0x0218c6fc
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamMessage.cpp:
+    complete
+    .text start:0x0218a318 end:0x0218a5a4
+    .data start:0x0218c6fc end:0x0218c718
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeRoot.cpp:
+    complete
+    .text start:0x0218a5a4 end:0x0218a980
+    .data start:0x0218c718 end:0x0218c734
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeRootSelect.cpp:
+    complete
+    .text start:0x0218a980 end:0x0218a998
+    .data start:0x0218c734 end:0x0218c770
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeList.cpp:
+    complete
+    .text start:0x0218a998 end:0x0218aee8
+    .data start:0x0218c770 end:0x0218c78c
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeListSelect.cpp:
+    complete
+    .text start:0x0218aee8 end:0x0218af04
+    .data start:0x0218c78c end:0x0218c7e8
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamActor.cpp:
+    complete
+    .text start:0x0218af04 end:0x0218b274
+    .data start:0x0218c7e8 end:0x0218c804
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamActorSelect.cpp:
+    complete
+    .text start:0x0218b274 end:0x0218b290
+    .data start:0x0218c804 end:0x0218c888
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamPlace.cpp:
+    complete
+    .text start:0x0218b290 end:0x0218b410
+    .data start:0x0218c888 end:0x0218c8a4
+
+src/ov020/materielmenu/tagmode/MaterielMenuTagModeDreamWarp.cpp:
+    complete
+    .text start:0x0218b410 end:0x0218b57c
+    .data start:0x0218c8a4 end:0x0218c8c0
+
+src/ov020/materielmenu/contest/MaterielMenuContestRoot.cpp:
+    complete
+    .text start:0x0218b57c end:0x0218ba20
+    .data start:0x0218c8c0 end:0x0218c8dc
+
+src/ov020/materielmenu/contest/MaterielMenuContestChara.cpp:
+    complete
+    .text start:0x0218ba20 end:0x0218bd5c
+    .data start:0x0218c8dc end:0x0218c8f8
+
+src/ov020/materielmenu/curling/MaterielMenuCurling.cpp:
+    complete
+    .text start:0x0218bd5c end:0x0218c654
+    .data start:0x0218c8f8 end:0x0218c914
+
+src/ov020/materielmenu/curling/MaterielMenuCurlingSelect.cpp:
+    complete
+    .text start:0x0218c654 end:0x0218c688
+    .data start:0x0218c914 end:0x0218c948
+
+src/ov020/materielmenu/curling/MaterielMenuCurlingStageSelect.cpp:
+    complete
+    .text start:0x0218c688 end:0x0218c6c0
+    .data start:0x0218c948 end:0x0218c990

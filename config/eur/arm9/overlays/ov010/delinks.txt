@@ -1,0 +1,156 @@
+    .text       start:0x02177420 end:0x0217e724 kind:code align:32
+    .rodata     start:0x0217e724 end:0x0217e918 kind:rodata align:4
+    .init       start:0x0217e918 end:0x0217eb00 kind:code align:4
+    .ctor       start:0x0217eb00 end:0x0217eb04 kind:rodata align:4
+    .data       start:0x0217eb20 end:0x0217fae0 kind:data align:32
+    .bss        start:0x0217fae0 end:0x021894e0 kind:bss align:32
+
+src/ov010/ov010_entry.cpp:
+    complete
+    .text start:0x02177420 end:0x02177424
+
+src/ov010/menu/BattleMenu_TEST.cpp:
+    complete
+    .text start:0x0217cfe0 end:0x0217d05c
+    .data start:0x0217f68c end:0x0217f768
+    .bss start:0x02181264 end:0x021812e4
+
+src/ov010/menu/BattleMenu_ATTACK.cpp:
+    complete
+    .text start:0x0217cc68 end:0x0217cfe0
+    .data start:0x0217f670 end:0x0217f68c
+
+src/ov010/menu/BattleMenu_ITEMUSE2PARTY.cpp:
+    complete
+    .text start:0x0217ac78 end:0x0217ae24
+    .data start:0x0217f5ac end:0x0217f5c8
+
+src/ov010/menu/BattleMenuJudge.cpp:
+    complete
+    .text start:0x0217ae24 end:0x0217b2c8
+    .bss start:0x02180e3c end:0x02180ec4
+
+src/ov010/menu/BattleMenu_ITEMUSEEQUIP.cpp:
+    complete
+    .text start:0x0217a6b4 end:0x0217ab40
+    .data start:0x0217f554 end:0x0217f590
+
+src/ov010/menu/BattleMenu_AttackCancel.cpp:
+    complete
+    .text start:0x0217a170 end:0x0217a23c
+    .data start:0x0217f51c end:0x0217f538
+
+src/ov010/menu/BattleMenu_NGMESSAGE.cpp:
+    complete
+    .text start:0x0217ba9c end:0x0217bb50
+    .data start:0x0217f61c end:0x0217f638
+
+src/ov010/menu/BattleMenuSub_HISTORY.cpp:
+    complete
+    .text start:0x0217d05c end:0x0217d128
+    .data start:0x0217f768 end:0x0217f784
+
+src/ov010/menu/BattleMenu_ITEM.cpp:
+    complete
+    .text start:0x0217a23c end:0x0217a6b4
+    .data start:0x0217f538 end:0x0217f554
+
+src/ov010/menu/BattleMenu_ITEMUSE2ENEMY.cpp:
+    complete
+    .text start:0x0217ab40 end:0x0217ac78
+    .data start:0x0217f590 end:0x0217f5ac
+
+src/ov010/menu/BattleMenu_MAGIC2ENEMY.cpp:
+    complete
+    .text start:0x0217b828 end:0x0217b928
+    .data start:0x0217f5e4 end:0x0217f600
+
+src/ov010/menu/BattleMenu_MAGIC2PARTY.cpp:
+    complete
+    .text start:0x0217b928 end:0x0217ba9c
+    .data start:0x0217f600 end:0x0217f61c
+
+src/ov010/menu/BattleMenu_MAGIC.cpp:
+    complete
+    .text start:0x0217b2c8 end:0x0217b828
+    .data start:0x0217f5c8 end:0x0217f5e4
+
+src/ov010/menu/BattleMonsterNamePlate.cpp:
+    complete
+    .text start:0x02177424 end:0x02177c50
+    .rodata start:0x0217e724 end:0x0217e754
+    .bss start:0x0217fae0 end:0x0217fb50
+
+src/ov010/menu/BattleMenu_ACTIONMENU.cpp:
+    complete
+    .text start:0x02178ed8 end:0x021792bc
+    .data start:0x0217f4ac end:0x0217f4c8
+
+src/ov010/menu/BattleMenu_ARRAY_ALL.cpp:
+    complete
+    .text start:0x021792bc end:0x0217991c
+    .data start:0x0217f4c8 end:0x0217f4e4
+
+src/ov010/menu/BattleMenu_ARRAY_CHANGE.cpp:
+    complete
+    .text start:0x0217991c end:0x02179ed0
+    .rodata start:0x0217e814 end:0x0217e844
+    .data start:0x0217f4e4 end:0x0217f500
+
+src/ov010/menu/BattleMenu_ARRAYMENU.cpp:
+    complete
+    .text start:0x02179ed0 end:0x0217a170
+    .data start:0x0217f500 end:0x0217f51c
+
+src/ov010/menu/BattleMenuPlayerControl.cpp:
+    complete
+    .text start:0x0217bb50 end:0x0217c5d4
+    .rodata start:0x0217e844 end:0x0217e8a0
+    .bss start:0x02180ec4 end:0x02181264
+
+src/ov010/menu/BattleMenu_ROOT.cpp:
+    complete
+    .text start:0x0217c5d4 end:0x0217c884
+    .data start:0x0217f638 end:0x0217f654
+
+src/ov010/menu/BattleMenu_TACTICSMENU.cpp:
+    complete
+    .text start:0x0217c884 end:0x0217cc68
+    .rodata start:0x0217e8a0 end:0x0217e8b8
+    .data start:0x0217f654 end:0x0217f670
+
+src/ov010/menu/BattleMenu_STATUSBAR.cpp:
+    complete
+    .text start:0x0217d128 end:0x0217d144
+    .data start:0x0217f784 end:0x0217f7a0
+
+src/ov010/menu/MenuTemplate_battle.cpp:
+    complete
+    .text start:0x0217d144 end:0x0217d334
+    .data start:0x0217f7a0 end:0x0217fac8
+
+src/ov010/menu/BattleMenu.cpp:
+    complete
+    .init start:0x0217e918 end:0x0217eb00
+    .ctor start:0x0217eb00 end:0x0217eb04
+    .bss start:0x0217fb58 end:0x02180e3c
+
+src/ov010/btl/BattleActorManager.cpp:
+    complete
+    .text start:0x0217d334 end:0x0217e724
+    .rodata start:0x0217e8b8 end:0x0217e918
+    .data start:0x0217fac8 end:0x0217fae0
+    .bss start:0x021812e4 end:0x021894d0
+
+src/ov010/menu/BattleMenuDraw.cpp:
+    complete
+    .text start:0x02178518 end:0x02178ed8
+    .rodata start:0x0217e7dc end:0x0217e814
+    .data start:0x0217f1f0 end:0x0217f4ac
+    .bss start:0x0217fb50 end:0x0217fb58
+
+src/ov010/menu/BattleMenuDrawParts.cpp:
+    complete
+    .text start:0x02177c50 end:0x02178518
+    .rodata start:0x0217e754 end:0x0217e7dc
+    .data start:0x0217eb20 end:0x0217f1f0
